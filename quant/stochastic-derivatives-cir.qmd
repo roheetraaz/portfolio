@@ -1,0 +1,26 @@
+---
+title: "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling"
+date: "2026-09-01"
+date-format: "MMM YYYY"
+description: "Fourier calibration of Heston & Bates models, Monte Carlo exotic option pricing, finite-difference Greeks, and CIR Euribor term-structure simulation."
+categories: [Python, Monte Carlo, Heston, Bates, Merton, CIR]
+---
+
+## Overview
+
+End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks.
+
+## Key Highlights
+
+- Calibrated **Heston** and **Bates** stochastic volatility models via **Fourier pricing (Lewis, Carr-Madan)** and priced **vanilla, Asian, and knock-in barrier options** under Heston and **Merton jump-diffusion** via Monte Carlo, computing finite-difference **Greeks (Delta, Gamma)** and validating put-call parity across strikes (**0.85–1.15 moneyness**).
+- Calibrated the **Cox-Ingersoll-Ross (CIR)** interest rate model to the **Euribor term structure** using cubic spline interpolation and ran **100,000 Monte Carlo simulations** to forecast future interest rate distributions.
+
+## Methodology Outline
+
+1. **Fourier Model Calibration**: Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.
+2. **Exotic Valuation & Greeks**: Simulate risk-neutral asset paths under Heston and Merton dynamics for path-dependent payoffs (Asian, knock-in barrier) with finite-difference Delta/Gamma verification.
+3. **Term-Structure Modeling**: Bootstrap/interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters $(\kappa, \theta, \sigma)$, and generate 100k forward short-rate paths.
+
+::: {.stub-banner}
+**Status:** Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a `.ipynb` notebook.
+:::

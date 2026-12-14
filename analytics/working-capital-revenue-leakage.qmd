@@ -1,0 +1,26 @@
+---
+title: "Working Capital & Revenue Leakage Audit"
+date: "2026-03-01"
+date-format: "MMM YYYY"
+description: "Ready-to-edit case study stub covering Accounts Receivable KPIs (DSO, CEI), return-rate root-cause analysis, and SKU rationalization."
+categories: [Working Capital, DSO & CEI, Snowflake, Power BI, Root-Cause Analysis]
+---
+
+::: {.stub-banner}
+**Ready-to-Edit Stub:** Replace this template with sanitized metrics, SQL/Python diagnostics, and dashboard visuals when ready.
+:::
+
+## Business Context
+
+*Outline the cash-conversion and margin-leakage challenge (e.g., reconciling CRM collections activity with ERP invoices and auditing high-return SKU cohorts).*
+
+## Analytical Approach
+
+- **AR & Collections Diagnostics**: Compute Days Sales Outstanding (**DSO**) and Collection Effectiveness Index (**CEI**) across aging buckets and customer tiers.
+- **Return & Discount Audit**: Segment 100K+ order lines by return reason, discount depth, and net contribution margin to flag loss-making SKUs.
+- **Action Prioritization**: Rank overdue accounts and high-return SKUs by recoverable cash impact.
+
+## Target Outputs
+
+- Aging waterfall and CEI trend comparison pre- vs. post-prioritization.
+- Pareto chart of return-driven operational loss by product category.

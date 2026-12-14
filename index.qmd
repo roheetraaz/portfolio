@@ -1,0 +1,247 @@
+---
+pagetitle: "Rohit Raj — Portfolio"
+toc: false
+---
+
+```{=html}
+<section class="hero-section">
+  <h1 class="hero-name">Rohit Raj</h1>
+  <p class="hero-tagline">Quantitative Finance, Business Analytics &amp; Product Analytics</p>
+  <p class="hero-summary">
+    IIT Bhubaneswar graduate combining enterprise analytics engineering (Accordion) with quantitative finance research (WorldQuant Brain &amp; WorldQuant University). Experienced in stochastic modeling, systematic alpha research, pricing elasticity, and working capital optimization.
+  </p>
+  <div class="hero-actions">
+    <a class="hero-btn hero-btn-primary" href="assets/Rohit_Raj_Resume.pdf" target="_blank" rel="noopener">
+      <i class="bi bi-file-earmark-pdf"></i> Resume PDF
+    </a>
+    <a class="hero-btn" href="mailto:20me01031@iitbbs.ac.in" target="_blank" rel="noopener">
+      <i class="bi bi-envelope"></i> Email
+    </a>
+    <a class="hero-btn" href="https://linkedin.com/in/roheetraaz" target="_blank" rel="noopener">
+      <i class="bi bi-linkedin"></i> LinkedIn
+    </a>
+    <a class="hero-btn" href="https://github.com/roheetraaz" target="_blank" rel="noopener">
+      <i class="bi bi-github"></i> GitHub
+    </a>
+    <a class="hero-btn" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">
+      <i class="bi bi-code-slash"></i> LeetCode
+    </a>
+  </div>
+</section>
+
+<section class="impact-strip" aria-label="Key Impact Metrics">
+  <div class="impact-card">
+    <div class="impact-metric">$1M / mo</div>
+    <div class="impact-label">Loss Reduction</div>
+    <div class="impact-sub">Identified high-return product categories across 100,000+ transactions via Power BI Composite Models.</div>
+  </div>
+  <div class="impact-card">
+    <div class="impact-metric">+30% CEI</div>
+    <div class="impact-label">Collection Effectiveness</div>
+    <div class="impact-sub">Integrated Salesforce CRM &amp; AR KPIs (DSO, CEI) to prioritize overdue follow-ups and cash flow.</div>
+  </div>
+  <div class="impact-card">
+    <div class="impact-metric">Top 1%</div>
+    <div class="impact-label">WorldQuant Alpha Challenge</div>
+    <div class="impact-sub">Ranked Top 300 globally out of 33,000 participants; developed 10+ statistical alphas.</div>
+  </div>
+  <div class="impact-card">
+    <div class="impact-metric">1900+</div>
+    <div class="impact-label">LeetCode Knight</div>
+    <div class="impact-sub">500+ algorithmic problems solved; JEE Advanced AIR 9887 (Top 1%).</div>
+  </div>
+</section>
+```
+
+## Professional Experience {.section-heading}
+
+```{=html}
+<div class="resume-card">
+  <div class="resume-card-header">
+    <span class="resume-org">Accordion</span>
+    <span class="resume-date">May 2024 – Aug 2026</span>
+  </div>
+  <div class="resume-role">
+    <span>Associate I – Analytics &amp; Business Intelligence (Promoted from Data Analyst II)</span>
+    <span>Hyderabad, India</span>
+  </div>
+  <ul class="resume-bullets">
+    <li>Designed an Accounts Receivable dashboard integrating Salesforce CRM data to track working capital KPIs (<strong>DSO</strong>, <strong>CEI</strong>), prioritizing overdue follow-ups, enabling cash flow visibility, and increasing <strong>CEI by 30%</strong>.</li>
+    <li>Analyzed over <strong>100,000 transactional records</strong> using Power BI Composite Models to identify high-return product categories, driving targeted SKU discontinuations and reducing operational losses by <strong>$1M per month</strong>.</li>
+    <li>Engineered a dynamic price sensitivity model for over <strong>1,000 SKUs</strong> to evaluate YoY price changes, optimize gross margins, and quantify revenue impact, accelerating strategic pricing decisions by <strong>50%</strong>.</li>
+    <li>Conducted financial fact-pack analysis and forecasting using historical data, client-specific drivers, and macroeconomic indicators, improving revenue projection accuracy by <strong>10 percentage points</strong>.</li>
+  </ul>
+</div>
+
+<div class="resume-card">
+  <div class="resume-card-header">
+    <span class="resume-org">WorldQuant Brain</span>
+    <span class="resume-date">Dec 2023 – Jun 2024</span>
+  </div>
+  <div class="resume-role">
+    <span>Quant Research Consultant</span>
+    <span>Remote</span>
+  </div>
+  <ul class="resume-bullets">
+    <li>Developed <strong>10+ alphas</strong>, leveraging statistical analysis and quantitative research techniques.</li>
+    <li>Achieved a <strong>Top 1% global ranking (Top 300)</strong> among 33,000 participants in the WorldQuant World Alpha Challenge.</li>
+  </ul>
+</div>
+```
+
+## Education {.section-heading}
+
+```{=html}
+<div class="resume-card">
+  <div class="resume-card-header">
+    <span class="resume-org">Indian Institute of Technology (IIT), Bhubaneswar</span>
+    <span class="resume-date">Sep 2020 – May 2024</span>
+  </div>
+  <div class="resume-role">
+    <span>
+      Bachelor of Technology in Mechanical Engineering &nbsp;
+      <a class="cred-link" href="https://drive.google.com/file/d/1pRZtEDtsmB-AyGzh258V8dD2i6kf2aa5/view?usp=sharing" target="_blank" rel="noopener">
+        Verify Degree <i class="bi bi-box-arrow-up-right"></i>
+      </a>
+    </span>
+    <span>CGPA: 8.21 / 10.0</span>
+  </div>
+  <ul class="resume-bullets">
+    <li><strong>Coursework:</strong> Probability &amp; Statistics, Operations Research, Financial Management, Quality Control</li>
+  </ul>
+</div>
+```
+
+## Certifications & Achievements {.section-heading}
+
+```{=html}
+<div class="two-col-grid">
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">Foundation of Financial Engineering</div>
+      <div class="cred-meta">WorldQuant University &middot; Apr 2025 – Aug 2025</div>
+      <div class="cred-meta">Credit Risk, Interest Rates, Portfolio Returns, Financial Econometrics (ARMA, GARCH, Cointegration)</div>
+    </div>
+    <a class="cred-link" href="https://www.credly.com/badges/6dc63580-7b68-4de7-a74b-e89e879a9244" target="_blank" rel="noopener">
+      Credly <i class="bi bi-box-arrow-up-right"></i>
+    </a>
+  </div>
+
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">Derivatives Pricing &amp; Stochastic Modeling</div>
+      <div class="cred-meta">WorldQuant University</div>
+      <div class="cred-meta">Stochastic Calculus, Black-Scholes, Binomial Trees, Greeks, Heston, Jump-Diffusion, Interest Rates</div>
+    </div>
+  </div>
+
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">NISM Series VIII – Equity Derivatives</div>
+      <div class="cred-meta">National Institute of Securities Markets &middot; Oct 2026</div>
+    </div>
+    <a class="cred-link" href="https://drive.google.com/file/d/1tJWxtocEHCn4R8_GAM7dGM93x63o0b6r/view?usp=sharing" target="_blank" rel="noopener">
+      Certificate <i class="bi bi-box-arrow-up-right"></i>
+    </a>
+  </div>
+
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">NISM Series – Commodity Derivatives</div>
+      <div class="cred-meta">National Institute of Securities Markets &middot; Oct 2026</div>
+    </div>
+    <a class="cred-link" href="https://drive.google.com/file/d/1Gx66QWw8wZsuKLz1P0TUPnm3QHYpor5R/view?usp=sharing" target="_blank" rel="noopener">
+      Certificate <i class="bi bi-box-arrow-up-right"></i>
+    </a>
+  </div>
+
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">LeetCode Knight</div>
+      <div class="cred-meta">1900+ Rating &middot; 500+ Problems Solved &middot; 2024 – Present</div>
+    </div>
+    <a class="cred-link" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">
+      Profile <i class="bi bi-box-arrow-up-right"></i>
+    </a>
+  </div>
+
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">Joint Entrance Examination (JEE) Advanced</div>
+      <div class="cred-meta">AIR 9887 (Top 1%) &middot; 2020</div>
+    </div>
+    <a class="cred-link" href="https://drive.google.com/file/d/1QD0SUlksGtKqHfb-ZLNb5pu1exZOp-SR/view?usp=sharing" target="_blank" rel="noopener">
+      Scorecard <i class="bi bi-box-arrow-up-right"></i>
+    </a>
+  </div>
+
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">Fast-Track Promotion (Analyst II &rarr; Associate I)</div>
+      <div class="cred-meta">Accordion &middot; Within 1 Year (Top 10% of cohort) &middot; 2025</div>
+    </div>
+  </div>
+
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">Regional Mathematics Olympiad (RMO)</div>
+      <div class="cred-meta">6th State Rank &middot; 2017</div>
+    </div>
+  </div>
+</div>
+```
+
+## Technical Skills {.section-heading}
+
+```{=html}
+<div class="skills-grid">
+  <div class="skill-box">
+    <div class="skill-box-title">Quantitative Finance</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Stochastic Calculus</span>
+      <span class="skill-pill">Derivative Pricing</span>
+      <span class="skill-pill">Monte Carlo Simulations</span>
+      <span class="skill-pill">Heston Model</span>
+      <span class="skill-pill">Merton Jump-Diffusion</span>
+      <span class="skill-pill">Binomial / Trinomial Trees</span>
+      <span class="skill-pill">Credit Risk Analysis</span>
+      <span class="skill-pill">Systematic Trading</span>
+      <span class="skill-pill">Alpha Generation</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">Programming Languages</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Python (Pandas, NumPy, Matplotlib, Seaborn, QuantLib)</span>
+      <span class="skill-pill">C++</span>
+      <span class="skill-pill">SQL</span>
+      <span class="skill-pill">DAX</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">Data Engineering &amp; BI</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Snowflake</span>
+      <span class="skill-pill">MS SQL Server</span>
+      <span class="skill-pill">Power BI</span>
+      <span class="skill-pill">Advanced Excel (VBA)</span>
+      <span class="skill-pill">Semantic Models</span>
+      <span class="skill-pill">DirectQuery</span>
+      <span class="skill-pill">ETL</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">Quantitative Coursework</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Credit Risk &amp; Financing</span>
+      <span class="skill-pill">Portfolio Returns</span>
+      <span class="skill-pill">Financial Econometrics (ARMA, GARCH, Cointegration)</span>
+      <span class="skill-pill">Probability &amp; Statistics</span>
+      <span class="skill-pill">Operations Research</span>
+    </div>
+  </div>
+</div>
+```

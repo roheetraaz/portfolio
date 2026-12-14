@@ -1,0 +1,254 @@
+[
+  {
+    "objectID": "quant/stochastic-derivatives-cir.html",
+    "href": "quant/stochastic-derivatives-cir.html",
+    "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
+    "section": "",
+    "text": "End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks."
+  },
+  {
+    "objectID": "quant/stochastic-derivatives-cir.html#overview",
+    "href": "quant/stochastic-derivatives-cir.html#overview",
+    "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
+    "section": "",
+    "text": "End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks."
+  },
+  {
+    "objectID": "quant/stochastic-derivatives-cir.html#key-highlights",
+    "href": "quant/stochastic-derivatives-cir.html#key-highlights",
+    "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
+    "section": "Key Highlights",
+    "text": "Key Highlights\n\nCalibrated Heston and Bates stochastic volatility models via Fourier pricing (Lewis, Carr-Madan) and priced vanilla, Asian, and knock-in barrier options under Heston and Merton jump-diffusion via Monte Carlo, computing finite-difference Greeks (Delta, Gamma) and validating put-call parity across strikes (0.85–1.15 moneyness).\nCalibrated the Cox-Ingersoll-Ross (CIR) interest rate model to the Euribor term structure using cubic spline interpolation and ran 100,000 Monte Carlo simulations to forecast future interest rate distributions."
+  },
+  {
+    "objectID": "quant/stochastic-derivatives-cir.html#methodology-outline",
+    "href": "quant/stochastic-derivatives-cir.html#methodology-outline",
+    "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
+    "section": "Methodology Outline",
+    "text": "Methodology Outline\n\nFourier Model Calibration: Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.\nExotic Valuation & Greeks: Simulate risk-neutral asset paths under Heston and Merton dynamics for path-dependent payoffs (Asian, knock-in barrier) with finite-difference Delta/Gamma verification.\nTerm-Structure Modeling: Bootstrap/interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters \\((\\kappa, \\theta, \\sigma)\\), and generate 100k forward short-rate paths.\n\n\nStatus: Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a .ipynb notebook."
+  },
+  {
+    "objectID": "quant/lattice-option-pricing-delta-hedging.html",
+    "href": "quant/lattice-option-pricing-delta-hedging.html",
+    "title": "Lattice-Based Option Pricing & Dynamic Delta Hedging",
+    "section": "",
+    "text": "Discrete-time lattice modeling for European and American derivatives paired with a path-by-path dynamic delta-hedging simulator comparing replication error across option styles."
+  },
+  {
+    "objectID": "quant/lattice-option-pricing-delta-hedging.html#overview",
+    "href": "quant/lattice-option-pricing-delta-hedging.html#overview",
+    "title": "Lattice-Based Option Pricing & Dynamic Delta Hedging",
+    "section": "",
+    "text": "Discrete-time lattice modeling for European and American derivatives paired with a path-by-path dynamic delta-hedging simulator comparing replication error across option styles."
+  },
+  {
+    "objectID": "quant/lattice-option-pricing-delta-hedging.html#key-highlights",
+    "href": "quant/lattice-option-pricing-delta-hedging.html#key-highlights",
+    "title": "Lattice-Based Option Pricing & Dynamic Delta Hedging",
+    "section": "Key Highlights",
+    "text": "Key Highlights\n\nPriced European and American calls and puts across moneyness levels (90%–110%) using Binomial and Trinomial tree models, validating early-exercise premiums, put-call parity, and Delta/Vega sensitivities under volatility shifts (20% – 25%).\nSimulated a 25-step dynamic delta-hedging strategy for short European, American, and Asian ATM put positions, tracking node-level hedge rebalancing and cash-account evolution across price paths."
+  },
+  {
+    "objectID": "quant/lattice-option-pricing-delta-hedging.html#methodology-outline",
+    "href": "quant/lattice-option-pricing-delta-hedging.html#methodology-outline",
+    "title": "Lattice-Based Option Pricing & Dynamic Delta Hedging",
+    "section": "Methodology Outline",
+    "text": "Methodology Outline\n\nLattice Pricing & Convergence: Implement CRR Binomial and Boyle Trinomial trees across strike moneyness (0.90–1.10) and benchmark American early-exercise premiums.\nSensitivity & Parity Checks: Validate European put-call parity and compute Delta and Vega shifts between 20% and 25% implied volatility regimes.\nDynamic Hedging Ledger: Track share holdings, delta adjustments, interest-bearing cash account, and terminal P&L replication error over 25 discrete rebalancing steps.\n\n\nStatus: Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a .ipynb notebook."
+  },
+  {
+    "objectID": "product/product-teardown-metric-tree.html",
+    "href": "product/product-teardown-metric-tree.html",
+    "title": "Product Teardown & Metric Tree",
+    "section": "",
+    "text": "Ready-to-Edit Stub: Replace this template with a target product teardown, driver-tree diagram, and quantified opportunity sizing when ready."
+  },
+  {
+    "objectID": "product/product-teardown-metric-tree.html#product-overview-user-persona",
+    "href": "product/product-teardown-metric-tree.html#product-overview-user-persona",
+    "title": "Product Teardown & Metric Tree",
+    "section": "Product Overview & User Persona",
+    "text": "Product Overview & User Persona\nIdentify the product, core user jobs-to-be-done (JTBD), value proposition, and monetization model."
+  },
+  {
+    "objectID": "product/product-teardown-metric-tree.html#north-star-driver-tree",
+    "href": "product/product-teardown-metric-tree.html#north-star-driver-tree",
+    "title": "Product Teardown & Metric Tree",
+    "section": "North Star & Driver Tree",
+    "text": "North Star & Driver Tree\n\nNorth Star Metric: Define the metric that captures sustained value delivered to users and long-term business health.\nInput Levers: Decompose the North Star into acquisition, activation, engagement frequency, depth of usage, and retention drivers.\nCounter-Metrics: Pair each lever with quality/trust guardrails to prevent gaming."
+  },
+  {
+    "objectID": "product/product-teardown-metric-tree.html#key-friction-points-opportunity-sizing",
+    "href": "product/product-teardown-metric-tree.html#key-friction-points-opportunity-sizing",
+    "title": "Product Teardown & Metric Tree",
+    "section": "Key Friction Points & Opportunity Sizing",
+    "text": "Key Friction Points & Opportunity Sizing\n\nTop 3 UX or workflow bottlenecks ranked by estimated impact, confidence, and engineering effort (ICE/RICE)."
+  },
+  {
+    "objectID": "product/ab-experimentation-funnel.html",
+    "href": "product/ab-experimentation-funnel.html",
+    "title": "A/B Experimentation & Funnel Analysis",
+    "section": "",
+    "text": "Ready-to-Edit Stub: Replace this template with a concrete experimentation dataset, hypothesis test calculations, and funnel charts when ready."
+  },
+  {
+    "objectID": "product/ab-experimentation-funnel.html#problem-hypothesis",
+    "href": "product/ab-experimentation-funnel.html#problem-hypothesis",
+    "title": "A/B Experimentation & Funnel Analysis",
+    "section": "Problem & Hypothesis",
+    "text": "Problem & Hypothesis\nState the product surface, target user segment, primary conversion metric, guardrail metrics, and falsifiable hypothesis."
+  },
+  {
+    "objectID": "product/ab-experimentation-funnel.html#experiment-design-funnel-diagnostics",
+    "href": "product/ab-experimentation-funnel.html#experiment-design-funnel-diagnostics",
+    "title": "A/B Experimentation & Funnel Analysis",
+    "section": "Experiment Design & Funnel Diagnostics",
+    "text": "Experiment Design & Funnel Diagnostics\n\nFunnel Baseline: Break down step-by-step conversion from landing/activation through retention to isolate highest-leverage drop-offs.\nPower & Sample Size: Specify minimum detectable effect (MDE), significance level (\\(\\alpha = 0.05\\)), statistical power (\\(1 - \\beta = 0.80\\)), and test duration.\nReadout & Guardrails: Evaluate primary lift alongside latency, error rate, and downstream retention guardrails (checking for novelty or Simpson’s paradox effects)."
+  },
+  {
+    "objectID": "product/ab-experimentation-funnel.html#decision-framework",
+    "href": "product/ab-experimentation-funnel.html#decision-framework",
+    "title": "A/B Experimentation & Funnel Analysis",
+    "section": "Decision Framework",
+    "text": "Decision Framework\n\nShip / Iterate / Rollback criteria summarized in a single decision table."
+  },
+  {
+    "objectID": "analytics/working-capital-revenue-leakage.html",
+    "href": "analytics/working-capital-revenue-leakage.html",
+    "title": "Working Capital & Revenue Leakage Audit",
+    "section": "",
+    "text": "Ready-to-Edit Stub: Replace this template with sanitized metrics, SQL/Python diagnostics, and dashboard visuals when ready."
+  },
+  {
+    "objectID": "analytics/working-capital-revenue-leakage.html#business-context",
+    "href": "analytics/working-capital-revenue-leakage.html#business-context",
+    "title": "Working Capital & Revenue Leakage Audit",
+    "section": "Business Context",
+    "text": "Business Context\nOutline the cash-conversion and margin-leakage challenge (e.g., reconciling CRM collections activity with ERP invoices and auditing high-return SKU cohorts)."
+  },
+  {
+    "objectID": "analytics/working-capital-revenue-leakage.html#analytical-approach",
+    "href": "analytics/working-capital-revenue-leakage.html#analytical-approach",
+    "title": "Working Capital & Revenue Leakage Audit",
+    "section": "Analytical Approach",
+    "text": "Analytical Approach\n\nAR & Collections Diagnostics: Compute Days Sales Outstanding (DSO) and Collection Effectiveness Index (CEI) across aging buckets and customer tiers.\nReturn & Discount Audit: Segment 100K+ order lines by return reason, discount depth, and net contribution margin to flag loss-making SKUs.\nAction Prioritization: Rank overdue accounts and high-return SKUs by recoverable cash impact."
+  },
+  {
+    "objectID": "analytics/working-capital-revenue-leakage.html#target-outputs",
+    "href": "analytics/working-capital-revenue-leakage.html#target-outputs",
+    "title": "Working Capital & Revenue Leakage Audit",
+    "section": "Target Outputs",
+    "text": "Target Outputs\n\nAging waterfall and CEI trend comparison pre- vs. post-prioritization.\nPareto chart of return-driven operational loss by product category."
+  },
+  {
+    "objectID": "analytics/index.html",
+    "href": "analytics/index.html",
+    "title": "Business Analytics",
+    "section": "",
+    "text": "Pricing Elasticity & Margin Optimization\n\n\n\nPricing Analytics\n\nElasticity\n\nSQL\n\nPython\n\nPower BI\n\n\n\nReady-to-edit case study stub on SKU-level price sensitivity modeling, YoY margin trade-offs, and regional revenue simulation.\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\n\n\n\nWorking Capital & Revenue Leakage Audit\n\n\n\nWorking Capital\n\nDSO & CEI\n\nSnowflake\n\nPower BI\n\nRoot-Cause Analysis\n\n\n\nReady-to-edit case study stub covering Accounts Receivable KPIs (DSO, CEI), return-rate root-cause analysis, and SKU rationalization.\n\n\n\nMar 1, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "analytics/pricing-elasticity-margin.html",
+    "href": "analytics/pricing-elasticity-margin.html",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "",
+    "text": "Ready-to-Edit Stub: Replace this template with sanitized data, elasticity regression code, and interactive charts when ready."
+  },
+  {
+    "objectID": "analytics/pricing-elasticity-margin.html#business-context",
+    "href": "analytics/pricing-elasticity-margin.html#business-context",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "Business Context",
+    "text": "Business Context\nOutline the commercial problem (e.g., evaluating year-over-year price changes across 1,000+ SKUs while protecting gross margin and regional volume)."
+  },
+  {
+    "objectID": "analytics/pricing-elasticity-margin.html#analytical-approach",
+    "href": "analytics/pricing-elasticity-margin.html#analytical-approach",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "Analytical Approach",
+    "text": "Analytical Approach\n\nData Preparation: Aggregate historical SKU-level unit sales, net realized price, COGS, and promotional flags by region and channel.\nElasticity Estimation: Fit log-log / hierarchical price elasticity models controlling for seasonality and category mix.\nScenario Simulation: Quantify expected revenue, unit volume, and gross margin dollar impact across candidate price corridors."
+  },
+  {
+    "objectID": "analytics/pricing-elasticity-margin.html#target-outputs",
+    "href": "analytics/pricing-elasticity-margin.html#target-outputs",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "Target Outputs",
+    "text": "Target Outputs\n\nRegional elasticity heatmap & SKU quadrant segmentation (inelastic margin enhancers vs. elastic volume drivers).\nExecutive sensitivity table comparing baseline vs. recommended price adjustments."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Rohit Raj",
+    "section": "",
+    "text": "Quantitative Finance, Business Analytics & Product Analytics\n  \n    IIT Bhubaneswar graduate combining enterprise analytics engineering (Accordion) with quantitative finance research (WorldQuant Brain & WorldQuant University). Experienced in stochastic modeling, systematic alpha research, pricing elasticity, and working capital optimization.\n  \n  \n    \n       Resume PDF\n    \n    \n       Email\n    \n    \n       LinkedIn\n    \n    \n       GitHub\n    \n    \n       LeetCode"
+  },
+  {
+    "objectID": "index.html#professional-experience",
+    "href": "index.html#professional-experience",
+    "title": "Rohit Raj",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\n  \n    Accordion\n    May 2024 – Aug 2026\n  \n  \n    Associate I – Analytics & Business Intelligence (Promoted from Data Analyst II)\n    Hyderabad, India\n  \n  \n    Designed an Accounts Receivable dashboard integrating Salesforce CRM data to track working capital KPIs (DSO, CEI), prioritizing overdue follow-ups, enabling cash flow visibility, and increasing CEI by 30%.\n    Analyzed over 100,000 transactional records using Power BI Composite Models to identify high-return product categories, driving targeted SKU discontinuations and reducing operational losses by $1M per month.\n    Engineered a dynamic price sensitivity model for over 1,000 SKUs to evaluate YoY price changes, optimize gross margins, and quantify revenue impact, accelerating strategic pricing decisions by 50%.\n    Conducted financial fact-pack analysis and forecasting using historical data, client-specific drivers, and macroeconomic indicators, improving revenue projection accuracy by 10 percentage points.\n  \n\n\n\n  \n    WorldQuant Brain\n    Dec 2023 – Jun 2024\n  \n  \n    Quant Research Consultant\n    Remote\n  \n  \n    Developed 10+ alphas, leveraging statistical analysis and quantitative research techniques.\n    Achieved a Top 1% global ranking (Top 300) among 33,000 participants in the WorldQuant World Alpha Challenge."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Rohit Raj",
+    "section": "Education",
+    "text": "Education\n\n  \n    Indian Institute of Technology (IIT), Bhubaneswar\n    Sep 2020 – May 2024\n  \n  \n    \n      Bachelor of Technology in Mechanical Engineering  \n      \n        Verify Degree \n      \n    \n    CGPA: 8.21 / 10.0\n  \n  \n    Coursework: Probability & Statistics, Operations Research, Financial Management, Quality Control"
+  },
+  {
+    "objectID": "index.html#certifications-achievements",
+    "href": "index.html#certifications-achievements",
+    "title": "Rohit Raj",
+    "section": "Certifications & Achievements",
+    "text": "Certifications & Achievements\n\n  \n    \n      Foundation of Financial Engineering\n      WorldQuant University · Apr 2025 – Aug 2025\n      Credit Risk, Interest Rates, Portfolio Returns, Financial Econometrics (ARMA, GARCH, Cointegration)\n    \n    \n      Credly \n    \n  \n\n  \n    \n      Derivatives Pricing & Stochastic Modeling\n      WorldQuant University\n      Stochastic Calculus, Black-Scholes, Binomial Trees, Greeks, Heston, Jump-Diffusion, Interest Rates\n    \n  \n\n  \n    \n      NISM Series VIII – Equity Derivatives\n      National Institute of Securities Markets · Oct 2026\n    \n    \n      Certificate \n    \n  \n\n  \n    \n      NISM Series – Commodity Derivatives\n      National Institute of Securities Markets · Oct 2026\n    \n    \n      Certificate \n    \n  \n\n  \n    \n      LeetCode Knight\n      1900+ Rating · 500+ Problems Solved · 2024 – Present\n    \n    \n      Profile \n    \n  \n\n  \n    \n      Joint Entrance Examination (JEE) Advanced\n      AIR 9887 (Top 1%) · 2020\n    \n    \n      Scorecard \n    \n  \n\n  \n    \n      Fast-Track Promotion (Analyst II → Associate I)\n      Accordion · Within 1 Year (Top 10% of cohort) · 2025\n    \n  \n\n  \n    \n      Regional Mathematics Olympiad (RMO)\n      6th State Rank · 2017"
+  },
+  {
+    "objectID": "index.html#technical-skills",
+    "href": "index.html#technical-skills",
+    "title": "Rohit Raj",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\n  \n    Quantitative Finance\n    \n      Stochastic Calculus\n      Derivative Pricing\n      Monte Carlo Simulations\n      Heston Model\n      Merton Jump-Diffusion\n      Binomial / Trinomial Trees\n      Credit Risk Analysis\n      Systematic Trading\n      Alpha Generation\n    \n  \n\n  \n    Programming Languages\n    \n      Python (Pandas, NumPy, Matplotlib, Seaborn, QuantLib)\n      C++\n      SQL\n      DAX\n    \n  \n\n  \n    Data Engineering & BI\n    \n      Snowflake\n      MS SQL Server\n      Power BI\n      Advanced Excel (VBA)\n      Semantic Models\n      DirectQuery\n      ETL\n    \n  \n\n  \n    Quantitative Coursework\n    \n      Credit Risk & Financing\n      Portfolio Returns\n      Financial Econometrics (ARMA, GARCH, Cointegration)\n      Probability & Statistics\n      Operations Research"
+  },
+  {
+    "objectID": "product/index.html",
+    "href": "product/index.html",
+    "title": "Product Analytics",
+    "section": "",
+    "text": "A/B Experimentation & Funnel Analysis\n\n\n\nExperimentation\n\nA/B Testing\n\nFunnel Analytics\n\nSQL\n\nPython\n\n\n\nReady-to-edit case study stub covering hypothesis framing, power calculation, conversion funnel drop-off diagnostics, and experiment readout.\n\n\n\nApr 1, 2026\n\n\n\n\n\n\n\n\n\n\nProduct Teardown & Metric Tree\n\n\n\nProduct Strategy\n\nMetric Trees\n\nNorth Star\n\nProduct Teardown\n\n\n\nReady-to-edit case study stub structuring a product’s North Star metric, driver tree decomposition, and prioritized roadmap bets.\n\n\n\nFeb 1, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "quant/index.html",
+    "href": "quant/index.html",
+    "title": "Quantitative Finance",
+    "section": "",
+    "text": "Regime-Based Multi-Asset Portfolio Allocation\n\n\n\nPython\n\nHidden Markov Models\n\nMarkov Chains\n\nPortfolio Backtesting\n\n\n\nVolatility regime detection on VIX movements via Markov Chains & HMMs driving a 1-day lagged TLT/GLD/SPY rotation strategy.\n\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\nStochastic Derivatives, Exotic Pricing & Interest Rate Modeling\n\n\n\nPython\n\nMonte Carlo\n\nHeston\n\nBates\n\nMerton\n\nCIR\n\n\n\nFourier calibration of Heston & Bates models, Monte Carlo exotic option pricing, finite-difference Greeks, and CIR Euribor term-structure simulation.\n\n\n\nSep 1, 2026\n\n\n\n\n\n\n\n\n\n\nLattice-Based Option Pricing & Dynamic Delta Hedging\n\n\n\nPython\n\nBinomial & Trinomial Trees\n\nGreeks\n\nDynamic Hedging\n\n\n\nBinomial and trinomial tree pricing across 90%–110% moneyness with early-exercise analysis and 25-step dynamic delta-hedging simulation.\n\n\n\nJul 1, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "quant/regime-multi-asset-allocation.html",
+    "href": "quant/regime-multi-asset-allocation.html",
+    "title": "Regime-Based Multi-Asset Portfolio Allocation",
+    "section": "",
+    "text": "A systematic multi-asset allocation framework that identifies market volatility regimes from VIX dynamics and rotates exposure across equities (SPY), long-duration Treasuries (TLT), and gold (GLD) using state-conditional return estimates."
+  },
+  {
+    "objectID": "quant/regime-multi-asset-allocation.html#overview",
+    "href": "quant/regime-multi-asset-allocation.html#overview",
+    "title": "Regime-Based Multi-Asset Portfolio Allocation",
+    "section": "",
+    "text": "A systematic multi-asset allocation framework that identifies market volatility regimes from VIX dynamics and rotates exposure across equities (SPY), long-duration Treasuries (TLT), and gold (GLD) using state-conditional return estimates."
+  },
+  {
+    "objectID": "quant/regime-multi-asset-allocation.html#key-highlights",
+    "href": "quant/regime-multi-asset-allocation.html#key-highlights",
+    "title": "Regime-Based Multi-Asset Portfolio Allocation",
+    "section": "Key Highlights",
+    "text": "Key Highlights\n\nDeveloped volatility regime identification models using Markov Chains and Hidden Markov Models (HMMs) on VIX movements, evaluating and selecting optimal model specifications via log-likelihood, AIC, and BIC.\nDesigned and backtested a 1-day lagged asset rotation strategy across TLT, GLD, and SPY using state-conditional returns, benchmarking Sharpe ratio, annualized return, volatility, and max drawdown against equal-weight and SPY buy-and-hold portfolios."
+  },
+  {
+    "objectID": "quant/regime-multi-asset-allocation.html#methodology-outline",
+    "href": "quant/regime-multi-asset-allocation.html#methodology-outline",
+    "title": "Regime-Based Multi-Asset Portfolio Allocation",
+    "section": "Methodology Outline",
+    "text": "Methodology Outline\n\nRegime Estimation: Fit discrete-state Markov Chains and Gaussian HMMs to VIX level/change series and compare 2-state vs. 3-state specifications via AIC/BIC.\nSignal Construction: Compute out-of-sample / expanding-window state-conditional expected returns and apply a 1-day execution lag to eliminate look-ahead bias.\nPortfolio Benchmarking: Compare regime-conditioned weights against static 1/N equal-weight and SPY buy-and-hold baselines.\n\n\nStatus: Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a .ipynb notebook."
+  }
+]

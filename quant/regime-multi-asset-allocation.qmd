@@ -1,0 +1,26 @@
+---
+title: "Regime-Based Multi-Asset Portfolio Allocation"
+date: "2026-11-01"
+date-format: "MMM YYYY"
+description: "Volatility regime detection on VIX movements via Markov Chains & HMMs driving a 1-day lagged TLT/GLD/SPY rotation strategy."
+categories: [Python, Hidden Markov Models, Markov Chains, Portfolio Backtesting]
+---
+
+## Overview
+
+A systematic multi-asset allocation framework that identifies market volatility regimes from VIX dynamics and rotates exposure across equities (**SPY**), long-duration Treasuries (**TLT**), and gold (**GLD**) using state-conditional return estimates.
+
+## Key Highlights
+
+- Developed volatility regime identification models using **Markov Chains** and **Hidden Markov Models (HMMs)** on VIX movements, evaluating and selecting optimal model specifications via **log-likelihood, AIC, and BIC**.
+- Designed and backtested a **1-day lagged asset rotation strategy** across **TLT, GLD, and SPY** using state-conditional returns, benchmarking **Sharpe ratio, annualized return, volatility, and max drawdown** against equal-weight and SPY buy-and-hold portfolios.
+
+## Methodology Outline
+
+1. **Regime Estimation**: Fit discrete-state Markov Chains and Gaussian HMMs to VIX level/change series and compare 2-state vs. 3-state specifications via AIC/BIC.
+2. **Signal Construction**: Compute out-of-sample / expanding-window state-conditional expected returns and apply a 1-day execution lag to eliminate look-ahead bias.
+3. **Portfolio Benchmarking**: Compare regime-conditioned weights against static 1/N equal-weight and SPY buy-and-hold baselines.
+
+::: {.stub-banner}
+**Status:** Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a `.ipynb` notebook.
+:::

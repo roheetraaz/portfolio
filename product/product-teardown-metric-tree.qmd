@@ -1,0 +1,25 @@
+---
+title: "Product Teardown & Metric Tree"
+date: "2026-02-01"
+date-format: "MMM YYYY"
+description: "Ready-to-edit case study stub structuring a product's North Star metric, driver tree decomposition, and prioritized roadmap bets."
+categories: [Product Strategy, Metric Trees, North Star, Product Teardown]
+---
+
+::: {.stub-banner}
+**Ready-to-Edit Stub:** Replace this template with a target product teardown, driver-tree diagram, and quantified opportunity sizing when ready.
+:::
+
+## Product Overview & User Persona
+
+*Identify the product, core user jobs-to-be-done (JTBD), value proposition, and monetization model.*
+
+## North Star & Driver Tree
+
+- **North Star Metric**: Define the metric that captures sustained value delivered to users and long-term business health.
+- **Input Levers**: Decompose the North Star into acquisition, activation, engagement frequency, depth of usage, and retention drivers.
+- **Counter-Metrics**: Pair each lever with quality/trust guardrails to prevent gaming.
+
+## Key Friction Points & Opportunity Sizing
+
+- Top 3 UX or workflow bottlenecks ranked by estimated impact, confidence, and engineering effort (ICE/RICE).

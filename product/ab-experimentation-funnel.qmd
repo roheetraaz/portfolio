@@ -1,0 +1,25 @@
+---
+title: "A/B Experimentation & Funnel Analysis"
+date: "2026-04-01"
+date-format: "MMM YYYY"
+description: "Ready-to-edit case study stub covering hypothesis framing, power calculation, conversion funnel drop-off diagnostics, and experiment readout."
+categories: [Experimentation, A/B Testing, Funnel Analytics, SQL, Python]
+---
+
+::: {.stub-banner}
+**Ready-to-Edit Stub:** Replace this template with a concrete experimentation dataset, hypothesis test calculations, and funnel charts when ready.
+:::
+
+## Problem & Hypothesis
+
+*State the product surface, target user segment, primary conversion metric, guardrail metrics, and falsifiable hypothesis.*
+
+## Experiment Design & Funnel Diagnostics
+
+- **Funnel Baseline**: Break down step-by-step conversion from landing/activation through retention to isolate highest-leverage drop-offs.
+- **Power & Sample Size**: Specify minimum detectable effect (MDE), significance level ($\alpha = 0.05$), statistical power ($1 - \beta = 0.80$), and test duration.
+- **Readout & Guardrails**: Evaluate primary lift alongside latency, error rate, and downstream retention guardrails (checking for novelty or Simpson's paradox effects).
+
+## Decision Framework
+
+- Ship / Iterate / Rollback criteria summarized in a single decision table.

@@ -1,0 +1,70 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - ".nojekyll"
+  render:
+    - "*.qmd"
+    - "quant/*.qmd"
+    - "quant/*.ipynb"
+    - "analytics/*.qmd"
+    - "analytics/*.ipynb"
+    - "product/*.qmd"
+    - "product/*.ipynb"
+
+website:
+  title: "Rohit Raj"
+  description: "Rohit Raj — Quantitative Finance, Business Analytics & Product Analytics Portfolio"
+  navbar:
+    background: primary
+    search: false
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Quant"
+        href: quant/index.qmd
+      - text: "Business Analytics"
+        href: analytics/index.qmd
+      - text: "Product"
+        href: product/index.qmd
+    right:
+      - icon: github
+        href: https://github.com/roheetraaz
+        target: _blank
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://linkedin.com/in/roheetraaz
+        target: _blank
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:20me01031@iitbbs.ac.in
+        target: _blank
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Rohit Raj"
+    right:
+      - text: "GitHub"
+        href: https://github.com/roheetraaz
+        target: _blank
+      - text: "LinkedIn"
+        href: https://linkedin.com/in/roheetraaz
+        target: _blank
+      - text: "LeetCode"
+        href: https://leetcode.com/u/roheetraaz/
+        target: _blank
+      - text: "Resume PDF"
+        href: assets/Rohit_Raj_Resume.pdf
+        target: _blank
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    page-layout: full
+    code-fold: true
+    toc: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false

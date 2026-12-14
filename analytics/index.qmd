@@ -1,0 +1,15 @@
+---
+title: "Business Analytics"
+subtitle: "Pricing elasticity, margin optimization, working capital KPIs, and revenue leakage diagnostics."
+listing:
+  contents:
+    - "*.qmd"
+    - "*.ipynb"
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  categories: true
+  fields: [title, date, description, categories]
+page-layout: full
+toc: false
+---

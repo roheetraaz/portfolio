@@ -1,0 +1,15 @@
+---
+title: "Quantitative Finance"
+subtitle: "Stochastic modeling, volatility regimes, derivatives pricing, and systematic portfolio backtesting."
+listing:
+  contents:
+    - "*.qmd"
+    - "*.ipynb"
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  categories: true
+  fields: [title, date, description, categories]
+page-layout: full
+toc: false
+---

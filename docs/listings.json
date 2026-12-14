@@ -1,0 +1,24 @@
+[
+  {
+    "listing": "/analytics/index.html",
+    "items": [
+      "/analytics/pricing-elasticity-margin.html",
+      "/analytics/working-capital-revenue-leakage.html"
+    ]
+  },
+  {
+    "listing": "/product/index.html",
+    "items": [
+      "/product/ab-experimentation-funnel.html",
+      "/product/product-teardown-metric-tree.html"
+    ]
+  },
+  {
+    "listing": "/quant/index.html",
+    "items": [
+      "/quant/regime-multi-asset-allocation.html",
+      "/quant/stochastic-derivatives-cir.html",
+      "/quant/lattice-option-pricing-delta-hedging.html"
+    ]
+  }
+]

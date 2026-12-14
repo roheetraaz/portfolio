@@ -1,0 +1,15 @@
+---
+title: "Product Analytics"
+subtitle: "Experimentation design, funnel diagnostics, metric trees, and structured product teardowns."
+listing:
+  contents:
+    - "*.qmd"
+    - "*.ipynb"
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  categories: true
+  fields: [title, date, description, categories]
+page-layout: full
+toc: false
+---

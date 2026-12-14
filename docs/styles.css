@@ -1,0 +1,419 @@
+/* ==========================================================================
+   Rohit Raj Portfolio — Minimalist Navy & Neutral Design System
+   ========================================================================== */
+
+:root {
+  --rr-navy: #003366;
+  --rr-navy-hover: #002244;
+  --rr-navy-tint: #eff6ff;
+  --rr-bg: #ffffff;
+  --rr-surface: #f8fafc;
+  --rr-border: #e2e8f0;
+  --rr-text: #0f172a;
+  --rr-muted: #475569;
+  --rr-accent: #1d4ed8;
+  --rr-pill-bg: #f1f5f9;
+  --rr-pill-text: #1e293b;
+  --rr-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --rr-shadow-hover: 0 8px 20px rgba(0, 51, 102, 0.08);
+}
+
+body.quarto-dark {
+  --rr-navy: #1e3a5f;
+  --rr-navy-hover: #2c5282;
+  --rr-navy-tint: rgba(59, 130, 246, 0.14);
+  --rr-bg: #0f172a;
+  --rr-surface: #1e293b;
+  --rr-border: #334155;
+  --rr-text: #f1f5f9;
+  --rr-muted: #94a3b8;
+  --rr-accent: #60a5fa;
+  --rr-pill-bg: #0f172a;
+  --rr-pill-text: #cbd5e1;
+  --rr-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  --rr-shadow-hover: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Navbar override to crisp Navy */
+.navbar.bg-primary,
+.navbar {
+  background-color: #003366 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ffffff !important;
+}
+
+/* Constrain full-layout prose width cleanly for readability */
+.page-columns .content,
+main.content {
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.015em;
+}
+
+.section-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--rr-navy);
+  border-bottom: 2px solid var(--rr-border);
+  padding-bottom: 0.45rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+
+body.quarto-dark .section-heading {
+  color: #93c5fd;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--rr-surface) 0%, var(--rr-bg) 100%);
+  border: 1px solid var(--rr-border);
+  border-left: 5px solid #003366;
+  border-radius: 10px;
+  padding: 2.25rem 2rem;
+  margin-top: 0.75rem;
+  margin-bottom: 1.75rem;
+  box-shadow: var(--rr-shadow);
+}
+
+.hero-name {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--rr-text);
+  margin: 0 0 0.35rem 0;
+  line-height: 1.15;
+}
+
+.hero-tagline {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #003366;
+  margin: 0 0 0.85rem 0;
+}
+
+body.quarto-dark .hero-tagline {
+  color: #93c5fd;
+}
+
+.hero-summary {
+  color: var(--rr-muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  max-width: 780px;
+  margin-bottom: 1.35rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  border: 1px solid var(--rr-border);
+  background-color: var(--rr-bg);
+  color: var(--rr-text);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-1px);
+  border-color: #003366;
+  color: #003366;
+  box-shadow: var(--rr-shadow);
+}
+
+body.quarto-dark .hero-btn:hover {
+  border-color: #93c5fd;
+  color: #93c5fd;
+}
+
+.hero-btn-primary {
+  background-color: #003366;
+  border-color: #003366;
+  color: #ffffff !important;
+}
+
+.hero-btn-primary:hover {
+  background-color: #002244;
+  border-color: #002244;
+  color: #ffffff !important;
+}
+
+/* 4-Card Impact Strip */
+.impact-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 992px) {
+  .impact-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .impact-strip {
+    grid-template-columns: 1fr;
+  }
+  .hero-section {
+    padding: 1.5rem 1.25rem;
+  }
+  .hero-name {
+    font-size: 1.9rem;
+  }
+}
+
+.impact-card {
+  background-color: var(--rr-surface);
+  border: 1px solid var(--rr-border);
+  border-top: 3px solid #003366;
+  border-radius: 8px;
+  padding: 1.15rem 1.1rem;
+  box-shadow: var(--rr-shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--rr-shadow-hover);
+}
+
+.impact-metric {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #003366;
+  line-height: 1.2;
+  margin-bottom: 0.3rem;
+}
+
+body.quarto-dark .impact-metric {
+  color: #93c5fd;
+}
+
+.impact-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--rr-text);
+  margin-bottom: 0.2rem;
+}
+
+.impact-sub {
+  font-size: 0.8rem;
+  color: var(--rr-muted);
+  line-height: 1.4;
+}
+
+/* Resume Cards (Experience, Education, Certifications) */
+.resume-card {
+  background-color: var(--rr-bg);
+  border: 1px solid var(--rr-border);
+  border-radius: 8px;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--rr-shadow);
+}
+
+.resume-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.resume-org {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--rr-text);
+}
+
+.resume-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--rr-muted);
+}
+
+.resume-role {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.94rem;
+  font-style: italic;
+  color: var(--rr-muted);
+  margin-bottom: 0.65rem;
+}
+
+.resume-bullets {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.resume-bullets li {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin-bottom: 0.4rem;
+  color: var(--rr-text);
+}
+
+.resume-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+/* Two-column compact grids */
+.two-col-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .two-col-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cred-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--rr-border);
+  border-radius: 8px;
+  background-color: var(--rr-surface);
+}
+
+.cred-title {
+  font-weight: 650;
+  font-size: 0.93rem;
+  color: var(--rr-text);
+}
+
+.cred-meta {
+  font-size: 0.82rem;
+  color: var(--rr-muted);
+  margin-top: 0.15rem;
+}
+
+.cred-link {
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #003366;
+  text-decoration: none;
+}
+
+.cred-link:hover {
+  text-decoration: underline;
+}
+
+body.quarto-dark .cred-link {
+  color: #93c5fd;
+}
+
+/* Technical Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skill-box {
+  background-color: var(--rr-surface);
+  border: 1px solid var(--rr-border);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+}
+
+.skill-box-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 0.6rem;
+}
+
+body.quarto-dark .skill-box-title {
+  color: #93c5fd;
+}
+
+.skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.skill-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  background-color: var(--rr-bg);
+  border: 1px solid var(--rr-border);
+  color: var(--rr-pill-text);
+}
+
+/* Listing Cards Polish */
+.quarto-grid-item {
+  border: 1px solid var(--rr-border) !important;
+  border-radius: 8px !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.quarto-grid-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--rr-shadow-hover);
+}
+
+.listing-categories .listing-category {
+  border-radius: 999px !important;
+  font-size: 0.72rem !important;
+  border-color: var(--rr-border) !important;
+}
+
+/* Stub / Coming Soon Banner */
+.stub-banner {
+  border: 1px dashed #003366;
+  background-color: var(--rr-navy-tint);
+  border-radius: 8px;
+  padding: 1.1rem 1.25rem;
+  margin-top: 1.75rem;
+}
+
+body.quarto-dark .stub-banner {
+  border-color: #60a5fa;
+}
