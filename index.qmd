@@ -64,7 +64,7 @@ toc: false
             <span class="rr-panel-v accent-blue">5 Days</span>
           </div>
           <div class="rr-panel-row">
-            <span class="rr-panel-k">Career Progression</span>
+            <span class="rr-panel-k">Career Track</span>
             <span class="rr-panel-v">Promoted in 1 Yr</span>
           </div>
         </div>

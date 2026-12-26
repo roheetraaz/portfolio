@@ -316,6 +316,12 @@ ul.task-list li input[type="checkbox"] {
   }
   setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
 
+  // Ensure floating Quick Contact dock sits directly on <body> above all stacking contexts (footer, canvas, etc.)
+  const fabDock = document.getElementById('rr-fab-dock');
+  if (fabDock && fabDock.parentElement !== document.body) {
+    document.body.appendChild(fabDock);
+  }
+
   // 0b. Auto-inject "More Case Studies & Shipped Builds" at bottom of every case study page
   if (document.body && document.body.classList.contains('rr-case-page') && !document.getElementById('rr-more-cases')) {
     const main = document.querySelector('main.content');
