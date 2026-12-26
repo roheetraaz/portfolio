@@ -6,29 +6,29 @@ project:
     - "CNAME"
   render:
     - "*.qmd"
-    - "quant/*.qmd"
-    - "quant/*.ipynb"
-    - "analytics/*.qmd"
-    - "analytics/*.ipynb"
     - "product/*.qmd"
     - "product/*.ipynb"
+    - "analytics/*.qmd"
+    - "analytics/*.ipynb"
+    - "quant/*.qmd"
+    - "quant/*.ipynb"
 
 website:
   title: "Rohit Raj"
   site-url: https://rohitraj.site
-  description: "Rohit Raj — Quantitative Finance, Business Analytics & Product Analytics Portfolio"
+  description: "Rohit Raj — Product Analytics, Business Analytics & Quantitative Finance Portfolio"
   navbar:
     background: primary
     search: false
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Quant"
-        href: quant/index.qmd
-      - text: "Business Analytics"
-        href: analytics/index.qmd
       - text: "Product"
         href: product/index.qmd
+      - text: "Business Analytics"
+        href: analytics/index.qmd
+      - text: "Quant"
+        href: quant/index.qmd
     right:
       - icon: github
         href: https://github.com/roheetraaz
@@ -38,18 +38,35 @@ website:
         href: https://linkedin.com/in/roheetraaz
         target: _blank
         aria-label: LinkedIn
+      - icon: instagram
+        href: https://instagram.com/roheetraaz
+        target: _blank
+        aria-label: Instagram
+      - icon: whatsapp
+        href: https://wa.me/919060503337
+        target: _blank
+        aria-label: WhatsApp
       - icon: envelope
-        href: mailto:20me01031@iitbbs.ac.in
+        href: mailto:roheetraaz@gmail.com
         target: _blank
         aria-label: Email
   page-footer:
-    left: "© 2026 Rohit Raj"
+    left: "© 2026 Rohit Raj · rohitraj.site"
     right:
-      - text: "GitHub"
-        href: https://github.com/roheetraaz
+      - text: "Email"
+        href: mailto:roheetraaz@gmail.com
+        target: _blank
+      - text: "WhatsApp"
+        href: https://wa.me/919060503337
+        target: _blank
+      - text: "Instagram"
+        href: https://instagram.com/roheetraaz
         target: _blank
       - text: "LinkedIn"
         href: https://linkedin.com/in/roheetraaz
+        target: _blank
+      - text: "GitHub"
+        href: https://github.com/roheetraaz
         target: _blank
       - text: "LeetCode"
         href: https://leetcode.com/u/roheetraaz/

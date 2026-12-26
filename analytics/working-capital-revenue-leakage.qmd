@@ -1,26 +1,24 @@
 ---
-title: "Working Capital & Revenue Leakage Audit"
+title: "Working Capital, Returns Audit & BI Automation"
 date: "2026-03-01"
 date-format: "MMM YYYY"
-description: "Ready-to-edit case study stub covering Accounts Receivable KPIs (DSO, CEI), return-rate root-cause analysis, and SKU rationalization."
-categories: [Working Capital, DSO & CEI, Snowflake, Power BI, Root-Cause Analysis]
+description: "Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated Snowflake/Airflow pipelines (80% effort cut)."
+categories: [Working Capital, DSO & CEI, Snowflake, Airflow, Power BI, Forecasting]
 ---
 
 ::: {.stub-banner}
-**Ready-to-Edit Stub:** Replace this template with sanitized metrics, SQL/Python diagnostics, and dashboard visuals when ready.
+**Case Study Stub — Full notebook & visuals coming soon:** Add sanitized SQL/Snowflake pipeline snippets, aging waterfalls, and Power BI optimization benchmarks.
 :::
 
 ## Business Context
 
-*Outline the cash-conversion and margin-leakage challenge (e.g., reconciling CRM collections activity with ERP invoices and auditing high-return SKU cohorts).*
+Synthesizes four core enterprise analytics workstreams:
+- **Working Capital (DSO, CEI)**: Integrated Salesforce CRM and financial AR data to prioritize overdue follow-ups and lift **CEI by 30%**.
+- **Returns & SKU Rationalization**: Audited **100K+ returned and discounted orders**, supporting targeted SKU discontinuations and a **$1M monthly reduction in returns**.
+- **BI Scale & Governance**: Composite Power BI models (**3x faster refresh/load**) with **RLS & OLS** across 4+ tiers for **250+ enterprise users**.
+- **Automation & Forecasting**: Automated SQL/Snowflake/Airflow/NetSuite pipelines (**80% less manual effort**) and macro-driven forecasting (US Labor Data, CPI, GDP; **+10pp accuracy**).
 
-## Analytical Approach
+## Planned Outputs
 
-- **AR & Collections Diagnostics**: Compute Days Sales Outstanding (**DSO**) and Collection Effectiveness Index (**CEI**) across aging buckets and customer tiers.
-- **Return & Discount Audit**: Segment 100K+ order lines by return reason, discount depth, and net contribution margin to flag loss-making SKUs.
-- **Action Prioritization**: Rank overdue accounts and high-return SKUs by recoverable cash impact.
-
-## Target Outputs
-
-- Aging waterfall and CEI trend comparison pre- vs. post-prioritization.
-- Pareto chart of return-driven operational loss by product category.
+- AR aging waterfall and CEI progression chart.
+- Pareto chart of return-driven loss by product category & pipeline architecture diagram.

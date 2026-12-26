@@ -1,25 +1,26 @@
 ---
-title: "A/B Experimentation & Funnel Analysis"
-date: "2026-04-01"
+title: "Customer Retention & Dormant Account Re-engagement"
+date: "2026-06-01"
 date-format: "MMM YYYY"
-description: "Ready-to-edit case study stub covering hypothesis framing, power calculation, conversion funnel drop-off diagnostics, and experiment readout."
-categories: [Experimentation, A/B Testing, Funnel Analytics, SQL, Python]
+description: "Purchase-frequency & cohort analysis identifying 12+ month inactive buyers to power targeted retention campaigns (20% dormant re-engagement)."
+categories: [Product Analytics, Retention, Cohort Analysis, SQL, Python]
 ---
 
 ::: {.stub-banner}
-**Ready-to-Edit Stub:** Replace this template with a concrete experimentation dataset, hypothesis test calculations, and funnel charts when ready.
+**Case Study Stub — Full notebook & visuals coming soon:** Add sanitized cohort charts, SQL queries, and A/B test readouts here when ready.
 :::
 
-## Problem & Hypothesis
+## Product Context
 
-*State the product surface, target user segment, primary conversion metric, guardrail metrics, and falsifiable hypothesis.*
+Retaining existing buyers costs far less than net-new acquisition. This case study builds on transaction and purchase-frequency analysis across dormant accounts (**inactive 12+ months**) that supported targeted re-engagement campaigns and **re-engaged 20% of dormant accounts**.
 
-## Experiment Design & Funnel Diagnostics
+## Analytical Approach
 
-- **Funnel Baseline**: Break down step-by-step conversion from landing/activation through retention to isolate highest-leverage drop-offs.
-- **Power & Sample Size**: Specify minimum detectable effect (MDE), significance level ($\alpha = 0.05$), statistical power ($1 - \beta = 0.80$), and test duration.
-- **Readout & Guardrails**: Evaluate primary lift alongside latency, error rate, and downstream retention guardrails (checking for novelty or Simpson's paradox effects).
+- **Inactivity & Cohort Segmentation**: Define churn/dormancy thresholds from inter-purchase time distributions rather than arbitrary calendar cutoffs.
+- **Opportunity Sizing**: Segment dormant buyers by historical AOV, purchase frequency, and product-line affinity to prioritize outreach.
+- **Experimentation & Funnel Diagnostics**: Measure campaign open/click → first repeat order → 90-day sustained retention alongside guardrail metrics (discount margin dilution, unsubscribe rate).
 
-## Decision Framework
+## Planned Outputs
 
-- Ship / Iterate / Rollback criteria summarized in a single decision table.
+- Inter-purchase interval curve & retention cohort heatmap.
+- Funnel breakdown and A/B lift table comparing control vs. targeted re-engagement waves.

@@ -2,17 +2,17 @@
 title: "Pricing Elasticity & Margin Optimization"
 date: "2026-05-01"
 date-format: "MMM YYYY"
-description: "Ready-to-edit case study stub on SKU-level price sensitivity modeling, YoY margin trade-offs, and regional revenue simulation."
+description: "Dynamic price sensitivity modeling across 1,000+ SKUs quantifying YoY revenue & gross margin trade-offs and cutting decision turnaround by 50%."
 categories: [Pricing Analytics, Elasticity, SQL, Python, Power BI]
 ---
 
 ::: {.stub-banner}
-**Ready-to-Edit Stub:** Replace this template with sanitized data, elasticity regression code, and interactive charts when ready.
+**Case Study Stub — Full notebook & visuals coming soon:** Add sanitized elasticity regression code, regional scenarios, and margin waterfall visuals.
 :::
 
 ## Business Context
 
-*Outline the commercial problem (e.g., evaluating year-over-year price changes across 1,000+ SKUs while protecting gross margin and regional volume).*
+Modeled on a dynamic price sensitivity framework covering **1,000+ SKUs** to evaluate year-over-year price changes across regions—**accelerating strategic pricing decisions by 50%** while safeguarding gross margins.
 
 ## Analytical Approach
 
@@ -20,7 +20,7 @@ categories: [Pricing Analytics, Elasticity, SQL, Python, Power BI]
 - **Elasticity Estimation**: Fit log-log / hierarchical price elasticity models controlling for seasonality and category mix.
 - **Scenario Simulation**: Quantify expected revenue, unit volume, and gross margin dollar impact across candidate price corridors.
 
-## Target Outputs
+## Planned Outputs
 
 - Regional elasticity heatmap & SKU quadrant segmentation (inelastic margin enhancers vs. elastic volume drivers).
 - Executive sensitivity table comparing baseline vs. recommended price adjustments.

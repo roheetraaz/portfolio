@@ -1,25 +1,26 @@
 ---
-title: "Product Teardown & Metric Tree"
-date: "2026-02-01"
+title: "New-SKU Launch Planning, Cannibalization & Metric Tree"
+date: "2026-04-01"
 date-format: "MMM YYYY"
-description: "Ready-to-edit case study stub structuring a product's North Star metric, driver tree decomposition, and prioritized roadmap bets."
-categories: [Product Strategy, Metric Trees, North Star, Product Teardown]
+description: "Demand & launch-planning analytics across 50+ new SKUs evaluating 12% cannibalization risk, North Star driver trees, and 20% inventory planning lift."
+categories: [Product Strategy, Metric Trees, Launch Analytics, Cannibalization, Forecasting]
 ---
 
 ::: {.stub-banner}
-**Ready-to-Edit Stub:** Replace this template with a target product teardown, driver-tree diagram, and quantified opportunity sizing when ready.
+**Case Study Stub — Full notebook & visuals coming soon:** Replace placeholders with driver-tree diagrams, SKU-level simulations, and sanitized launch readouts.
 :::
 
-## Product Overview & User Persona
+## Product Context
 
-*Identify the product, core user jobs-to-be-done (JTBD), value proposition, and monetization model.*
+New launches drive growth only when incremental demand outweighs substitution. This framework mirrors launch-planning analytics across **50+ new SKUs** evaluating a projected **12% cannibalization risk** and improving inventory planning by **20%**.
 
 ## North Star & Driver Tree
 
-- **North Star Metric**: Define the metric that captures sustained value delivered to users and long-term business health.
-- **Input Levers**: Decompose the North Star into acquisition, activation, engagement frequency, depth of usage, and retention drivers.
-- **Counter-Metrics**: Pair each lever with quality/trust guardrails to prevent gaming.
+- **North Star Metric**: Incremental Net Gross Margin Dollar per Launch Window.
+- **Key Drivers**: Reach / Distribution → Trial Conversion → Repeat Rate → Basket Expansion − **Cannibalization Rate** − **Return Rate**.
+- **Guardrails**: Stockout rate, excess inventory holding cost, and baseline hero-SKU velocity.
 
-## Key Friction Points & Opportunity Sizing
+## Planned Outputs
 
-- Top 3 UX or workflow bottlenecks ranked by estimated impact, confidence, and engineering effort (ICE/RICE).
+- Visual metric tree mapping leading KPIs to net incremental revenue.
+- Launch-curve comparison across analogues (high-cannibalization vs. net-new demand SKUs).

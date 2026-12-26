@@ -1,27 +1,33 @@
 ---
-pagetitle: "Rohit Raj — Portfolio"
+pagetitle: "Rohit Raj — Product Analytics, Business Analytics & Quant Finance"
 toc: false
 ---
 
 ```{=html}
 <section class="hero-section">
   <h1 class="hero-name">Rohit Raj</h1>
-  <p class="hero-tagline">Quantitative Finance, Business Analytics &amp; Product Analytics</p>
+  <p class="hero-tagline">Product Analytics, Business Analytics &amp; Quantitative Finance</p>
   <p class="hero-summary">
-    IIT Bhubaneswar graduate combining enterprise analytics engineering (Accordion) with quantitative finance research (WorldQuant Brain &amp; WorldQuant University). Experienced in stochastic modeling, systematic alpha research, pricing elasticity, and working capital optimization.
+    IIT Bhubaneswar graduate specializing in <strong>product &amp; customer analytics</strong> (retention, launch cannibalization, KPI design, enterprise BI governance), <strong>business &amp; commercial analytics</strong> (pricing elasticity, working capital, automated Snowflake/Airflow pipelines, macro forecasting), and <strong>quantitative finance</strong> (WorldQuant Brain Top 1%, stochastic modeling, derivatives pricing, and systematic backtesting).
   </p>
   <div class="hero-actions">
     <a class="hero-btn hero-btn-primary" href="assets/Rohit_Raj_Resume.pdf" target="_blank" rel="noopener">
       <i class="bi bi-file-earmark-pdf"></i> Resume PDF
     </a>
-    <a class="hero-btn" href="mailto:20me01031@iitbbs.ac.in" target="_blank" rel="noopener">
+    <a class="hero-btn" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener">
       <i class="bi bi-envelope"></i> Email
+    </a>
+    <a class="hero-btn" href="https://wa.me/919060503337" target="_blank" rel="noopener">
+      <i class="bi bi-whatsapp"></i> WhatsApp
     </a>
     <a class="hero-btn" href="https://linkedin.com/in/roheetraaz" target="_blank" rel="noopener">
       <i class="bi bi-linkedin"></i> LinkedIn
     </a>
     <a class="hero-btn" href="https://github.com/roheetraaz" target="_blank" rel="noopener">
       <i class="bi bi-github"></i> GitHub
+    </a>
+    <a class="hero-btn" href="https://instagram.com/roheetraaz" target="_blank" rel="noopener">
+      <i class="bi bi-instagram"></i> Instagram
     </a>
     <a class="hero-btn" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">
       <i class="bi bi-code-slash"></i> LeetCode
@@ -31,26 +37,59 @@ toc: false
 
 <section class="impact-strip" aria-label="Key Impact Metrics">
   <div class="impact-card">
+    <div class="impact-metric">20%</div>
+    <div class="impact-label">Dormant Accounts Re-engaged</div>
+    <div class="impact-sub">Identified 12+ month inactive buyers via purchase-frequency analytics to drive targeted retention campaigns.</div>
+  </div>
+  <div class="impact-card">
     <div class="impact-metric">$1M / mo</div>
-    <div class="impact-label">Loss Reduction</div>
-    <div class="impact-sub">Identified high-return product categories across 100,000+ transactions via Power BI Composite Models.</div>
+    <div class="impact-label">Return Loss Reduction</div>
+    <div class="impact-sub">Analyzed 100K+ returned &amp; discounted orders to drive targeted SKU discontinuations and margin recovery.</div>
   </div>
   <div class="impact-card">
     <div class="impact-metric">+30% CEI</div>
-    <div class="impact-label">Collection Effectiveness</div>
-    <div class="impact-sub">Integrated Salesforce CRM &amp; AR KPIs (DSO, CEI) to prioritize overdue follow-ups and cash flow.</div>
+    <div class="impact-label">Working Capital Lift</div>
+    <div class="impact-sub">Integrated Salesforce CRM &amp; financial AR KPIs (DSO, CEI) to prioritize overdue follow-ups and cash flow.</div>
   </div>
   <div class="impact-card">
     <div class="impact-metric">Top 1%</div>
     <div class="impact-label">WorldQuant Alpha Challenge</div>
-    <div class="impact-sub">Ranked Top 300 globally out of 33,000 participants; developed 10+ statistical alphas.</div>
-  </div>
-  <div class="impact-card">
-    <div class="impact-metric">1900+</div>
-    <div class="impact-label">LeetCode Knight</div>
-    <div class="impact-sub">500+ algorithmic problems solved; JEE Advanced AIR 9887 (Top 1%).</div>
+    <div class="impact-sub">Top 300 of 33,000 participants globally; 10+ alphas built alongside LeetCode Knight (1900+).</div>
   </div>
 </section>
+```
+
+## Focus Areas {.section-heading}
+
+```{=html}
+<div class="focus-grid">
+  <a class="focus-card" href="product/index.html">
+    <div>
+      <div class="focus-order">01 · Primary Focus</div>
+      <div class="focus-title">Product Analytics</div>
+      <div class="focus-desc">Retention &amp; cohort analysis, new-SKU launch &amp; cannibalization risk (50+ SKUs), KPI metric trees, experimentation, and self-serve BI adoption (250+ enterprise users).</div>
+    </div>
+    <div class="focus-cta">Explore Product Analytics &rarr;</div>
+  </a>
+
+  <a class="focus-card" href="analytics/index.html">
+    <div>
+      <div class="focus-order">02 · Core Strength</div>
+      <div class="focus-title">Business Analytics</div>
+      <div class="focus-desc">Price elasticity across 1,000+ SKUs, working capital diagnostics (DSO/CEI), return-rate audits, macro forecasting (CPI, GDP, US Labor), and SQL/Snowflake/Airflow pipelines.</div>
+    </div>
+    <div class="focus-cta">Explore Business Analytics &rarr;</div>
+  </a>
+
+  <a class="focus-card" href="quant/index.html">
+    <div>
+      <div class="focus-order">03 · Research &amp; Markets</div>
+      <div class="focus-title">Quantitative Finance</div>
+      <div class="focus-desc">HMM volatility regime rotation, Heston/Bates/Merton stochastic pricing, CIR interest-rate simulation, lattice delta hedging, and systematic alpha generation.</div>
+    </div>
+    <div class="focus-cta">Explore Quant Projects &rarr;</div>
+  </a>
+</div>
 ```
 
 ## Professional Experience {.section-heading}
@@ -62,14 +101,18 @@ toc: false
     <span class="resume-date">May 2024 – Aug 2026</span>
   </div>
   <div class="resume-role">
-    <span>Associate I – Analytics &amp; Business Intelligence (Promoted from Data Analyst II)</span>
+    <span>Associate I – Analytics &amp; Business Intelligence (Promoted from Data Analyst II · Top 10% of cohort)</span>
     <span>Hyderabad, India</span>
   </div>
   <ul class="resume-bullets">
-    <li>Designed an Accounts Receivable dashboard integrating Salesforce CRM data to track working capital KPIs (<strong>DSO</strong>, <strong>CEI</strong>), prioritizing overdue follow-ups, enabling cash flow visibility, and increasing <strong>CEI by 30%</strong>.</li>
-    <li>Analyzed over <strong>100,000 transactional records</strong> using Power BI Composite Models to identify high-return product categories, driving targeted SKU discontinuations and reducing operational losses by <strong>$1M per month</strong>.</li>
-    <li>Engineered a dynamic price sensitivity model for over <strong>1,000 SKUs</strong> to evaluate YoY price changes, optimize gross margins, and quantify revenue impact, accelerating strategic pricing decisions by <strong>50%</strong>.</li>
-    <li>Conducted financial fact-pack analysis and forecasting using historical data, client-specific drivers, and macroeconomic indicators, improving revenue projection accuracy by <strong>10 percentage points</strong>.</li>
+    <li><strong>Retention &amp; Customer Analytics:</strong> Analyzed customer transaction and purchase-frequency patterns to identify buyers inactive for 12+ months, supporting targeted retention campaigns that re-engaged <strong>20% of dormant accounts</strong>.</li>
+    <li><strong>Launch Planning &amp; Cannibalization:</strong> Developed demand and launch-planning analytics across <strong>50+ new SKUs</strong>, evaluating projected <strong>12% cannibalization risk</strong> and improving inventory planning by <strong>20%</strong>.</li>
+    <li><strong>Returns &amp; SKU Rationalization:</strong> Analyzed <strong>100K+ returned and discounted orders</strong> to identify high-return product categories and support targeted SKU discontinuations, contributing to a <strong>$1M monthly reduction in returns</strong>.</li>
+    <li><strong>Pricing &amp; Margin Optimization:</strong> Built a price sensitivity model covering <strong>1,000+ SKUs</strong> to quantify the revenue impact of YoY price changes across regions, reducing decision turnaround time by <strong>50%</strong> while safeguarding gross margins.</li>
+    <li><strong>Working Capital &amp; CRM Analytics:</strong> Integrated Salesforce CRM and financial data into an Accounts Receivable dashboard tracking working capital KPIs (<strong>DSO, CEI</strong>), improving overdue follow-up prioritization and increasing Collection Effectiveness Index by <strong>30%</strong>.</li>
+    <li><strong>BI Performance &amp; Governance:</strong> Built and optimized Power BI composite models using Import Aggregations, DirectQuery, and semantic models, improving dashboard refresh performance and load time by <strong>3x</strong>; implemented <strong>RLS &amp; OLS</strong> across 4+ organizational tiers, protecting 15+ sensitive metrics for <strong>250+ enterprise users</strong>.</li>
+    <li><strong>Automated Data Pipelines:</strong> Built automated SQL and Snowflake data pipelines, integrating <strong>NetSuite</strong> data and orchestrating workflows using <strong>Airflow</strong> to support recurring reporting and reduce manual analysis effort by <strong>80%</strong>.</li>
+    <li><strong>Financial &amp; Macro Forecasting:</strong> Performed financial analysis and forecasting using historical trends, business drivers, and macroeconomic indicators (<strong>US Labor Data, CPI, GDP</strong>), improving revenue projection accuracy by <strong>10 percentage points</strong>.</li>
   </ul>
 </div>
 
@@ -116,6 +159,13 @@ toc: false
 
 ```{=html}
 <div class="two-col-grid">
+  <div class="cred-item">
+    <div>
+      <div class="cred-title">Fast-Track Promotion (Analyst II &rarr; Associate I)</div>
+      <div class="cred-meta">Accordion &middot; Within 1 Year (Top 10% of cohort) &middot; 2025</div>
+    </div>
+  </div>
+
   <div class="cred-item">
     <div>
       <div class="cred-title">Foundation of Financial Engineering</div>
@@ -177,13 +227,6 @@ toc: false
 
   <div class="cred-item">
     <div>
-      <div class="cred-title">Fast-Track Promotion (Analyst II &rarr; Associate I)</div>
-      <div class="cred-meta">Accordion &middot; Within 1 Year (Top 10% of cohort) &middot; 2025</div>
-    </div>
-  </div>
-
-  <div class="cred-item">
-    <div>
       <div class="cred-title">Regional Mathematics Olympiad (RMO)</div>
       <div class="cred-meta">6th State Rank &middot; 2017</div>
     </div>
@@ -196,7 +239,89 @@ toc: false
 ```{=html}
 <div class="skills-grid">
   <div class="skill-box">
-    <div class="skill-box-title">Quantitative Finance</div>
+    <div class="skill-box-title">Business &amp; Product Analysis</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Stakeholder Communication</span>
+      <span class="skill-pill">Requirement Gathering</span>
+      <span class="skill-pill">BRD</span>
+      <span class="skill-pill">FRD</span>
+      <span class="skill-pill">UAT</span>
+      <span class="skill-pill">Flow Diagrams</span>
+      <span class="skill-pill">Agile</span>
+      <span class="skill-pill">JIRA</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">Data Quality &amp; Analytics</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Data Validation</span>
+      <span class="skill-pill">Data Reconciliation</span>
+      <span class="skill-pill">Data Profiling</span>
+      <span class="skill-pill">Root-Cause Analysis (RCA)</span>
+      <span class="skill-pill">Anomaly Analysis</span>
+      <span class="skill-pill">KPI Monitoring</span>
+      <span class="skill-pill">Statistical Analysis</span>
+      <span class="skill-pill">Forecasting</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">Data Visualization &amp; BI</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Power BI (RLS, OLS, Semantic Models, Power BI Service, DirectQuery)</span>
+      <span class="skill-pill">Power Query</span>
+      <span class="skill-pill">DAX Studio</span>
+      <span class="skill-pill">Excel (Advanced Macros/VBA)</span>
+      <span class="skill-pill">Tableau</span>
+      <span class="skill-pill">Looker</span>
+      <span class="skill-pill">Paginated Reports</span>
+      <span class="skill-pill">NetSuite</span>
+      <span class="skill-pill">SAP</span>
+      <span class="skill-pill">QlikView</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">Programming &amp; Data Processing</div>
+    <div class="skill-pills">
+      <span class="skill-pill">SQL (CTEs, Window Functions)</span>
+      <span class="skill-pill">Python (Pandas, NumPy, Matplotlib, Seaborn, QuantLib)</span>
+      <span class="skill-pill">R</span>
+      <span class="skill-pill">C++</span>
+      <span class="skill-pill">DAX</span>
+      <span class="skill-pill">Power Query M</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">Data Engineering</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Snowflake</span>
+      <span class="skill-pill">MS SQL Server</span>
+      <span class="skill-pill">Microsoft Fabric</span>
+      <span class="skill-pill">ETL / ELT</span>
+      <span class="skill-pill">Data Pipelines</span>
+      <span class="skill-pill">Airflow</span>
+      <span class="skill-pill">Data Integration</span>
+      <span class="skill-pill">Data Modeling</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="skill-box-title">AI &amp; Automation</div>
+    <div class="skill-pills">
+      <span class="skill-pill">Generative AI</span>
+      <span class="skill-pill">RAG</span>
+      <span class="skill-pill">MCP</span>
+      <span class="skill-pill">Power Automate</span>
+      <span class="skill-pill">AI-assisted Analytics</span>
+      <span class="skill-pill">Workflow Automation</span>
+    </div>
+  </div>
+
+  <div class="skill-box skill-box-wide">
+    <div class="skill-box-title">Quantitative Finance &amp; Relevant Coursework</div>
     <div class="skill-pills">
       <span class="skill-pill">Stochastic Calculus</span>
       <span class="skill-pill">Derivative Pricing</span>
@@ -207,41 +332,63 @@ toc: false
       <span class="skill-pill">Credit Risk Analysis</span>
       <span class="skill-pill">Systematic Trading</span>
       <span class="skill-pill">Alpha Generation</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">Programming Languages</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Python (Pandas, NumPy, Matplotlib, Seaborn, QuantLib)</span>
-      <span class="skill-pill">C++</span>
-      <span class="skill-pill">SQL</span>
-      <span class="skill-pill">DAX</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">Data Engineering &amp; BI</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Snowflake</span>
-      <span class="skill-pill">MS SQL Server</span>
-      <span class="skill-pill">Power BI</span>
-      <span class="skill-pill">Advanced Excel (VBA)</span>
-      <span class="skill-pill">Semantic Models</span>
-      <span class="skill-pill">DirectQuery</span>
-      <span class="skill-pill">ETL</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">Quantitative Coursework</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Credit Risk &amp; Financing</span>
       <span class="skill-pill">Portfolio Returns</span>
       <span class="skill-pill">Financial Econometrics (ARMA, GARCH, Cointegration)</span>
-      <span class="skill-pill">Probability &amp; Statistics</span>
-      <span class="skill-pill">Operations Research</span>
     </div>
   </div>
+</div>
+```
+
+## Connect & Socials {.section-heading}
+
+```{=html}
+<div class="socials-grid">
+  <a class="social-card" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener">
+    <span class="social-icon"><i class="bi bi-envelope"></i></span>
+    <div>
+      <div class="social-name">Email</div>
+      <div class="social-handle">roheetraaz@gmail.com</div>
+    </div>
+  </a>
+
+  <a class="social-card" href="https://wa.me/919060503337" target="_blank" rel="noopener">
+    <span class="social-icon social-icon-whatsapp"><i class="bi bi-whatsapp"></i></span>
+    <div>
+      <div class="social-name">WhatsApp</div>
+      <div class="social-handle">+91-9060503337</div>
+    </div>
+  </a>
+
+  <a class="social-card" href="https://instagram.com/roheetraaz" target="_blank" rel="noopener">
+    <span class="social-icon social-icon-insta"><i class="bi bi-instagram"></i></span>
+    <div>
+      <div class="social-name">Instagram</div>
+      <div class="social-handle">@roheetraaz</div>
+    </div>
+  </a>
+
+  <a class="social-card" href="https://linkedin.com/in/roheetraaz" target="_blank" rel="noopener">
+    <span class="social-icon"><i class="bi bi-linkedin"></i></span>
+    <div>
+      <div class="social-name">LinkedIn</div>
+      <div class="social-handle">in/roheetraaz</div>
+    </div>
+  </a>
+
+  <a class="social-card" href="https://github.com/roheetraaz" target="_blank" rel="noopener">
+    <span class="social-icon"><i class="bi bi-github"></i></span>
+    <div>
+      <div class="social-name">GitHub</div>
+      <div class="social-handle">@roheetraaz</div>
+    </div>
+  </a>
+
+  <a class="social-card" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">
+    <span class="social-icon"><i class="bi bi-code-slash"></i></span>
+    <div>
+      <div class="social-name">LeetCode</div>
+      <div class="social-handle">Knight · 1900+ Rating</div>
+    </div>
+  </a>
 </div>
 ```
