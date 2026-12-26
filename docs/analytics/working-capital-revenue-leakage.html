@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated Snowflake/Airflow pipelines (80% effort cut).">
+<meta name="description" content="Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated SQL/Snowflake pipelines (80% effort cut).">
 
 <title>Working Capital, Returns Audit &amp; BI Automation – Rohit Raj</title>
 <style>
@@ -190,7 +190,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="quarto-category">Working Capital</div>
     <div class="quarto-category">DSO &amp; CEI</div>
     <div class="quarto-category">Snowflake</div>
-    <div class="quarto-category">Airflow</div>
+    <div class="quarto-category">SQL</div>
     <div class="quarto-category">Power BI</div>
     <div class="quarto-category">Forecasting</div>
   </div>
@@ -198,7 +198,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated Snowflake/Airflow pipelines (80% effort cut).
+    Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated SQL/Snowflake pipelines (80% effort cut).
   </div>
 </div>
 
@@ -249,12 +249,12 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Returns &amp; SKU Rationalization:</strong> Audited <strong>100K+ returned and discounted orders</strong> to pinpoint high-return categories and inform targeted SKU discontinuations.</li>
 <li><strong>Working Capital Analytics:</strong> Integrated <strong>Salesforce CRM</strong> and financial data into an Accounts Receivable dashboard tracking <strong>DSO</strong> and <strong>CEI</strong>.</li>
 <li><strong>BI Scale &amp; Governance:</strong> Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with <strong>RLS &amp; OLS</strong> across 4+ tiers for <strong>250+ enterprise users</strong>.</li>
-<li><strong>Pipeline Automation &amp; Macro Forecasting:</strong> Automated SQL/Snowflake pipelines integrating <strong>NetSuite</strong> via <strong>Airflow</strong>, and built revenue forecasts incorporating <strong>US Labor Data, CPI, and GDP</strong>.</li>
+<li><strong>Pipeline Automation &amp; Macro Forecasting:</strong> Automated SQL and Snowflake pipelines integrating <strong>NetSuite</strong>, and built revenue forecasts incorporating <strong>US Labor Data, CPI, and GDP</strong>.</li>
 </ul>
 </section>
 <section id="tools" class="level2">
 <h2 class="anchored" data-anchor-id="tools">Tools</h2>
-<p><code>Snowflake</code> · <code>Airflow</code> · <code>SQL</code> · <code>NetSuite</code> · <code>Salesforce CRM</code> · <code>Power BI (RLS/OLS, DirectQuery)</code></p>
+<p><code>Snowflake</code> · <code>SQL</code> · <code>NetSuite</code> · <code>Salesforce CRM</code> · <code>Power BI (RLS/OLS, DirectQuery)</code></p>
 </section>
 <section id="measured-impact" class="level2">
 <h2 class="anchored" data-anchor-id="measured-impact">Measured Impact</h2>
@@ -304,6 +304,25 @@ ul.task-list li input[type="checkbox"] {
     navRight.prepend(li);
   }
   setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+
+  // 0b. Always-visible floating Quick Contact dock (WhatsApp + Email) bottom-right
+  if (!document.getElementById('rr-fab-dock')) {
+    const dock = document.createElement('div');
+    dock.id = 'rr-fab-dock';
+    dock.className = 'rr-fab-dock';
+    dock.setAttribute('aria-label', 'Quick contact');
+    dock.innerHTML = `
+      <a class="rr-fab rr-fab-email" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener" aria-label="Email roheetraaz@gmail.com">
+        <span class="rr-fab-label">Email</span>
+        <i class="bi bi-envelope-fill"></i>
+      </a>
+      <a class="rr-fab rr-fab-wa" href="https://wa.me/919060503337" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <span class="rr-fab-label">WhatsApp</span>
+        <i class="bi bi-whatsapp"></i>
+      </a>
+    `;
+    document.body.appendChild(dock);
+  }
 
   // 1. Scroll state for sticky navbar
   const header = document.getElementById('quarto-header');

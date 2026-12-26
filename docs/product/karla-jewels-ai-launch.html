@@ -292,6 +292,25 @@ ul.task-list li input[type="checkbox"] {
   }
   setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
 
+  // 0b. Always-visible floating Quick Contact dock (WhatsApp + Email) bottom-right
+  if (!document.getElementById('rr-fab-dock')) {
+    const dock = document.createElement('div');
+    dock.id = 'rr-fab-dock';
+    dock.className = 'rr-fab-dock';
+    dock.setAttribute('aria-label', 'Quick contact');
+    dock.innerHTML = `
+      <a class="rr-fab rr-fab-email" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener" aria-label="Email roheetraaz@gmail.com">
+        <span class="rr-fab-label">Email</span>
+        <i class="bi bi-envelope-fill"></i>
+      </a>
+      <a class="rr-fab rr-fab-wa" href="https://wa.me/919060503337" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <span class="rr-fab-label">WhatsApp</span>
+        <i class="bi bi-whatsapp"></i>
+      </a>
+    `;
+    document.body.appendChild(dock);
+  }
+
   // 1. Scroll state for sticky navbar
   const header = document.getElementById('quarto-header');
   const onScroll = () => {

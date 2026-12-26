@@ -222,7 +222,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="QWlyZmxvdw==">Airflow <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RFNPJTIwJTI2JTIwQ0VJ">DSO &amp; CEI <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RWxhc3RpY2l0eQ==">Elasticity <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Rm9yZWNhc3Rpbmc=">Forecasting <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UG93ZXIlMjBCSQ==">Power BI <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UHJpY2luZyUyMEFuYWx5dGljcw==">Pricing Analytics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U25vd2ZsYWtl">Snowflake <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U1FM">SQL <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V29ya2luZyUyMENhcGl0YWw=">Working Capital <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RFNPJTIwJTI2JTIwQ0VJ">DSO &amp; CEI <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RWxhc3RpY2l0eQ==">Elasticity <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Rm9yZWNhc3Rpbmc=">Forecasting <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UG93ZXIlMjBCSQ==">Power BI <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UHJpY2luZyUyMEFuYWx5dGljcw==">Pricing Analytics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U25vd2ZsYWtl">Snowflake <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U1FM">SQL <span class="quarto-category-count">(2)</span></div><div class="category" data-category="V29ya2luZyUyMENhcGl0YWw=">Working Capital <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
@@ -283,7 +283,7 @@ May 1, 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="V29ya2luZyUyMENhcGl0YWwlMkNEU08lMjAlMjYlMjBDRUklMkNTbm93Zmxha2UlMkNBaXJmbG93JTJDUG93ZXIlMjBCSSUyQ0ZvcmVjYXN0aW5n" data-listing-date-sort="1772303400000" data-listing-file-modified-sort="1798282052730" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="254">
+<div class="g-col-1" data-index="1" data-categories="V29ya2luZyUyMENhcGl0YWwlMkNEU08lMjAlMjYlMjBDRUklMkNTbm93Zmxha2UlMkNTUUwlMkNQb3dlciUyMEJJJTJDRm9yZWNhc3Rpbmc=" data-listing-date-sort="1772303400000" data-listing-file-modified-sort="1798288673829" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="252">
 <a href="../analytics/working-capital-revenue-leakage.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -298,7 +298,7 @@ Working Capital, Returns Audit &amp; BI Automation
 
 <div class="listing-category" onclick="window.quartoListingCategory('U25vd2ZsYWtl'); return false;">Snowflake</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('QWlyZmxvdw=='); return false;">Airflow</div>
+<div class="listing-category" onclick="window.quartoListingCategory('U1FM'); return false;">SQL</div>
 
 <div class="listing-category" onclick="window.quartoListingCategory('UG93ZXIlMjBCSQ=='); return false;">Power BI</div>
 
@@ -306,7 +306,7 @@ Working Capital, Returns Audit &amp; BI Automation
 
 </div>
 <div class="card-text listing-description">
-<p>Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated Snowflake/Airflow pipelines (80% effort cut).</p>
+<p>Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated SQL/Snowflake pipelines (80% effort cut).</p>
 </div>
 <div class="card-attribution card-text-small end">
 <div class="listing-date">
@@ -350,6 +350,25 @@ Mar 1, 2026
     navRight.prepend(li);
   }
   setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+
+  // 0b. Always-visible floating Quick Contact dock (WhatsApp + Email) bottom-right
+  if (!document.getElementById('rr-fab-dock')) {
+    const dock = document.createElement('div');
+    dock.id = 'rr-fab-dock';
+    dock.className = 'rr-fab-dock';
+    dock.setAttribute('aria-label', 'Quick contact');
+    dock.innerHTML = `
+      <a class="rr-fab rr-fab-email" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener" aria-label="Email roheetraaz@gmail.com">
+        <span class="rr-fab-label">Email</span>
+        <i class="bi bi-envelope-fill"></i>
+      </a>
+      <a class="rr-fab rr-fab-wa" href="https://wa.me/919060503337" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <span class="rr-fab-label">WhatsApp</span>
+        <i class="bi bi-whatsapp"></i>
+      </a>
+    `;
+    document.body.appendChild(dock);
+  }
 
   // 1. Scroll state for sticky navbar
   const header = document.getElementById('quarto-header');

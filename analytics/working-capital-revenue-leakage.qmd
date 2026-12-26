@@ -2,8 +2,8 @@
 title: "Working Capital, Returns Audit & BI Automation"
 date: "2026-03-01"
 date-format: "MMM YYYY"
-description: "Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated Snowflake/Airflow pipelines (80% effort cut)."
-categories: [Working Capital, DSO & CEI, Snowflake, Airflow, Power BI, Forecasting]
+description: "Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated SQL/Snowflake pipelines (80% effort cut)."
+categories: [Working Capital, DSO & CEI, Snowflake, SQL, Power BI, Forecasting]
 toc: true
 ---
 
@@ -37,11 +37,11 @@ Leadership faced four intertwined bottlenecks: high return-driven operational lo
 - **Returns & SKU Rationalization:** Audited **100K+ returned and discounted orders** to pinpoint high-return categories and inform targeted SKU discontinuations.
 - **Working Capital Analytics:** Integrated **Salesforce CRM** and financial data into an Accounts Receivable dashboard tracking **DSO** and **CEI**.
 - **BI Scale & Governance:** Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with **RLS & OLS** across 4+ tiers for **250+ enterprise users**.
-- **Pipeline Automation & Macro Forecasting:** Automated SQL/Snowflake pipelines integrating **NetSuite** via **Airflow**, and built revenue forecasts incorporating **US Labor Data, CPI, and GDP**.
+- **Pipeline Automation & Macro Forecasting:** Automated SQL and Snowflake pipelines integrating **NetSuite**, and built revenue forecasts incorporating **US Labor Data, CPI, and GDP**.
 
 ## Tools
 
-`Snowflake` · `Airflow` · `SQL` · `NetSuite` · `Salesforce CRM` · `Power BI (RLS/OLS, DirectQuery)`
+`Snowflake` · `SQL` · `NetSuite` · `Salesforce CRM` · `Power BI (RLS/OLS, DirectQuery)`
 
 ## Measured Impact
 

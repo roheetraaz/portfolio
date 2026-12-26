@@ -154,7 +154,7 @@ toc: false
           <span class="rr-pillar-icon"><i class="bi bi-speedometer2"></i></span>
           <div>
             <div class="rr-pillar-title">Decision Velocity</div>
-            <p class="rr-pillar-sub">50% faster pricing decisions &middot; 80% less manual reporting via automated SQL, Snowflake &amp; Airflow pipelines.</p>
+            <p class="rr-pillar-sub">50% faster pricing decisions &middot; 80% less manual reporting via automated SQL &amp; Snowflake pipelines.</p>
           </div>
         </div>
         <div class="rr-pillar-row">
@@ -237,7 +237,7 @@ toc: false
           </div>
           <div class="rr-exp-num">02 &middot; Core Strength</div>
           <h3 class="rr-exp-title">Business Analytics</h3>
-          <p class="rr-exp-desc">Pricing elasticity across 1,000+ SKUs, working capital KPIs (DSO/CEI), returns audits, macro forecasting, and automated Snowflake/Airflow pipelines.</p>
+          <p class="rr-exp-desc">Pricing elasticity across 1,000+ SKUs, working capital KPIs (DSO/CEI), returns audits, macro forecasting, and automated SQL/Snowflake pipelines.</p>
           <div class="rr-exp-tags">
             <span>Pricing</span>
             <span>DSO / CEI</span>
@@ -430,7 +430,7 @@ toc: false
           <h3 class="rr-proj-title">Working Capital, Returns Audit &amp; BI Scale</h3>
           <div class="rr-proj-structured">
             <div><strong>Problem:</strong> High return losses, slow overdue collections, and manual ERP/CRM reporting bottlenecked leadership decisions.</div>
-            <div><strong>Approach:</strong> Integrated Salesforce, NetSuite, and Snowflake/Airflow pipelines into RLS/OLS-governed Power BI composite models.</div>
+            <div><strong>Approach:</strong> Integrated Salesforce, NetSuite, and SQL/Snowflake pipelines into RLS/OLS-governed Power BI composite models.</div>
           </div>
           <div class="rr-proj-kpis">
             <div class="rr-proj-kpi">
@@ -444,7 +444,7 @@ toc: false
           </div>
         </div>
         <div class="rr-proj-foot">
-          <div class="rr-proj-tools"><span>Snowflake</span><span>Airflow</span><span>NetSuite</span><span>RLS/OLS</span></div>
+          <div class="rr-proj-tools"><span>Snowflake</span><span>SQL</span><span>NetSuite</span><span>RLS/OLS</span></div>
           <a class="rr-proj-cta" href="analytics/working-capital-revenue-leakage.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
         </div>
       </article>
@@ -579,7 +579,7 @@ toc: false
           </div>
           <span class="rr-tl-date">May 2024 - Jun 2025</span>
         </div>
-        <p class="rr-tl-summary">Owned working-capital analytics, automated Snowflake/Airflow pipelines, and macroeconomic revenue forecasting.</p>
+        <p class="rr-tl-summary">Owned working-capital analytics, automated SQL/Snowflake pipelines, and macroeconomic revenue forecasting.</p>
         <div class="rr-tl-badges">
           <span>+30% CEI</span>
           <span>80% Less Manual Effort</span>
@@ -591,7 +591,7 @@ toc: false
         <div class="rr-tl-body">
           <ul>
             <li><strong>Working Capital (DSO, CEI):</strong> Integrated Salesforce CRM and financial data into an AR dashboard prioritizing overdue accounts, raising <strong>CEI by 30%</strong>.</li>
-            <li><strong>Data Pipeline Automation:</strong> Built automated SQL, Snowflake, and Airflow pipelines integrating <strong>NetSuite</strong>, reducing recurring manual analysis effort by <strong>80%</strong>.</li>
+            <li><strong>Data Pipeline Automation:</strong> Built automated SQL and Snowflake pipelines integrating <strong>NetSuite</strong>, reducing recurring manual analysis effort by <strong>80%</strong>.</li>
             <li><strong>Macro Forecasting:</strong> Incorporated US Labor Data, CPI, and GDP with historical business drivers to improve revenue projection accuracy by <strong>10 percentage points</strong>.</li>
           </ul>
         </div>
@@ -715,7 +715,6 @@ toc: false
           <span class="rr-pill is-core">Snowflake</span>
           <span class="rr-pill">MS SQL Server</span>
           <span class="rr-pill">Microsoft Fabric</span>
-          <span class="rr-pill">Airflow</span>
           <span class="rr-pill">ETL / ELT Pipelines</span>
           <span class="rr-pill">Data Modeling</span>
           <span class="rr-pill">NetSuite</span>
