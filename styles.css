@@ -2307,3 +2307,135 @@ html[data-theme="light"] .rr-browser-frame {
 html[data-theme="light"] .rr-browser-url {
   background: #ffffff;
 }
+
+/* ==========================================================================
+   V4 POLISH: THEME PILL, FOOTER CLEARANCE & "MORE CASE STUDIES" STRIP
+   ========================================================================== */
+.rr-theme-toggle {
+  width: auto !important;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 0.78rem !important;
+  gap: 0.42rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.rr-theme-lbl {
+  display: inline;
+}
+
+@media (max-width: 1120px) and (min-width: 992px) {
+  .rr-theme-lbl { display: none; }
+  .rr-theme-toggle { padding: 0 0.55rem !important; }
+}
+
+/* Keep floating bottom-right WhatsApp/Email dock from ever overlapping footer links */
+.nav-footer {
+  padding-right: clamp(5.8rem, 8vw, 6.6rem) !important;
+}
+
+@media (max-width: 576px) {
+  .nav-footer {
+    padding-right: 1rem !important;
+    padding-bottom: 5.8rem !important;
+  }
+}
+
+/* Bottom "Other Case Studies & Shipped Builds" navigation grid */
+.rr-more-cases {
+  margin-top: 2.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-strong);
+}
+
+.rr-more-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.35rem;
+}
+
+.rr-more-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  font-weight: 700;
+  margin: 0;
+  border: none !important;
+  padding: 0 !important;
+  color: var(--text);
+}
+
+.rr-more-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 980px) {
+  .rr-more-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .rr-more-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rr-more-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.25rem;
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: transform 0.22s var(--ease), border-color 0.22s var(--ease), background 0.22s var(--ease);
+}
+
+.rr-more-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(56, 189, 248, 0.45);
+  background: var(--bg-card-hover);
+}
+
+.rr-more-card-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.28;
+  margin-bottom: 0.4rem;
+}
+
+.rr-more-card-desc {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.48;
+  margin-bottom: 0.85rem;
+}
+
+.rr-more-card-cta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--blue);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.rr-more-card:hover .rr-more-card-cta {
+  color: var(--lime);
+}
+
+html[data-theme="light"] .rr-more-card:hover {
+  border-color: rgba(2, 132, 199, 0.45);
+}

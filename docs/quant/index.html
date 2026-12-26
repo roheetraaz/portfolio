@@ -105,8 +105,10 @@ ul.task-list li input[type="checkbox"] {
     const saved = localStorage.getItem('rr-theme');
     const theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
     document.documentElement.setAttribute('data-theme', theme);
+    document.documentElement.setAttribute('data-bs-theme', theme);
   } catch (e) {
     document.documentElement.setAttribute('data-theme', 'dark');
+    document.documentElement.setAttribute('data-bs-theme', 'dark');
   }
 })();
 </script>
@@ -318,15 +320,30 @@ Sep 1, 2026
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->
+<div id="rr-fab-dock" class="rr-fab-dock" aria-label="Quick contact">
+  <a class="rr-fab rr-fab-email" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener" aria-label="Email roheetraaz@gmail.com" title="Email roheetraaz@gmail.com">
+    <span class="rr-fab-label">Email</span>
+    <i class="bi bi-envelope-fill"></i>
+  </a>
+  <a class="rr-fab rr-fab-wa" href="https://wa.me/919060503337" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp +91-9060503337">
+    <span class="rr-fab-label">WhatsApp</span>
+    <i class="bi bi-whatsapp"></i>
+  </a>
+</div>
 <script>
 (() => {
   const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const isLight = () => document.documentElement.getAttribute('data-theme') === 'light';
 
-  // 0. Theme Toggle Button (Light / Dark) injected into navbar
+  // 0. Theme Toggle Button (Light / Dark) synced with data-theme, data-bs-theme, and body class
   const navRight = document.querySelector('.navbar-nav.ms-auto') || document.querySelector('#navbarCollapse .navbar-nav:last-of-type');
   const setTheme = (t) => {
     document.documentElement.setAttribute('data-theme', t);
+    document.documentElement.setAttribute('data-bs-theme', t);
+    if (document.body) {
+      document.body.classList.toggle('quarto-light', t === 'light');
+      document.body.classList.toggle('quarto-dark', t === 'dark');
+    }
     try { localStorage.setItem('rr-theme', t); } catch (e) {}
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', t === 'light' ? '#f8fafc' : '#08090c');
@@ -334,7 +351,9 @@ Sep 1, 2026
     if (btn) {
       btn.setAttribute('aria-label', t === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
       btn.setAttribute('title', t === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
-      btn.innerHTML = t === 'light' ? '<i class="bi bi-moon-stars"></i>' : '<i class="bi bi-sun"></i>';
+      btn.innerHTML = t === 'light'
+        ? '<i class="bi bi-moon-stars"></i><span class="rr-theme-lbl">Dark</span>'
+        : '<i class="bi bi-sun"></i><span class="rr-theme-lbl">Light</span>';
     }
   };
   if (navRight && !document.getElementById('rr-theme-toggle')) {
@@ -350,23 +369,48 @@ Sep 1, 2026
   }
   setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
 
-  // 0b. Always-visible floating Quick Contact dock (WhatsApp + Email) bottom-right
-  if (!document.getElementById('rr-fab-dock')) {
-    const dock = document.createElement('div');
-    dock.id = 'rr-fab-dock';
-    dock.className = 'rr-fab-dock';
-    dock.setAttribute('aria-label', 'Quick contact');
-    dock.innerHTML = `
-      <a class="rr-fab rr-fab-email" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener" aria-label="Email roheetraaz@gmail.com">
-        <span class="rr-fab-label">Email</span>
-        <i class="bi bi-envelope-fill"></i>
-      </a>
-      <a class="rr-fab rr-fab-wa" href="https://wa.me/919060503337" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <span class="rr-fab-label">WhatsApp</span>
-        <i class="bi bi-whatsapp"></i>
-      </a>
-    `;
-    document.body.appendChild(dock);
+  // 0b. Auto-inject "More Case Studies & Shipped Builds" at bottom of every case study page
+  if (document.body && document.body.classList.contains('rr-case-page') && !document.getElementById('rr-more-cases')) {
+    const main = document.querySelector('main.content');
+    const allCases = [
+      { path: 'product/karla-jewels-ai-launch.html', badge: 'AI & Launch', lime: true, impact: '5-Day Launch', title: 'AI-Powered E-commerce Brand Launch | Karla Jewels', desc: 'Shopify store, 70 structured SKUs, AI promo videos & manual QA shipped in 5 days.' },
+      { path: 'product/ab-experimentation-funnel.html', badge: 'Product Analytics', lime: false, impact: '20% Re-engaged', title: 'Customer Retention & Dormant Account Re-engagement', desc: 'Purchase-frequency cohorts isolating 12+ month inactive buyers for win-back campaigns.' },
+      { path: 'product/product-teardown-metric-tree.html', badge: 'Product Strategy', lime: false, impact: '+20% Planning', title: 'New-SKU Launch Planning & Cannibalization Model', desc: 'Demand analytics across 50+ SKUs quantifying 12% substitution risk and driver trees.' },
+      { path: 'analytics/pricing-elasticity-margin.html', badge: 'Business Analytics', lime: false, impact: '50% Faster', title: 'Pricing Elasticity & Margin Optimization', desc: 'Dynamic price sensitivity across 1,000+ SKUs protecting gross margins across regions.' },
+      { path: 'analytics/working-capital-revenue-leakage.html', badge: 'BI & Operations', lime: false, impact: '$1M/mo Saved', title: 'Working Capital, Returns Audit & BI Automation', desc: 'Salesforce AR KPIs (+30% CEI), 100K+ returns audit & automated SQL/Snowflake pipelines.' },
+      { path: 'quant/regime-multi-asset-allocation.html', badge: 'Exploring · Quant', lime: true, impact: 'Nov 2026', title: 'Regime-Based Multi-Asset Portfolio Allocation', desc: 'VIX HMM/Markov Chain regimes driving a 1-day lagged TLT/GLD/SPY rotation backtest.' },
+      { path: 'quant/stochastic-derivatives-cir.html', badge: 'Exploring · Quant', lime: true, impact: 'Sep 2026', title: 'Stochastic Derivatives, Exotic Pricing & CIR Modeling', desc: 'Heston/Bates Fourier calibration, exotic Monte Carlo payoffs & 100K-path CIR simulation.' }
+    ];
+    const current = window.location.pathname.replace(/\\/g, '/');
+    const others = allCases.filter(c => !current.endsWith('/' + c.path) && !current.endsWith(c.path));
+    if (main && others.length) {
+      const sec = document.createElement('section');
+      sec.id = 'rr-more-cases';
+      sec.className = 'rr-more-cases';
+      sec.innerHTML = `
+        <div class="rr-more-head">
+          <div>
+            <div class="rr-eyebrow" style="margin-bottom:0.35rem;">Keep Exploring</div>
+            <h2 class="rr-more-title">Other Case Studies &amp; Shipped Builds</h2>
+          </div>
+          <a class="rr-case-back" style="margin-bottom:0;" href="../index.html#projects">All Projects <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="rr-more-grid">
+          ${others.map(c => `
+            <a class="rr-more-card" href="../${c.path}">
+              <div class="rr-proj-top" style="margin-bottom:0.65rem;">
+                <span class="rr-proj-badge${c.lime ? ' is-lime' : ''}">${c.badge}</span>
+                <span class="rr-proj-impact">${c.impact}</span>
+              </div>
+              <div class="rr-more-card-title">${c.title}</div>
+              <div class="rr-more-card-desc">${c.desc}</div>
+              <span class="rr-more-card-cta">Open Case Study <i class="bi bi-arrow-up-right"></i></span>
+            </a>
+          `).join('')}
+        </div>
+      `;
+      main.appendChild(sec);
+    }
   }
 
   // 1. Scroll state for sticky navbar
