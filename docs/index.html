@@ -214,7 +214,7 @@ ul.task-list li input[type="checkbox"] {
             <span class="rr-panel-v accent-blue">+30%</span>
           </div>
           <div class="rr-panel-row">
-            <span class="rr-panel-k">Dormant Accounts Re-engaged</span>
+            <span class="rr-panel-k">Dormant Accounts Re‑engaged</span>
             <span class="rr-panel-v accent-lime">20%</span>
           </div>
           <div class="rr-panel-row">
@@ -262,7 +262,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="rr-metric-card rr-spotlight rr-reveal">
         <div class="rr-metric-idx"><span>01</span><span class="rr-metric-tag">Product</span></div>
         <div class="rr-metric-num is-lime" data-count-to="20" data-suffix="%">20%</div>
-        <div class="rr-metric-title">Dormant Accounts Re-engaged</div>
+        <div class="rr-metric-title">Dormant Accounts Re‑engaged</div>
         <p class="rr-metric-desc">Identified 12+ month inactive buyers via purchase-frequency analysis to power targeted win-back campaigns.</p>
       </div>
 
@@ -1015,8 +1015,18 @@ ul.task-list li input[type="checkbox"] {
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // 2. Scroll-triggered reveals
+  // 2. Scroll-triggered reveals (with instant reveal for in-view/anchor jumps)
   const reveals = document.querySelectorAll('.rr-reveal');
+  const revealInViewport = () => {
+    const h = window.innerHeight || document.documentElement.clientHeight;
+    reveals.forEach(el => {
+      if (el.classList.contains('is-visible')) return;
+      const r = el.getBoundingClientRect();
+      if (r.top < h + 120 && r.bottom > -120) {
+        el.classList.add('is-visible');
+      }
+    });
+  };
   if (reveals.length) {
     if (prefersReduced || !('IntersectionObserver' in window)) {
       reveals.forEach(el => el.classList.add('is-visible'));
@@ -1028,8 +1038,11 @@ ul.task-list li input[type="checkbox"] {
             obs.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
       reveals.forEach(el => io.observe(el));
+      revealInViewport();
+      window.addEventListener('hashchange', () => setTimeout(revealInViewport, 60), { passive: true });
+      window.addEventListener('load', () => setTimeout(revealInViewport, 120), { passive: true });
     }
   }
 

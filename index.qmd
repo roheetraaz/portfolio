@@ -56,7 +56,7 @@ toc: false
             <span class="rr-panel-v accent-blue">+30%</span>
           </div>
           <div class="rr-panel-row">
-            <span class="rr-panel-k">Dormant Accounts Re-engaged</span>
+            <span class="rr-panel-k">Dormant Accounts Re&#8209;engaged</span>
             <span class="rr-panel-v accent-lime">20%</span>
           </div>
           <div class="rr-panel-row">
@@ -104,7 +104,7 @@ toc: false
       <div class="rr-metric-card rr-spotlight rr-reveal">
         <div class="rr-metric-idx"><span>01</span><span class="rr-metric-tag">Product</span></div>
         <div class="rr-metric-num is-lime" data-count-to="20" data-suffix="%">20%</div>
-        <div class="rr-metric-title">Dormant Accounts Re-engaged</div>
+        <div class="rr-metric-title">Dormant Accounts Re&#8209;engaged</div>
         <p class="rr-metric-desc">Identified 12+ month inactive buyers via purchase-frequency analysis to power targeted win-back campaigns.</p>
       </div>
 

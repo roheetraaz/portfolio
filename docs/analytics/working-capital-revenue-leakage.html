@@ -275,8 +275,18 @@ ul.task-list li input[type="checkbox"] {
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // 2. Scroll-triggered reveals
+  // 2. Scroll-triggered reveals (with instant reveal for in-view/anchor jumps)
   const reveals = document.querySelectorAll('.rr-reveal');
+  const revealInViewport = () => {
+    const h = window.innerHeight || document.documentElement.clientHeight;
+    reveals.forEach(el => {
+      if (el.classList.contains('is-visible')) return;
+      const r = el.getBoundingClientRect();
+      if (r.top < h + 120 && r.bottom > -120) {
+        el.classList.add('is-visible');
+      }
+    });
+  };
   if (reveals.length) {
     if (prefersReduced || !('IntersectionObserver' in window)) {
       reveals.forEach(el => el.classList.add('is-visible'));
@@ -288,8 +298,11 @@ ul.task-list li input[type="checkbox"] {
             obs.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
       reveals.forEach(el => io.observe(el));
+      revealInViewport();
+      window.addEventListener('hashchange', () => setTimeout(revealInViewport, 60), { passive: true });
+      window.addEventListener('load', () => setTimeout(revealInViewport, 120), { passive: true });
     }
   }
 
