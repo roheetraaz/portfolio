@@ -13,3 +13,6 @@ listing:
 page-layout: full
 toc: false
 ---
+
+Looking for my quant-focused CV? Download [Rohit Raj — Quant Resume (PDF)](../assets/Rohit_Raj_Quant_Resume.pdf){target="_blank" rel="noopener"}.
+
