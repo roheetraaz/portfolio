@@ -21,7 +21,7 @@ toc: false
         <h1 class="rr-hero-name">Rohit Raj</h1>
         <h2 class="rr-hero-headline">Turning Data Into <span>Decisions.</span></h2>
         <p class="rr-hero-lead">
-          Working across <strong>Product Analytics</strong>, <strong>Business Analytics</strong>, and <strong>Quantitative Finance</strong>. IIT Bhubaneswar graduate helping teams unlock retention, margin, forecasting accuracy, and systematic insight from complex data.
+          Working across <strong>Product Analytics</strong>, <strong>Business Analytics</strong>, and <strong>AI &amp; Prompt Engineering</strong> - while actively building depth in <strong>Quantitative Finance</strong>. IIT Bhubaneswar graduate promoted in 1 year at Accordion.
         </p>
         <div class="rr-hero-ctas">
           <a class="rr-btn rr-btn-primary" href="#projects">
@@ -60,8 +60,8 @@ toc: false
             <span class="rr-panel-v accent-lime">20%</span>
           </div>
           <div class="rr-panel-row">
-            <span class="rr-panel-k">WorldQuant Alpha Challenge</span>
-            <span class="rr-panel-v accent-blue">Top 1%</span>
+            <span class="rr-panel-k">AI Brand Launch (Karla Jewels)</span>
+            <span class="rr-panel-v accent-blue">5 Days</span>
           </div>
           <div class="rr-panel-row">
             <span class="rr-panel-k">Career Progression</span>
@@ -95,9 +95,9 @@ toc: false
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">01 &middot; Proof of Impact</div>
-        <h2 class="rr-section-title">Outcomes Measured in Revenue, Retention &amp; Rank.</h2>
+        <h2 class="rr-section-title">Outcomes Measured in Revenue, Retention &amp; Speed.</h2>
       </div>
-      <p class="rr-section-sub">Every number below comes directly from delivered consulting work at Accordion and global quantitative competition results.</p>
+      <p class="rr-section-sub">Every number below comes directly from delivered consulting work at Accordion and global competition results.</p>
     </div>
 
     <div class="rr-metrics-grid">
@@ -140,12 +140,12 @@ toc: false
     <div class="rr-about-grid">
       <div class="rr-reveal">
         <div class="rr-eyebrow">02 &middot; About</div>
-        <h2 class="rr-section-title" style="margin-bottom: 1.35rem;">Analytical rigor meets commercial execution.</h2>
+        <h2 class="rr-section-title" style="margin-bottom: 1.35rem;">Analytical rigor meets AI-native execution.</h2>
         <p class="rr-about-text">
-          I am an <strong>IIT Bhubaneswar</strong> graduate with 2.3 years at <strong>Accordion</strong>, promoted from Data Analyst II to Associate I within my first year (top 10% of cohort). I specialize in translating messy product, financial, and operational data into clear decisions leaders can ship.
+          I am an <strong>IIT Bhubaneswar</strong> graduate with 2.3 years at <strong>Accordion</strong>, promoted from Data Analyst II to Associate I within my first year (top 10% of cohort). I turn messy product, financial, and operational data into clear decisions teams can ship.
         </p>
         <p class="rr-about-text">
-          Alongside commercial analytics, I research <strong>stochastic volatility, regime models, and ML for finance</strong> (WorldQuant Brain Top 1% &amp; WorldQuant University), and build fast <strong>AI-assisted digital products</strong> end-to-end.
+          I pair core analytics with <strong>AI &amp; Prompt Engineering</strong> to ship real products rapidly (like launching Karla Jewels in 5 days). Outside my primary track, I am actively building depth in <strong>Quantitative Finance</strong> through WorldQuant University coursework, NISM certifications, and systematic modeling projects.
         </p>
       </div>
 
@@ -165,10 +165,10 @@ toc: false
           </div>
         </div>
         <div class="rr-pillar-row">
-          <span class="rr-pillar-icon"><i class="bi bi-cpu"></i></span>
+          <span class="rr-pillar-icon"><i class="bi bi-stars"></i></span>
           <div>
-            <div class="rr-pillar-title">Modern AI &amp; Quantitative Edge</div>
-            <p class="rr-pillar-sub">GenAI workflows, RAG, prompt engineering, stochastic calculus, Monte Carlo simulation &amp; ML for finance.</p>
+            <div class="rr-pillar-title">AI-Assisted Delivery</div>
+            <p class="rr-pillar-sub">End-to-end builds using Google Antigravity, Generative AI, RAG, prompt engineering, and rigorous human QA.</p>
           </div>
         </div>
       </div>
@@ -177,16 +177,16 @@ toc: false
 </section>
 
 <!-- ============================================================
-     SECTION 3: AREAS OF EXPERTISE
+     SECTION 3: AREAS OF EXPERTISE (PRODUCT, BUSINESS, AI & PROMPT ENG)
      ============================================================ -->
 <section id="expertise" class="rr-section">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">03 &middot; Areas of Expertise</div>
-        <h2 class="rr-section-title">Three Disciplines. One Decision Engine.</h2>
+        <h2 class="rr-section-title">What I Deliver Today.</h2>
       </div>
-      <p class="rr-section-sub">Prioritized from product growth to commercial P&amp;L optimization to quantitative research.</p>
+      <p class="rr-section-sub">Three hands-on domains where I have shipped measurable outcomes across enterprise consulting and live product launches.</p>
     </div>
 
     <div class="rr-expertise-grid">
@@ -203,7 +203,7 @@ toc: false
               <rect x="158" y="44" width="26" height="42" rx="4" fill="rgba(163,230,53,0.72)"/>
               <rect x="196" y="36" width="26" height="50" rx="4" fill="rgba(163,230,53,0.86)"/>
               <rect x="234" y="30" width="26" height="56" rx="4" fill="#a3e635"/>
-              <path d="M19 28 Q95 62, 171 42 T247 26" stroke="#f4f6fb" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7"/>
+              <path d="M19 28 Q95 62, 171 42 T247 26" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.8"/>
             </svg>
           </div>
           <div class="rr-exp-num">01 &middot; Primary Focus</div>
@@ -226,11 +226,11 @@ toc: false
           <div class="rr-exp-visual" aria-hidden="true">
             <svg viewBox="0 0 280 96" fill="none">
               <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">PRICE-MARGIN CORRIDOR</text>
-              <line x1="10" y1="82" x2="270" y2="82" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-              <line x1="10" y1="54" x2="270" y2="54" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4"/>
+              <line x1="10" y1="82" x2="270" y2="82" stroke="rgba(148,163,184,0.3)" stroke-width="1"/>
+              <line x1="10" y1="54" x2="270" y2="54" stroke="rgba(148,163,184,0.18)" stroke-dasharray="4 4"/>
               <path d="M14 26 L264 76" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
               <path d="M14 72 C75 68, 120 32, 162 28 C205 24, 232 48, 264 62" stroke="#a3e635" stroke-width="2.2" fill="none"/>
-              <line x1="158" y1="22" x2="158" y2="82" stroke="rgba(163,230,53,0.4)" stroke-dasharray="3 3"/>
+              <line x1="158" y1="22" x2="158" y2="82" stroke="rgba(163,230,53,0.45)" stroke-dasharray="3 3"/>
               <circle cx="158" cy="28" r="5" fill="#08090c" stroke="#a3e635" stroke-width="2.2"/>
               <circle cx="158" cy="55" r="3.5" fill="#38bdf8"/>
             </svg>
@@ -249,66 +249,98 @@ toc: false
         <span class="rr-exp-link">Explore Analytics Projects <i class="bi bi-arrow-right"></i></span>
       </a>
 
-      <!-- Quantitative Finance -->
-      <a href="quant/index.html" class="rr-exp-card is-lime rr-spotlight rr-reveal rr-delay-2">
+      <!-- AI & Prompt Engineering -->
+      <a href="product/karla-jewels-ai-launch.html" class="rr-exp-card is-lime rr-spotlight rr-reveal rr-delay-2">
         <div>
           <div class="rr-exp-visual" aria-hidden="true">
             <svg viewBox="0 0 280 96" fill="none">
-              <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">REGIME &amp; MONTE CARLO PATHS</text>
-              <rect x="82" y="20" width="76" height="66" rx="4" fill="rgba(56,189,248,0.08)"/>
-              <path d="M8 68 L36 60 L60 65 L82 42 L106 54 L132 28 L158 46 L184 36 L210 42 L238 24 L270 30" stroke="#a3e635" stroke-width="2" fill="none"/>
-              <path d="M8 68 L42 62 L76 58 L112 52 L148 48 L184 44 L224 40 L270 36" stroke="#38bdf8" stroke-width="1.3" opacity="0.65" fill="none"/>
-              <path d="M8 68 L48 70 L84 62 L120 66 L158 58 L198 62 L238 56 L270 52" stroke="#38bdf8" stroke-width="1.1" opacity="0.4" fill="none"/>
-              <circle cx="132" cy="28" r="3.5" fill="#a3e635"/>
+              <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">PROMPT -> BUILD -> QA LOOP</text>
+              <line x1="56" y1="54" x2="132" y2="54" stroke="rgba(56,189,248,0.55)" stroke-width="1.6"/>
+              <line x1="148" y1="54" x2="224" y2="54" stroke="rgba(163,230,53,0.65)" stroke-width="1.6"/>
+              <polygon points="40,34 62,72 18,72" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="1.8"/>
+              <rect x="122" y="36" width="36" height="36" rx="7" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="1.8"/>
+              <circle cx="240" cy="54" r="20" fill="rgba(163,230,53,0.2)" stroke="#a3e635" stroke-width="1.8"/>
+              <path d="M232 54 L238 60 L249 48" stroke="#a3e635" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="20" y="88" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="7.5">PROMPT</text>
+              <text x="124" y="88" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="7.5">BUILD</text>
+              <text x="223" y="88" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="7.5">SHIP/QA</text>
             </svg>
           </div>
-          <div class="rr-exp-num">03 &middot; Research &amp; Markets</div>
-          <h3 class="rr-exp-title">Quantitative Finance</h3>
-          <p class="rr-exp-desc">Volatility regime models (HMM), stochastic pricing (Heston, Bates, Merton), CIR interest-rate simulation, delta hedging, and alpha research.</p>
+          <div class="rr-exp-num">03 &middot; Applied AI</div>
+          <h3 class="rr-exp-title">AI &amp; Prompt Engineering</h3>
+          <p class="rr-exp-desc">Turning concepts into shipped websites, e-commerce brands, AI video assets, RAG concepts, and automated workflows - backed by human QA.</p>
           <div class="rr-exp-tags">
-            <span>HMM</span>
-            <span>Heston / Bates</span>
-            <span>Monte Carlo</span>
-            <span>CIR</span>
-            <span>Alphas</span>
+            <span>Prompt Eng.</span>
+            <span>Antigravity</span>
+            <span>GenAI</span>
+            <span>RAG / MCP</span>
+            <span>Automation</span>
           </div>
         </div>
-        <span class="rr-exp-link">Explore Quant Projects <i class="bi bi-arrow-right"></i></span>
+        <span class="rr-exp-link">See Karla Jewels Build <i class="bi bi-arrow-right"></i></span>
       </a>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     SECTION 4: SELECTED PROJECTS (INTERACTIVE CASE STUDIES)
+     SECTION 4: SELECTED PROJECTS (CORE TRACK)
      ============================================================ -->
 <section id="projects" class="rr-section rr-section-alt">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">04 &middot; Selected Work</div>
-        <h2 class="rr-section-title">Case Studies &amp; Applied Builds.</h2>
+        <h2 class="rr-section-title">Case Studies &amp; Shipped Builds.</h2>
       </div>
-      <p class="rr-section-sub">Structured around problem, business context, approach, tools, and verified impact. Full notebooks live inside each section.</p>
+      <p class="rr-section-sub">Core case studies across Product Analytics, Business Analytics, and AI-assisted product launches - consistent with my LinkedIn profile.</p>
     </div>
 
     <div class="rr-filter-bar rr-reveal" role="group" aria-label="Filter projects by category">
-      <button type="button" class="rr-filter-btn is-active" data-filter="all" aria-pressed="true">All (6)</button>
+      <button type="button" class="rr-filter-btn is-active" data-filter="all" aria-pressed="true">All (5)</button>
       <button type="button" class="rr-filter-btn" data-filter="product" aria-pressed="false">Product</button>
       <button type="button" class="rr-filter-btn" data-filter="business" aria-pressed="false">Business</button>
-      <button type="button" class="rr-filter-btn" data-filter="quant" aria-pressed="false">Quant</button>
       <button type="button" class="rr-filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Launch</button>
     </div>
 
     <div class="rr-projects-grid">
-      <!-- Project 1: Dormant Account Retention -->
-      <article class="rr-project-card rr-spotlight rr-reveal" data-category="product">
+      <!-- Project 1: Karla Jewels -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="ai product">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge is-lime">AI &amp; Launch</span>
+            <span class="rr-proj-impact">5-Day Launch</span>
+          </div>
+          <h3 class="rr-proj-title">AI-Powered E-commerce Brand Launch | Karla Jewels</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> Taking a jewellery brand from concept to a live, quality-checked storefront typically takes weeks.</div>
+            <div><strong>Approach:</strong> Built a full Shopify store, organized 70 SKUs, generated AI promo videos, and manually QA-verified every asset using Google Antigravity.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">5 Days</div>
+              <div class="rr-proj-kpi-lbl">Concept to Live Storefront</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">70 SKUs</div>
+              <div class="rr-proj-kpi-lbl">Catalog Structured &amp; Launched</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>Shopify</span><span>Antigravity</span><span>GenAI</span><span>AI Video</span></div>
+          <a class="rr-proj-cta" href="product/karla-jewels-ai-launch.html">View Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 2: Dormant Account Retention -->
+      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="product">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">Product Analytics</span>
-            <span class="rr-proj-impact">20% Re-engaged</span>
+            <span class="rr-proj-impact">20% Re&#8209;engaged</span>
           </div>
-          <h3 class="rr-proj-title">Customer Retention &amp; Dormant Account Re-engagement</h3>
+          <h3 class="rr-proj-title">Customer Retention &amp; Dormant Account Re&#8209;engagement</h3>
           <div class="rr-proj-structured">
             <div><strong>Problem:</strong> Active buyers were slipping into inactivity without proactive win-back targeting.</div>
             <div><strong>Approach:</strong> Modeled inter-purchase frequency distributions to isolate 12+ month dormant accounts and prioritize outreach cohorts.</div>
@@ -316,7 +348,7 @@ toc: false
           <div class="rr-proj-kpis">
             <div class="rr-proj-kpi">
               <div class="rr-proj-kpi-val">20%</div>
-              <div class="rr-proj-kpi-lbl">Dormant Accounts Re-engaged</div>
+              <div class="rr-proj-kpi-lbl">Dormant Accounts Re&#8209;engaged</div>
             </div>
             <div class="rr-proj-kpi">
               <div class="rr-proj-kpi-val">12+ mo</div>
@@ -330,8 +362,8 @@ toc: false
         </div>
       </article>
 
-      <!-- Project 2: New-SKU Launch & Cannibalization -->
-      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="product">
+      <!-- Project 3: New-SKU Launch & Cannibalization -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="product">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">Product Strategy</span>
@@ -359,8 +391,8 @@ toc: false
         </div>
       </article>
 
-      <!-- Project 3: Pricing Elasticity -->
-      <article class="rr-project-card rr-spotlight rr-reveal" data-category="business">
+      <!-- Project 4: Pricing Elasticity -->
+      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="business">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">Business Analytics</span>
@@ -388,8 +420,8 @@ toc: false
         </div>
       </article>
 
-      <!-- Project 4: Working Capital & Returns Audit -->
-      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="business">
+      <!-- Project 5: Working Capital & Returns Audit -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="business">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">BI &amp; Operations</span>
@@ -416,70 +448,76 @@ toc: false
           <a class="rr-proj-cta" href="analytics/working-capital-revenue-leakage.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
         </div>
       </article>
-
-      <!-- Project 5: Regime-Based Multi-Asset Allocation -->
-      <article class="rr-project-card rr-spotlight rr-reveal" data-category="quant">
-        <div>
-          <div class="rr-proj-top">
-            <span class="rr-proj-badge is-lime">Quantitative Finance</span>
-            <span class="rr-proj-impact">Nov 2026</span>
-          </div>
-          <h3 class="rr-proj-title">Regime-Based Multi-Asset Portfolio Allocation</h3>
-          <div class="rr-proj-structured">
-            <div><strong>Problem:</strong> Static equity/bond weights struggle across abrupt volatility regime shifts.</div>
-            <div><strong>Approach:</strong> Fit Markov Chains &amp; HMMs on VIX (selected via log-likelihood, AIC, BIC) to drive a 1-day lagged TLT/GLD/SPY rotation strategy.</div>
-          </div>
-          <div class="rr-proj-kpis">
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">TLT/GLD/SPY</div>
-              <div class="rr-proj-kpi-lbl">Multi-Asset Rotation Universe</div>
-            </div>
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">1-Day Lag</div>
-              <div class="rr-proj-kpi-lbl">Zero Look-Ahead Backtest</div>
-            </div>
-          </div>
-        </div>
-        <div class="rr-proj-foot">
-          <div class="rr-proj-tools"><span>Python</span><span>HMM</span><span>Markov Chains</span><span>Backtesting</span></div>
-          <a class="rr-proj-cta" href="quant/regime-multi-asset-allocation.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
-        </div>
-      </article>
-
-      <!-- Project 6: Karla Jewels -->
-      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="ai product">
-        <div>
-          <div class="rr-proj-top">
-            <span class="rr-proj-badge is-lime">AI &amp; Launch</span>
-            <span class="rr-proj-impact">5-Day Launch</span>
-          </div>
-          <h3 class="rr-proj-title">AI-Powered E-commerce Brand Launch | Karla Jewels</h3>
-          <div class="rr-proj-structured">
-            <div><strong>Problem:</strong> Taking a jewellery brand from concept to a live, quality-checked storefront typically takes weeks.</div>
-            <div><strong>Approach:</strong> Built a full Shopify store, organized 70 SKUs, generated AI promo videos, and manually QA-verified every asset using Google Antigravity.</div>
-          </div>
-          <div class="rr-proj-kpis">
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">5 Days</div>
-              <div class="rr-proj-kpi-lbl">Concept to Live Storefront</div>
-            </div>
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">70 SKUs</div>
-              <div class="rr-proj-kpi-lbl">Catalog Structured &amp; Launched</div>
-            </div>
-          </div>
-        </div>
-        <div class="rr-proj-foot">
-          <div class="rr-proj-tools"><span>Shopify</span><span>Antigravity</span><span>GenAI</span><span>AI Video</span></div>
-          <a class="rr-proj-cta" href="product/karla-jewels-ai-launch.html">View Case Study <i class="bi bi-arrow-up-right"></i></a>
-        </div>
-      </article>
     </div>
+  </div>
+</section>
 
-    <div style="text-align:center; margin-top: 2rem;" class="rr-reveal">
-      <a class="rr-btn rr-btn-ghost" href="quant/index.html">
-        Also view Stochastic Derivatives (Heston/Bates/CIR) &amp; Lattice Hedging <i class="bi bi-arrow-right"></i>
-      </a>
+<!-- ============================================================
+     DEDICATED SECTION: EXPLORING & LEVELING UP (QUANTITATIVE FINANCE)
+     ============================================================ -->
+<section id="exploring" class="rr-section">
+  <div class="rr-container">
+    <div class="rr-exploring-wrap rr-reveal">
+      <div class="rr-exploring-head">
+        <div>
+          <div class="rr-exploring-pill"><i class="bi bi-compass"></i> Actively Building Depth &middot; Not Primary Expertise Yet</div>
+          <h2 class="rr-section-title">Exploring: Quantitative Finance.</h2>
+        </div>
+        <p class="rr-section-sub">A domain I am intentionally working to excel in through research, coursework, NISM certifications, and hands-on modeling projects.</p>
+      </div>
+
+      <div class="rr-exploring-stats">
+        <div class="rr-exploring-stat">
+          <div class="rr-exploring-stat-val">Top 1%</div>
+          <div class="rr-exploring-stat-lbl">WorldQuant World Alpha Challenge (Top 300 / 33,000)</div>
+        </div>
+        <div class="rr-exploring-stat">
+          <div class="rr-exploring-stat-val">WQU &middot; 91%</div>
+          <div class="rr-exploring-stat-lbl">Foundation of Financial Engineering + ML for Finance</div>
+        </div>
+        <div class="rr-exploring-stat">
+          <div class="rr-exploring-stat-val">NISM VIII &amp; XVI</div>
+          <div class="rr-exploring-stat-lbl">Equity &amp; Commodity Derivatives Certifications</div>
+        </div>
+      </div>
+
+      <div class="rr-projects-grid">
+        <article class="rr-project-card rr-spotlight">
+          <div>
+            <div class="rr-proj-top">
+              <span class="rr-proj-badge is-lime">Quant Project</span>
+              <span class="rr-proj-impact">Nov 2026</span>
+            </div>
+            <h3 class="rr-proj-title">Regime-Based Multi-Asset Portfolio Allocation</h3>
+            <div class="rr-proj-structured">
+              <div><strong>Goal:</strong> Test whether VIX volatility regimes improve allocation across abrupt market shifts.</div>
+              <div><strong>Approach:</strong> Fit Markov Chains &amp; HMMs (AIC/BIC selection) to drive a 1-day lagged TLT/GLD/SPY rotation strategy.</div>
+            </div>
+          </div>
+          <div class="rr-proj-foot">
+            <div class="rr-proj-tools"><span>Python</span><span>HMM</span><span>Markov Chains</span><span>Backtesting</span></div>
+            <a class="rr-proj-cta" href="quant/regime-multi-asset-allocation.html">View Project <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </article>
+
+        <article class="rr-project-card rr-spotlight">
+          <div>
+            <div class="rr-proj-top">
+              <span class="rr-proj-badge is-lime">Quant Project</span>
+              <span class="rr-proj-impact">Sep 2026</span>
+            </div>
+            <h3 class="rr-proj-title">Stochastic Derivatives, Exotic Pricing &amp; Interest Rate Modeling</h3>
+            <div class="rr-proj-structured">
+              <div><strong>Goal:</strong> Build intuition for volatility calibration, exotic payoffs, and short-rate simulation.</div>
+              <div><strong>Approach:</strong> Fourier calibration (Heston/Bates), Monte Carlo exotic pricing, and 100K-path CIR Euribor simulations.</div>
+            </div>
+          </div>
+          <div class="rr-proj-foot">
+            <div class="rr-proj-tools"><span>Python</span><span>Heston</span><span>Bates</span><span>CIR</span><span>Monte Carlo</span></div>
+            <a class="rr-proj-cta" href="quant/stochastic-derivatives-cir.html">View Project <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </article>
+      </div>
     </div>
   </div>
 </section>
@@ -487,7 +525,7 @@ toc: false
 <!-- ============================================================
      SECTION 5: INTERACTIVE EXPERIENCE TIMELINE
      ============================================================ -->
-<section id="experience" class="rr-section">
+<section id="experience" class="rr-section rr-section-alt">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
@@ -498,7 +536,6 @@ toc: false
     </div>
 
     <div class="rr-timeline">
-      <!-- Role 1 -->
       <article class="rr-tl-item is-featured is-open rr-reveal">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -514,7 +551,7 @@ toc: false
         <p class="rr-tl-summary">Led commercial pricing, customer retention, SKU launch planning, and enterprise BI governance engagements.</p>
         <div class="rr-tl-badges">
           <span>$1M/mo Return Cut</span>
-          <span>20% Re-engaged</span>
+          <span>20% Re&#8209;engaged</span>
           <span>50% Faster Pricing</span>
           <span>3&times; BI Speed</span>
           <span>250+ Users</span>
@@ -524,7 +561,7 @@ toc: false
         </button>
         <div class="rr-tl-body">
           <ul>
-            <li><strong>Retention Analytics:</strong> Flagged 12+ month inactive buyers via purchase-frequency analysis, supporting campaigns that re-engaged <strong>20% of dormant accounts</strong>.</li>
+            <li><strong>Retention Analytics:</strong> Flagged 12+ month inactive buyers via purchase-frequency analysis, supporting campaigns that re&#8209;engaged <strong>20% of dormant accounts</strong>.</li>
             <li><strong>Launch &amp; Cannibalization:</strong> Built demand analytics across <strong>50+ new SKUs</strong>, estimating <strong>12% cannibalization risk</strong> and lifting inventory planning by <strong>20%</strong>.</li>
             <li><strong>Returns &amp; SKU Rationalization:</strong> Audited <strong>100K+ returned and discounted orders</strong>, driving discontinuations tied to a <strong>$1M monthly reduction in returns</strong>.</li>
             <li><strong>Pricing Sensitivity:</strong> Engineered a dynamic model across <strong>1,000+ SKUs</strong> to evaluate regional YoY price changes, cutting turnaround time by <strong>50%</strong>.</li>
@@ -533,7 +570,6 @@ toc: false
         </div>
       </article>
 
-      <!-- Role 2 -->
       <article class="rr-tl-item rr-reveal rr-delay-1">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -561,7 +597,6 @@ toc: false
         </div>
       </article>
 
-      <!-- Role 3 -->
       <article class="rr-tl-item rr-reveal rr-delay-2">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -588,7 +623,6 @@ toc: false
         </div>
       </article>
 
-      <!-- Role 4 -->
       <article class="rr-tl-item rr-reveal rr-delay-3">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -607,14 +641,14 @@ toc: false
 <!-- ============================================================
      SECTION 6: TECHNICAL SKILLS
      ============================================================ -->
-<section id="skills" class="rr-section rr-section-alt">
+<section id="skills" class="rr-section">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">06 &middot; Technical Stack</div>
         <h2 class="rr-section-title">Tools Engineered for Impact.</h2>
       </div>
-      <p class="rr-section-sub">Six focused capability groups across analytics, engineering, BI, AI automation, and quantitative modeling.</p>
+      <p class="rr-section-sub">Six capability groups across analytics, engineering, BI, AI &amp; prompt engineering, and quantitative foundations.</p>
     </div>
 
     <div class="rr-skills-grid">
@@ -692,30 +726,31 @@ toc: false
       <div class="rr-skill-card is-lime rr-spotlight rr-reveal rr-delay-1">
         <div class="rr-skill-head">
           <span class="rr-skill-icon"><i class="bi bi-stars"></i></span>
-          <h3 class="rr-skill-name">AI &amp; Automation</h3>
+          <h3 class="rr-skill-name">AI &amp; Prompt Engineering</h3>
         </div>
         <div class="rr-skill-pills">
+          <span class="rr-pill is-core">Prompt Engineering</span>
           <span class="rr-pill is-core">Generative AI</span>
+          <span class="rr-pill">Google Antigravity</span>
           <span class="rr-pill">RAG</span>
           <span class="rr-pill">MCP</span>
-          <span class="rr-pill">Prompt Engineering</span>
+          <span class="rr-pill">AI Video Generation</span>
           <span class="rr-pill">Power Automate</span>
-          <span class="rr-pill">Google Antigravity</span>
-          <span class="rr-pill">Workflow Automation</span>
+          <span class="rr-pill">Shopify</span>
         </div>
       </div>
 
       <div class="rr-skill-card is-lime rr-spotlight rr-reveal rr-delay-2">
         <div class="rr-skill-head">
           <span class="rr-skill-icon"><i class="bi bi-graph-up-arrow"></i></span>
-          <h3 class="rr-skill-name">Quantitative Finance</h3>
+          <h3 class="rr-skill-name">Quant Foundations (Learning)</h3>
         </div>
         <div class="rr-skill-pills">
-          <span class="rr-pill is-core">Stochastic Calculus</span>
+          <span class="rr-pill">Stochastic Calculus</span>
           <span class="rr-pill">Derivative Pricing</span>
           <span class="rr-pill">Monte Carlo</span>
           <span class="rr-pill">Heston &amp; Merton</span>
-          <span class="rr-pill">Binomial / Trinomial Trees</span>
+          <span class="rr-pill">HMM Regimes</span>
           <span class="rr-pill">Credit Risk</span>
           <span class="rr-pill">Alpha Generation</span>
           <span class="rr-pill">ARMA / GARCH</span>
@@ -728,7 +763,7 @@ toc: false
 <!-- ============================================================
      SECTION 7: EDUCATION & ACHIEVEMENTS
      ============================================================ -->
-<section id="education" class="rr-section">
+<section id="education" class="rr-section rr-section-alt">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
@@ -821,7 +856,7 @@ toc: false
     <div class="rr-contact-box rr-reveal">
       <div class="rr-eyebrow" style="justify-content: center;">08 &middot; Get in Touch</div>
       <h2 class="rr-contact-title">Have an interesting problem? <span>Let's solve it.</span></h2>
-      <p class="rr-contact-sub">Available immediately for Product Analytics, Business Analytics, BI, Quantitative/Risk, and AI-assisted Analytics roles - India or Worldwide Remote.</p>
+      <p class="rr-contact-sub">Available immediately for Product Analytics, Business Analytics, BI, and AI-assisted Analytics roles - India or Worldwide Remote.</p>
       <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.85rem;">
         <a class="rr-btn rr-btn-primary" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener">
           <i class="bi bi-envelope"></i> roheetraaz@gmail.com

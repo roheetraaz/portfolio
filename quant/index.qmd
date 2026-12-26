@@ -1,12 +1,12 @@
 ---
-title: "Quantitative Finance"
-subtitle: "Stochastic modeling, volatility regimes, derivatives pricing, and systematic portfolio backtesting."
+title: "Quantitative Finance (Exploring)"
+subtitle: "Projects I am building to develop depth in stochastic modeling, volatility regimes, and systematic portfolio research."
 listing:
   contents:
     - "*.qmd"
     - "*.ipynb"
   type: grid
-  grid-columns: 3
+  grid-columns: 2
   sort: "date desc"
   categories: true
   fields: [title, date, description, categories]
@@ -14,5 +14,4 @@ page-layout: full
 toc: false
 ---
 
-Looking for my quant-focused CV? Download [Rohit Raj — Quant Resume (PDF)](../assets/Rohit_Raj_Quant_Resume.pdf){target="_blank" rel="noopener"}.
-
+I am actively working to excel in quantitative finance alongside my core focus in Product Analytics, Business Analytics, and AI / Prompt Engineering. Looking for my quant CV? Download [Rohit Raj - Quant Resume (PDF)](../assets/Rohit_Raj_Quant_Resume.pdf){target="_blank" rel="noopener"}.

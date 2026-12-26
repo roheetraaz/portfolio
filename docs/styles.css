@@ -1653,3 +1653,297 @@ button:focus-visible {
   .rr-status-dot { animation: none !important; }
   * { transition-duration: 0.01ms !important; }
 }
+
+/* ==========================================================================
+   FULL-PAGE AMBIENT INTERACTIVE GEOMETRY + THEME TOGGLE + LIGHT THEME
+   ========================================================================== */
+#rr-ambient-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#quarto-content,
+.rr-section,
+.nav-footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* Smooth theme toggle button in navbar */
+.rr-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-right: 0.45rem;
+  transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
+}
+
+.rr-theme-toggle:hover {
+  border-color: var(--blue);
+  background: rgba(56, 189, 248, 0.12);
+  transform: rotate(12deg);
+}
+
+/* Dedicated "Actively Exploring / Quant Finance" section */
+.rr-exploring-wrap {
+  background: linear-gradient(155deg, rgba(163, 230, 53, 0.05), rgba(56, 189, 248, 0.05) 55%, var(--bg-card));
+  border: 1px dashed rgba(163, 230, 53, 0.35);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.6rem, 3.5vw, 2.4rem);
+}
+
+.rr-exploring-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.rr-exploring-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lime);
+  background: rgba(163, 230, 53, 0.1);
+  border: 1px solid rgba(163, 230, 53, 0.3);
+  border-radius: 999px;
+  padding: 0.28rem 0.72rem;
+  margin-bottom: 0.75rem;
+}
+
+.rr-exploring-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .rr-exploring-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rr-exploring-stat {
+  background: rgba(8, 9, 12, 0.45);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+}
+
+.rr-exploring-stat-val {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.18rem;
+}
+
+.rr-exploring-stat-lbl {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   LIGHT EDITORIAL THEME — html[data-theme="light"]
+   ========================================================================== */
+html[data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-elevated: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fbff;
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.18);
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --blue: #0284c7;
+  --blue-deep: #0369a1;
+  --lime: #4d7c0f;
+  background-color: var(--bg);
+}
+
+html[data-theme="light"] body {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="light"] #quarto-header {
+  background: rgba(248, 250, 252, 0.84) !important;
+  border-bottom-color: rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme="light"] #quarto-header.rr-scrolled {
+  background: rgba(255, 255, 255, 0.94) !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme="light"] .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%230f172a' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+html[data-theme="light"] .navbar-collapse {
+  background: #ffffff;
+}
+
+html[data-theme="light"] .navbar-nav .nav-link:hover,
+html[data-theme="light"] .navbar-nav .nav-link.rr-nav-active {
+  background: rgba(2, 132, 199, 0.08);
+  color: var(--text) !important;
+}
+
+html[data-theme="light"] .navbar-nav a.nav-link[href*="Rohit_Raj_Resume.pdf"] {
+  background: rgba(2, 132, 199, 0.1) !important;
+  border-color: rgba(2, 132, 199, 0.45);
+  color: #0369a1 !important;
+}
+
+html[data-theme="light"] .navbar-nav a.nav-link[href*="Rohit_Raj_Resume.pdf"]:hover {
+  background: linear-gradient(135deg, #0284c7, #0369a1) !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .rr-theme-toggle {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+html[data-theme="light"] .rr-hero {
+  background:
+    radial-gradient(ellipse 65% 50% at 78% 22%, rgba(2, 132, 199, 0.12), transparent 65%),
+    radial-gradient(ellipse 45% 38% at 16% 78%, rgba(132, 204, 22, 0.09), transparent 65%),
+    var(--bg);
+}
+
+html[data-theme="light"] .rr-hero-grid-overlay {
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+}
+
+html[data-theme="light"] .rr-status-pill {
+  color: #3f6212;
+  background: rgba(132, 204, 22, 0.14);
+  border-color: rgba(77, 124, 15, 0.32);
+}
+
+html[data-theme="light"] .rr-hero-name {
+  background: linear-gradient(180deg, #0f172a 20%, #334155 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-theme="light"] .rr-btn-primary {
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .rr-btn-ghost {
+  background: #ffffff;
+  color: #0f172a !important;
+}
+
+html[data-theme="light"] .rr-hero-panel {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.09);
+}
+
+html[data-theme="light"] .rr-panel-row {
+  border-bottom-color: rgba(15, 23, 42, 0.07);
+}
+
+html[data-theme="light"] .rr-section-alt {
+  background: linear-gradient(180deg, rgba(241, 245, 249, 0.72) 0%, rgba(248, 250, 252, 0.9) 100%);
+}
+
+html[data-theme="light"] .rr-exp-visual,
+html[data-theme="light"] .rr-proj-kpi,
+html[data-theme="light"] .rr-exploring-stat {
+  background: #f1f5f9;
+  border-color: rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme="light"] .rr-exp-tags span,
+html[data-theme="light"] .rr-proj-tools span,
+html[data-theme="light"] .rr-pill {
+  color: #334155;
+  background: #f1f5f9;
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+html[data-theme="light"] .rr-pill.is-core {
+  color: #0369a1;
+  background: rgba(2, 132, 199, 0.1);
+  border-color: rgba(2, 132, 199, 0.3);
+}
+
+html[data-theme="light"] .rr-filter-btn {
+  background: #ffffff;
+}
+
+html[data-theme="light"] .rr-filter-btn.is-active {
+  color: #0369a1;
+  background: rgba(2, 132, 199, 0.1);
+}
+
+html[data-theme="light"] .rr-tl-dot {
+  background: #ffffff;
+}
+
+html[data-theme="light"] .rr-tl-promo {
+  color: #ffffff;
+  background: #4d7c0f;
+}
+
+html[data-theme="light"] .rr-edu-card.is-hero-edu {
+  border-color: rgba(77, 124, 15, 0.35);
+  background: linear-gradient(160deg, rgba(132, 204, 22, 0.08), #ffffff 55%);
+}
+
+html[data-theme="light"] .rr-exploring-wrap {
+  background: linear-gradient(155deg, rgba(132, 204, 22, 0.07), rgba(2, 132, 199, 0.06) 55%, #ffffff);
+  border-color: rgba(77, 124, 15, 0.4);
+}
+
+html[data-theme="light"] .rr-contact-box {
+  background:
+    radial-gradient(ellipse 60% 70% at 50% 0%, rgba(2, 132, 199, 0.12), transparent 65%),
+    radial-gradient(ellipse 50% 50% at 85% 100%, rgba(132, 204, 22, 0.1), transparent 65%),
+    #ffffff;
+}
+
+html[data-theme="light"] .rr-chip-link {
+  background: #f8fafc;
+}
+
+html[data-theme="light"] .stub-banner {
+  background: rgba(2, 132, 199, 0.07);
+  color: #0c4a6e;
+}
+
+html[data-theme="light"] .nav-footer {
+  background: #f1f5f9 !important;
+  color: #64748b !important;
+}
+
+html[data-theme="light"] .rr-spotlight::after {
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(2, 132, 199, 0.08), transparent 65%);
+}

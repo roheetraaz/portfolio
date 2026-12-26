@@ -1,10 +1,9 @@
 [
   {
-    "listing": "/product/index.html",
+    "listing": "/quant/index.html",
     "items": [
-      "/product/karla-jewels-ai-launch.html",
-      "/product/ab-experimentation-funnel.html",
-      "/product/product-teardown-metric-tree.html"
+      "/quant/regime-multi-asset-allocation.html",
+      "/quant/stochastic-derivatives-cir.html"
     ]
   },
   {
@@ -15,11 +14,11 @@
     ]
   },
   {
-    "listing": "/quant/index.html",
+    "listing": "/product/index.html",
     "items": [
-      "/quant/regime-multi-asset-allocation.html",
-      "/quant/stochastic-derivatives-cir.html",
-      "/quant/lattice-option-pricing-delta-hedging.html"
+      "/product/karla-jewels-ai-launch.html",
+      "/product/ab-experimentation-funnel.html",
+      "/product/product-teardown-metric-tree.html"
     ]
   }
 ]

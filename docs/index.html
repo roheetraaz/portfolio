@@ -74,17 +74,28 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<script>
+(() => {
+  try {
+    const saved = localStorage.getItem('rr-theme');
+    const theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+})();
+</script>
 <meta name="theme-color" content="#08090c">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rohit Raj — Turning Data Into Decisions.">
-<meta property="og:description" content="Product Analytics, Business Analytics &amp; Quantitative Finance. IIT Bhubaneswar | Ex-Accordion (Promoted in 1 Yr) | WorldQuant Brain Top 1%.">
+<meta property="og:title" content="Rohit Raj - Turning Data Into Decisions.">
+<meta property="og:description" content="Product Analytics, Business Analytics &amp; AI / Prompt Engineering. Exploring Quantitative Finance. IIT Bhubaneswar | Promoted in 1 Yr | WorldQuant Brain Top 1%.">
 <meta property="og:url" content="https://rohitraj.site/">
 <meta property="og:image" content="https://rohitraj.site/assets/og-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rohit Raj — Turning Data Into Decisions.">
-<meta name="twitter:description" content="Product Analytics, Business Analytics &amp; Quantitative Finance Portfolio.">
+<meta name="twitter:title" content="Rohit Raj - Turning Data Into Decisions.">
+<meta name="twitter:description" content="Product Analytics, Business Analytics &amp; AI / Prompt Engineering Portfolio.">
 <meta name="twitter:image" content="https://rohitraj.site/assets/og-preview.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090c'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338bdf8' stroke-width='2' stroke-opacity='0.6'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%23f4f6fb'%3ERR%3C/text%3E%3Ccircle cx='50' cy='16' r='4' fill='%23a3e635'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -179,7 +190,7 @@ ul.task-list li input[type="checkbox"] {
         <h1 class="rr-hero-name">Rohit Raj</h1>
         <h2 class="rr-hero-headline anchored">Turning Data Into <span>Decisions.</span></h2>
         <p class="rr-hero-lead">
-          Working across <strong>Product Analytics</strong>, <strong>Business Analytics</strong>, and <strong>Quantitative Finance</strong>. IIT Bhubaneswar graduate helping teams unlock retention, margin, forecasting accuracy, and systematic insight from complex data.
+          Working across <strong>Product Analytics</strong>, <strong>Business Analytics</strong>, and <strong>AI &amp; Prompt Engineering</strong> - while actively building depth in <strong>Quantitative Finance</strong>. IIT Bhubaneswar graduate promoted in 1 year at Accordion.
         </p>
         <div class="rr-hero-ctas">
           <a class="rr-btn rr-btn-primary" href="#projects">
@@ -218,8 +229,8 @@ ul.task-list li input[type="checkbox"] {
             <span class="rr-panel-v accent-lime">20%</span>
           </div>
           <div class="rr-panel-row">
-            <span class="rr-panel-k">WorldQuant Alpha Challenge</span>
-            <span class="rr-panel-v accent-blue">Top 1%</span>
+            <span class="rr-panel-k">AI Brand Launch (Karla Jewels)</span>
+            <span class="rr-panel-v accent-blue">5 Days</span>
           </div>
           <div class="rr-panel-row">
             <span class="rr-panel-k">Career Progression</span>
@@ -253,9 +264,9 @@ ul.task-list li input[type="checkbox"] {
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">01 · Proof of Impact</div>
-        <h2 class="rr-section-title anchored">Outcomes Measured in Revenue, Retention &amp; Rank.</h2>
+        <h2 class="rr-section-title anchored">Outcomes Measured in Revenue, Retention &amp; Speed.</h2>
       </div>
-      <p class="rr-section-sub">Every number below comes directly from delivered consulting work at Accordion and global quantitative competition results.</p>
+      <p class="rr-section-sub">Every number below comes directly from delivered consulting work at Accordion and global competition results.</p>
     </div>
 
     <div class="rr-metrics-grid">
@@ -298,12 +309,12 @@ ul.task-list li input[type="checkbox"] {
     <div class="rr-about-grid">
       <div class="rr-reveal">
         <div class="rr-eyebrow">02 · About</div>
-        <h2 class="rr-section-title anchored" style="margin-bottom: 1.35rem;">Analytical rigor meets commercial execution.</h2>
+        <h2 class="rr-section-title anchored" style="margin-bottom: 1.35rem;">Analytical rigor meets AI-native execution.</h2>
         <p class="rr-about-text">
-          I am an <strong>IIT Bhubaneswar</strong> graduate with 2.3 years at <strong>Accordion</strong>, promoted from Data Analyst II to Associate I within my first year (top 10% of cohort). I specialize in translating messy product, financial, and operational data into clear decisions leaders can ship.
+          I am an <strong>IIT Bhubaneswar</strong> graduate with 2.3 years at <strong>Accordion</strong>, promoted from Data Analyst II to Associate I within my first year (top 10% of cohort). I turn messy product, financial, and operational data into clear decisions teams can ship.
         </p>
         <p class="rr-about-text">
-          Alongside commercial analytics, I research <strong>stochastic volatility, regime models, and ML for finance</strong> (WorldQuant Brain Top 1% &amp; WorldQuant University), and build fast <strong>AI-assisted digital products</strong> end-to-end.
+          I pair core analytics with <strong>AI &amp; Prompt Engineering</strong> to ship real products rapidly (like launching Karla Jewels in 5 days). Outside my primary track, I am actively building depth in <strong>Quantitative Finance</strong> through WorldQuant University coursework, NISM certifications, and systematic modeling projects.
         </p>
       </div>
 
@@ -323,10 +334,10 @@ ul.task-list li input[type="checkbox"] {
           </div>
         </div>
         <div class="rr-pillar-row">
-          <span class="rr-pillar-icon"><i class="bi bi-cpu"></i></span>
+          <span class="rr-pillar-icon"><i class="bi bi-stars"></i></span>
           <div>
-            <div class="rr-pillar-title">Modern AI &amp; Quantitative Edge</div>
-            <p class="rr-pillar-sub">GenAI workflows, RAG, prompt engineering, stochastic calculus, Monte Carlo simulation &amp; ML for finance.</p>
+            <div class="rr-pillar-title">AI-Assisted Delivery</div>
+            <p class="rr-pillar-sub">End-to-end builds using Google Antigravity, Generative AI, RAG, prompt engineering, and rigorous human QA.</p>
           </div>
         </div>
       </div>
@@ -335,16 +346,16 @@ ul.task-list li input[type="checkbox"] {
 </section>
 
 <!-- ============================================================
-     SECTION 3: AREAS OF EXPERTISE
+     SECTION 3: AREAS OF EXPERTISE (PRODUCT, BUSINESS, AI & PROMPT ENG)
      ============================================================ -->
 <section id="expertise" class="rr-section">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">03 · Areas of Expertise</div>
-        <h2 class="rr-section-title anchored">Three Disciplines. One Decision Engine.</h2>
+        <h2 class="rr-section-title anchored">What I Deliver Today.</h2>
       </div>
-      <p class="rr-section-sub">Prioritized from product growth to commercial P&amp;L optimization to quantitative research.</p>
+      <p class="rr-section-sub">Three hands-on domains where I have shipped measurable outcomes across enterprise consulting and live product launches.</p>
     </div>
 
     <div class="rr-expertise-grid">
@@ -361,7 +372,7 @@ ul.task-list li input[type="checkbox"] {
               <rect x="158" y="44" width="26" height="42" rx="4" fill="rgba(163,230,53,0.72)"></rect>
               <rect x="196" y="36" width="26" height="50" rx="4" fill="rgba(163,230,53,0.86)"></rect>
               <rect x="234" y="30" width="26" height="56" rx="4" fill="#a3e635"></rect>
-              <path d="M19 28 Q95 62, 171 42 T247 26" stroke="#f4f6fb" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7"></path>
+              <path d="M19 28 Q95 62, 171 42 T247 26" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.8"></path>
             </svg>
           </div>
           <div class="rr-exp-num">01 · Primary Focus</div>
@@ -384,11 +395,11 @@ ul.task-list li input[type="checkbox"] {
           <div class="rr-exp-visual" aria-hidden="true">
             <svg viewbox="0 0 280 96" fill="none">
               <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">PRICE-MARGIN CORRIDOR</text>
-              <line x1="10" y1="82" x2="270" y2="82" stroke="rgba(255,255,255,0.12)" stroke-width="1"></line>
-              <line x1="10" y1="54" x2="270" y2="54" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4"></line>
+              <line x1="10" y1="82" x2="270" y2="82" stroke="rgba(148,163,184,0.3)" stroke-width="1"></line>
+              <line x1="10" y1="54" x2="270" y2="54" stroke="rgba(148,163,184,0.18)" stroke-dasharray="4 4"></line>
               <path d="M14 26 L264 76" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"></path>
               <path d="M14 72 C75 68, 120 32, 162 28 C205 24, 232 48, 264 62" stroke="#a3e635" stroke-width="2.2" fill="none"></path>
-              <line x1="158" y1="22" x2="158" y2="82" stroke="rgba(163,230,53,0.4)" stroke-dasharray="3 3"></line>
+              <line x1="158" y1="22" x2="158" y2="82" stroke="rgba(163,230,53,0.45)" stroke-dasharray="3 3"></line>
               <circle cx="158" cy="28" r="5" fill="#08090c" stroke="#a3e635" stroke-width="2.2"></circle>
               <circle cx="158" cy="55" r="3.5" fill="#38bdf8"></circle>
             </svg>
@@ -407,66 +418,98 @@ ul.task-list li input[type="checkbox"] {
         <span class="rr-exp-link">Explore Analytics Projects <i class="bi bi-arrow-right"></i></span>
       </a>
 
-      <!-- Quantitative Finance -->
-      <a href="quant/index.html" class="rr-exp-card is-lime rr-spotlight rr-reveal rr-delay-2">
+      <!-- AI & Prompt Engineering -->
+      <a href="product/karla-jewels-ai-launch.html" class="rr-exp-card is-lime rr-spotlight rr-reveal rr-delay-2">
         <div>
           <div class="rr-exp-visual" aria-hidden="true">
             <svg viewbox="0 0 280 96" fill="none">
-              <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">REGIME &amp; MONTE CARLO PATHS</text>
-              <rect x="82" y="20" width="76" height="66" rx="4" fill="rgba(56,189,248,0.08)"></rect>
-              <path d="M8 68 L36 60 L60 65 L82 42 L106 54 L132 28 L158 46 L184 36 L210 42 L238 24 L270 30" stroke="#a3e635" stroke-width="2" fill="none"></path>
-              <path d="M8 68 L42 62 L76 58 L112 52 L148 48 L184 44 L224 40 L270 36" stroke="#38bdf8" stroke-width="1.3" opacity="0.65" fill="none"></path>
-              <path d="M8 68 L48 70 L84 62 L120 66 L158 58 L198 62 L238 56 L270 52" stroke="#38bdf8" stroke-width="1.1" opacity="0.4" fill="none"></path>
-              <circle cx="132" cy="28" r="3.5" fill="#a3e635"></circle>
+              <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">PROMPT -&gt; BUILD -&gt; QA LOOP</text>
+              <line x1="56" y1="54" x2="132" y2="54" stroke="rgba(56,189,248,0.55)" stroke-width="1.6"></line>
+              <line x1="148" y1="54" x2="224" y2="54" stroke="rgba(163,230,53,0.65)" stroke-width="1.6"></line>
+              <polygon points="40,34 62,72 18,72" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="1.8"></polygon>
+              <rect x="122" y="36" width="36" height="36" rx="7" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="1.8"></rect>
+              <circle cx="240" cy="54" r="20" fill="rgba(163,230,53,0.2)" stroke="#a3e635" stroke-width="1.8"></circle>
+              <path d="M232 54 L238 60 L249 48" stroke="#a3e635" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <text x="20" y="88" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="7.5">PROMPT</text>
+              <text x="124" y="88" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="7.5">BUILD</text>
+              <text x="223" y="88" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="7.5">SHIP/QA</text>
             </svg>
           </div>
-          <div class="rr-exp-num">03 · Research &amp; Markets</div>
-          <h3 class="rr-exp-title anchored">Quantitative Finance</h3>
-          <p class="rr-exp-desc">Volatility regime models (HMM), stochastic pricing (Heston, Bates, Merton), CIR interest-rate simulation, delta hedging, and alpha research.</p>
+          <div class="rr-exp-num">03 · Applied AI</div>
+          <h3 class="rr-exp-title anchored">AI &amp; Prompt Engineering</h3>
+          <p class="rr-exp-desc">Turning concepts into shipped websites, e-commerce brands, AI video assets, RAG concepts, and automated workflows - backed by human QA.</p>
           <div class="rr-exp-tags">
-            <span>HMM</span>
-            <span>Heston / Bates</span>
-            <span>Monte Carlo</span>
-            <span>CIR</span>
-            <span>Alphas</span>
+            <span>Prompt Eng.</span>
+            <span>Antigravity</span>
+            <span>GenAI</span>
+            <span>RAG / MCP</span>
+            <span>Automation</span>
           </div>
         </div>
-        <span class="rr-exp-link">Explore Quant Projects <i class="bi bi-arrow-right"></i></span>
+        <span class="rr-exp-link">See Karla Jewels Build <i class="bi bi-arrow-right"></i></span>
       </a>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     SECTION 4: SELECTED PROJECTS (INTERACTIVE CASE STUDIES)
+     SECTION 4: SELECTED PROJECTS (CORE TRACK)
      ============================================================ -->
 <section id="projects" class="rr-section rr-section-alt">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">04 · Selected Work</div>
-        <h2 class="rr-section-title anchored">Case Studies &amp; Applied Builds.</h2>
+        <h2 class="rr-section-title anchored">Case Studies &amp; Shipped Builds.</h2>
       </div>
-      <p class="rr-section-sub">Structured around problem, business context, approach, tools, and verified impact. Full notebooks live inside each section.</p>
+      <p class="rr-section-sub">Core case studies across Product Analytics, Business Analytics, and AI-assisted product launches - consistent with my LinkedIn profile.</p>
     </div>
 
     <div class="rr-filter-bar rr-reveal" role="group" aria-label="Filter projects by category">
-      <button type="button" class="rr-filter-btn is-active" data-filter="all" aria-pressed="true">All (6)</button>
+      <button type="button" class="rr-filter-btn is-active" data-filter="all" aria-pressed="true">All (5)</button>
       <button type="button" class="rr-filter-btn" data-filter="product" aria-pressed="false">Product</button>
       <button type="button" class="rr-filter-btn" data-filter="business" aria-pressed="false">Business</button>
-      <button type="button" class="rr-filter-btn" data-filter="quant" aria-pressed="false">Quant</button>
       <button type="button" class="rr-filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Launch</button>
     </div>
 
     <div class="rr-projects-grid">
-      <!-- Project 1: Dormant Account Retention -->
-      <article class="rr-project-card rr-spotlight rr-reveal" data-category="product">
+      <!-- Project 1: Karla Jewels -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="ai product">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge is-lime">AI &amp; Launch</span>
+            <span class="rr-proj-impact">5-Day Launch</span>
+          </div>
+          <h3 class="rr-proj-title anchored">AI-Powered E-commerce Brand Launch | Karla Jewels</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> Taking a jewellery brand from concept to a live, quality-checked storefront typically takes weeks.</div>
+            <div><strong>Approach:</strong> Built a full Shopify store, organized 70 SKUs, generated AI promo videos, and manually QA-verified every asset using Google Antigravity.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">5 Days</div>
+              <div class="rr-proj-kpi-lbl">Concept to Live Storefront</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">70 SKUs</div>
+              <div class="rr-proj-kpi-lbl">Catalog Structured &amp; Launched</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>Shopify</span><span>Antigravity</span><span>GenAI</span><span>AI Video</span></div>
+          <a class="rr-proj-cta" href="product/karla-jewels-ai-launch.html">View Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 2: Dormant Account Retention -->
+      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="product">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">Product Analytics</span>
-            <span class="rr-proj-impact">20% Re-engaged</span>
+            <span class="rr-proj-impact">20% Re‑engaged</span>
           </div>
-          <h3 class="rr-proj-title anchored">Customer Retention &amp; Dormant Account Re-engagement</h3>
+          <h3 class="rr-proj-title anchored">Customer Retention &amp; Dormant Account Re‑engagement</h3>
           <div class="rr-proj-structured">
             <div><strong>Problem:</strong> Active buyers were slipping into inactivity without proactive win-back targeting.</div>
             <div><strong>Approach:</strong> Modeled inter-purchase frequency distributions to isolate 12+ month dormant accounts and prioritize outreach cohorts.</div>
@@ -474,7 +517,7 @@ ul.task-list li input[type="checkbox"] {
           <div class="rr-proj-kpis">
             <div class="rr-proj-kpi">
               <div class="rr-proj-kpi-val">20%</div>
-              <div class="rr-proj-kpi-lbl">Dormant Accounts Re-engaged</div>
+              <div class="rr-proj-kpi-lbl">Dormant Accounts Re‑engaged</div>
             </div>
             <div class="rr-proj-kpi">
               <div class="rr-proj-kpi-val">12+ mo</div>
@@ -488,8 +531,8 @@ ul.task-list li input[type="checkbox"] {
         </div>
       </article>
 
-      <!-- Project 2: New-SKU Launch & Cannibalization -->
-      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="product">
+      <!-- Project 3: New-SKU Launch & Cannibalization -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="product">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">Product Strategy</span>
@@ -517,8 +560,8 @@ ul.task-list li input[type="checkbox"] {
         </div>
       </article>
 
-      <!-- Project 3: Pricing Elasticity -->
-      <article class="rr-project-card rr-spotlight rr-reveal" data-category="business">
+      <!-- Project 4: Pricing Elasticity -->
+      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="business">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">Business Analytics</span>
@@ -546,8 +589,8 @@ ul.task-list li input[type="checkbox"] {
         </div>
       </article>
 
-      <!-- Project 4: Working Capital & Returns Audit -->
-      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="business">
+      <!-- Project 5: Working Capital & Returns Audit -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="business">
         <div>
           <div class="rr-proj-top">
             <span class="rr-proj-badge">BI &amp; Operations</span>
@@ -574,70 +617,76 @@ ul.task-list li input[type="checkbox"] {
           <a class="rr-proj-cta" href="analytics/working-capital-revenue-leakage.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
         </div>
       </article>
-
-      <!-- Project 5: Regime-Based Multi-Asset Allocation -->
-      <article class="rr-project-card rr-spotlight rr-reveal" data-category="quant">
-        <div>
-          <div class="rr-proj-top">
-            <span class="rr-proj-badge is-lime">Quantitative Finance</span>
-            <span class="rr-proj-impact">Nov 2026</span>
-          </div>
-          <h3 class="rr-proj-title anchored">Regime-Based Multi-Asset Portfolio Allocation</h3>
-          <div class="rr-proj-structured">
-            <div><strong>Problem:</strong> Static equity/bond weights struggle across abrupt volatility regime shifts.</div>
-            <div><strong>Approach:</strong> Fit Markov Chains &amp; HMMs on VIX (selected via log-likelihood, AIC, BIC) to drive a 1-day lagged TLT/GLD/SPY rotation strategy.</div>
-          </div>
-          <div class="rr-proj-kpis">
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">TLT/GLD/SPY</div>
-              <div class="rr-proj-kpi-lbl">Multi-Asset Rotation Universe</div>
-            </div>
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">1-Day Lag</div>
-              <div class="rr-proj-kpi-lbl">Zero Look-Ahead Backtest</div>
-            </div>
-          </div>
-        </div>
-        <div class="rr-proj-foot">
-          <div class="rr-proj-tools"><span>Python</span><span>HMM</span><span>Markov Chains</span><span>Backtesting</span></div>
-          <a class="rr-proj-cta" href="quant/regime-multi-asset-allocation.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
-        </div>
-      </article>
-
-      <!-- Project 6: Karla Jewels -->
-      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="ai product">
-        <div>
-          <div class="rr-proj-top">
-            <span class="rr-proj-badge is-lime">AI &amp; Launch</span>
-            <span class="rr-proj-impact">5-Day Launch</span>
-          </div>
-          <h3 class="rr-proj-title anchored">AI-Powered E-commerce Brand Launch | Karla Jewels</h3>
-          <div class="rr-proj-structured">
-            <div><strong>Problem:</strong> Taking a jewellery brand from concept to a live, quality-checked storefront typically takes weeks.</div>
-            <div><strong>Approach:</strong> Built a full Shopify store, organized 70 SKUs, generated AI promo videos, and manually QA-verified every asset using Google Antigravity.</div>
-          </div>
-          <div class="rr-proj-kpis">
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">5 Days</div>
-              <div class="rr-proj-kpi-lbl">Concept to Live Storefront</div>
-            </div>
-            <div class="rr-proj-kpi">
-              <div class="rr-proj-kpi-val">70 SKUs</div>
-              <div class="rr-proj-kpi-lbl">Catalog Structured &amp; Launched</div>
-            </div>
-          </div>
-        </div>
-        <div class="rr-proj-foot">
-          <div class="rr-proj-tools"><span>Shopify</span><span>Antigravity</span><span>GenAI</span><span>AI Video</span></div>
-          <a class="rr-proj-cta" href="product/karla-jewels-ai-launch.html">View Case Study <i class="bi bi-arrow-up-right"></i></a>
-        </div>
-      </article>
     </div>
+  </div>
+</section>
 
-    <div style="text-align:center; margin-top: 2rem;" class="rr-reveal">
-      <a class="rr-btn rr-btn-ghost" href="quant/index.html">
-        Also view Stochastic Derivatives (Heston/Bates/CIR) &amp; Lattice Hedging <i class="bi bi-arrow-right"></i>
-      </a>
+<!-- ============================================================
+     DEDICATED SECTION: EXPLORING & LEVELING UP (QUANTITATIVE FINANCE)
+     ============================================================ -->
+<section id="exploring" class="rr-section">
+  <div class="rr-container">
+    <div class="rr-exploring-wrap rr-reveal">
+      <div class="rr-exploring-head">
+        <div>
+          <div class="rr-exploring-pill"><i class="bi bi-compass"></i> Actively Building Depth · Not Primary Expertise Yet</div>
+          <h2 class="rr-section-title anchored">Exploring: Quantitative Finance.</h2>
+        </div>
+        <p class="rr-section-sub">A domain I am intentionally working to excel in through research, coursework, NISM certifications, and hands-on modeling projects.</p>
+      </div>
+
+      <div class="rr-exploring-stats">
+        <div class="rr-exploring-stat">
+          <div class="rr-exploring-stat-val">Top 1%</div>
+          <div class="rr-exploring-stat-lbl">WorldQuant World Alpha Challenge (Top 300 / 33,000)</div>
+        </div>
+        <div class="rr-exploring-stat">
+          <div class="rr-exploring-stat-val">WQU · 91%</div>
+          <div class="rr-exploring-stat-lbl">Foundation of Financial Engineering + ML for Finance</div>
+        </div>
+        <div class="rr-exploring-stat">
+          <div class="rr-exploring-stat-val">NISM VIII &amp; XVI</div>
+          <div class="rr-exploring-stat-lbl">Equity &amp; Commodity Derivatives Certifications</div>
+        </div>
+      </div>
+
+      <div class="rr-projects-grid">
+        <article class="rr-project-card rr-spotlight">
+          <div>
+            <div class="rr-proj-top">
+              <span class="rr-proj-badge is-lime">Quant Project</span>
+              <span class="rr-proj-impact">Nov 2026</span>
+            </div>
+            <h3 class="rr-proj-title anchored">Regime-Based Multi-Asset Portfolio Allocation</h3>
+            <div class="rr-proj-structured">
+              <div><strong>Goal:</strong> Test whether VIX volatility regimes improve allocation across abrupt market shifts.</div>
+              <div><strong>Approach:</strong> Fit Markov Chains &amp; HMMs (AIC/BIC selection) to drive a 1-day lagged TLT/GLD/SPY rotation strategy.</div>
+            </div>
+          </div>
+          <div class="rr-proj-foot">
+            <div class="rr-proj-tools"><span>Python</span><span>HMM</span><span>Markov Chains</span><span>Backtesting</span></div>
+            <a class="rr-proj-cta" href="quant/regime-multi-asset-allocation.html">View Project <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </article>
+
+        <article class="rr-project-card rr-spotlight">
+          <div>
+            <div class="rr-proj-top">
+              <span class="rr-proj-badge is-lime">Quant Project</span>
+              <span class="rr-proj-impact">Sep 2026</span>
+            </div>
+            <h3 class="rr-proj-title anchored">Stochastic Derivatives, Exotic Pricing &amp; Interest Rate Modeling</h3>
+            <div class="rr-proj-structured">
+              <div><strong>Goal:</strong> Build intuition for volatility calibration, exotic payoffs, and short-rate simulation.</div>
+              <div><strong>Approach:</strong> Fourier calibration (Heston/Bates), Monte Carlo exotic pricing, and 100K-path CIR Euribor simulations.</div>
+            </div>
+          </div>
+          <div class="rr-proj-foot">
+            <div class="rr-proj-tools"><span>Python</span><span>Heston</span><span>Bates</span><span>CIR</span><span>Monte Carlo</span></div>
+            <a class="rr-proj-cta" href="quant/stochastic-derivatives-cir.html">View Project <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </article>
+      </div>
     </div>
   </div>
 </section>
@@ -645,7 +694,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- ============================================================
      SECTION 5: INTERACTIVE EXPERIENCE TIMELINE
      ============================================================ -->
-<section id="experience" class="rr-section">
+<section id="experience" class="rr-section rr-section-alt">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
@@ -656,7 +705,6 @@ ul.task-list li input[type="checkbox"] {
     </div>
 
     <div class="rr-timeline">
-      <!-- Role 1 -->
       <article class="rr-tl-item is-featured is-open rr-reveal">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -672,7 +720,7 @@ ul.task-list li input[type="checkbox"] {
         <p class="rr-tl-summary">Led commercial pricing, customer retention, SKU launch planning, and enterprise BI governance engagements.</p>
         <div class="rr-tl-badges">
           <span>$1M/mo Return Cut</span>
-          <span>20% Re-engaged</span>
+          <span>20% Re‑engaged</span>
           <span>50% Faster Pricing</span>
           <span>3× BI Speed</span>
           <span>250+ Users</span>
@@ -682,7 +730,7 @@ ul.task-list li input[type="checkbox"] {
         </button>
         <div class="rr-tl-body">
           <ul>
-            <li><strong>Retention Analytics:</strong> Flagged 12+ month inactive buyers via purchase-frequency analysis, supporting campaigns that re-engaged <strong>20% of dormant accounts</strong>.</li>
+            <li><strong>Retention Analytics:</strong> Flagged 12+ month inactive buyers via purchase-frequency analysis, supporting campaigns that re‑engaged <strong>20% of dormant accounts</strong>.</li>
             <li><strong>Launch &amp; Cannibalization:</strong> Built demand analytics across <strong>50+ new SKUs</strong>, estimating <strong>12% cannibalization risk</strong> and lifting inventory planning by <strong>20%</strong>.</li>
             <li><strong>Returns &amp; SKU Rationalization:</strong> Audited <strong>100K+ returned and discounted orders</strong>, driving discontinuations tied to a <strong>$1M monthly reduction in returns</strong>.</li>
             <li><strong>Pricing Sensitivity:</strong> Engineered a dynamic model across <strong>1,000+ SKUs</strong> to evaluate regional YoY price changes, cutting turnaround time by <strong>50%</strong>.</li>
@@ -691,7 +739,6 @@ ul.task-list li input[type="checkbox"] {
         </div>
       </article>
 
-      <!-- Role 2 -->
       <article class="rr-tl-item rr-reveal rr-delay-1">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -719,7 +766,6 @@ ul.task-list li input[type="checkbox"] {
         </div>
       </article>
 
-      <!-- Role 3 -->
       <article class="rr-tl-item rr-reveal rr-delay-2">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -746,7 +792,6 @@ ul.task-list li input[type="checkbox"] {
         </div>
       </article>
 
-      <!-- Role 4 -->
       <article class="rr-tl-item rr-reveal rr-delay-3">
         <span class="rr-tl-dot" aria-hidden="true"></span>
         <div class="rr-tl-head">
@@ -765,14 +810,14 @@ ul.task-list li input[type="checkbox"] {
 <!-- ============================================================
      SECTION 6: TECHNICAL SKILLS
      ============================================================ -->
-<section id="skills" class="rr-section rr-section-alt">
+<section id="skills" class="rr-section">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
         <div class="rr-eyebrow">06 · Technical Stack</div>
         <h2 class="rr-section-title anchored">Tools Engineered for Impact.</h2>
       </div>
-      <p class="rr-section-sub">Six focused capability groups across analytics, engineering, BI, AI automation, and quantitative modeling.</p>
+      <p class="rr-section-sub">Six capability groups across analytics, engineering, BI, AI &amp; prompt engineering, and quantitative foundations.</p>
     </div>
 
     <div class="rr-skills-grid">
@@ -850,30 +895,31 @@ ul.task-list li input[type="checkbox"] {
       <div class="rr-skill-card is-lime rr-spotlight rr-reveal rr-delay-1">
         <div class="rr-skill-head">
           <span class="rr-skill-icon"><i class="bi bi-stars"></i></span>
-          <h3 class="rr-skill-name anchored">AI &amp; Automation</h3>
+          <h3 class="rr-skill-name anchored">AI &amp; Prompt Engineering</h3>
         </div>
         <div class="rr-skill-pills">
+          <span class="rr-pill is-core">Prompt Engineering</span>
           <span class="rr-pill is-core">Generative AI</span>
+          <span class="rr-pill">Google Antigravity</span>
           <span class="rr-pill">RAG</span>
           <span class="rr-pill">MCP</span>
-          <span class="rr-pill">Prompt Engineering</span>
+          <span class="rr-pill">AI Video Generation</span>
           <span class="rr-pill">Power Automate</span>
-          <span class="rr-pill">Google Antigravity</span>
-          <span class="rr-pill">Workflow Automation</span>
+          <span class="rr-pill">Shopify</span>
         </div>
       </div>
 
       <div class="rr-skill-card is-lime rr-spotlight rr-reveal rr-delay-2">
         <div class="rr-skill-head">
           <span class="rr-skill-icon"><i class="bi bi-graph-up-arrow"></i></span>
-          <h3 class="rr-skill-name anchored">Quantitative Finance</h3>
+          <h3 class="rr-skill-name anchored">Quant Foundations (Learning)</h3>
         </div>
         <div class="rr-skill-pills">
-          <span class="rr-pill is-core">Stochastic Calculus</span>
+          <span class="rr-pill">Stochastic Calculus</span>
           <span class="rr-pill">Derivative Pricing</span>
           <span class="rr-pill">Monte Carlo</span>
           <span class="rr-pill">Heston &amp; Merton</span>
-          <span class="rr-pill">Binomial / Trinomial Trees</span>
+          <span class="rr-pill">HMM Regimes</span>
           <span class="rr-pill">Credit Risk</span>
           <span class="rr-pill">Alpha Generation</span>
           <span class="rr-pill">ARMA / GARCH</span>
@@ -886,7 +932,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- ============================================================
      SECTION 7: EDUCATION & ACHIEVEMENTS
      ============================================================ -->
-<section id="education" class="rr-section">
+<section id="education" class="rr-section rr-section-alt">
   <div class="rr-container">
     <div class="rr-section-head rr-reveal">
       <div>
@@ -979,7 +1025,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="rr-contact-box rr-reveal">
       <div class="rr-eyebrow" style="justify-content: center;">08 · Get in Touch</div>
       <h2 class="rr-contact-title anchored">Have an interesting problem? <span>Let's solve it.</span></h2>
-      <p class="rr-contact-sub">Available immediately for Product Analytics, Business Analytics, BI, Quantitative/Risk, and AI-assisted Analytics roles - India or Worldwide Remote.</p>
+      <p class="rr-contact-sub">Available immediately for Product Analytics, Business Analytics, BI, and AI-assisted Analytics roles - India or Worldwide Remote.</p>
       <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.85rem;">
         <a class="rr-btn rr-btn-primary" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener">
           <i class="bi bi-envelope"></i> roheetraaz@gmail.com
@@ -1005,6 +1051,34 @@ ul.task-list li input[type="checkbox"] {
 <script>
 (() => {
   const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isLight = () => document.documentElement.getAttribute('data-theme') === 'light';
+
+  // 0. Theme Toggle Button (Light / Dark) injected into navbar
+  const navRight = document.querySelector('.navbar-nav.ms-auto') || document.querySelector('#navbarCollapse .navbar-nav:last-of-type');
+  const setTheme = (t) => {
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem('rr-theme', t); } catch (e) {}
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', t === 'light' ? '#f8fafc' : '#08090c');
+    const btn = document.getElementById('rr-theme-toggle');
+    if (btn) {
+      btn.setAttribute('aria-label', t === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+      btn.setAttribute('title', t === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+      btn.innerHTML = t === 'light' ? '<i class="bi bi-moon-stars"></i>' : '<i class="bi bi-sun"></i>';
+    }
+  };
+  if (navRight && !document.getElementById('rr-theme-toggle')) {
+    const li = document.createElement('li');
+    li.className = 'nav-item d-flex align-items-center';
+    const btn = document.createElement('button');
+    btn.id = 'rr-theme-toggle';
+    btn.type = 'button';
+    btn.className = 'rr-theme-toggle';
+    btn.addEventListener('click', () => setTheme(isLight() ? 'dark' : 'light'));
+    li.appendChild(btn);
+    navRight.prepend(li);
+  }
+  setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
 
   // 1. Scroll state for sticky navbar
   const header = document.getElementById('quarto-header');
@@ -1015,16 +1089,14 @@ ul.task-list li input[type="checkbox"] {
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // 2. Scroll-triggered reveals (with instant reveal for in-view/anchor jumps)
+  // 2. Scroll-triggered reveals (with instant reveal for in-view / anchor jumps)
   const reveals = document.querySelectorAll('.rr-reveal');
   const revealInViewport = () => {
     const h = window.innerHeight || document.documentElement.clientHeight;
     reveals.forEach(el => {
       if (el.classList.contains('is-visible')) return;
       const r = el.getBoundingClientRect();
-      if (r.top < h + 120 && r.bottom > -120) {
-        el.classList.add('is-visible');
-      }
+      if (r.top < h + 120 && r.bottom > -120) el.classList.add('is-visible');
     });
   };
   if (reveals.length) {
@@ -1057,7 +1129,7 @@ ul.task-list li input[type="checkbox"] {
       el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
       return;
     }
-    const duration = 1250;
+    const duration = 1200;
     const start = performance.now();
     const tick = (now) => {
       const t = Math.min((now - start) / duration, 1);
@@ -1069,7 +1141,6 @@ ul.task-list li input[type="checkbox"] {
     };
     requestAnimationFrame(tick);
   };
-
   if (counters.length) {
     if (prefersReduced || !('IntersectionObserver' in window)) {
       counters.forEach(animateCounter);
@@ -1081,7 +1152,7 @@ ul.task-list li input[type="checkbox"] {
             obs.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.35 });
+      }, { threshold: 0.3 });
       counters.forEach(el => cio.observe(el));
     }
   }
@@ -1097,7 +1168,7 @@ ul.task-list li input[type="checkbox"] {
     });
   }
 
-  // 5. Case study filter tabs (homepage Selected Projects)
+  // 5. Case study filter tabs
   const filterBtns = document.querySelectorAll('.rr-filter-btn');
   const projectCards = document.querySelectorAll('.rr-project-card[data-category]');
   if (filterBtns.length && projectCards.length) {
@@ -1163,12 +1234,158 @@ ul.task-list li input[type="checkbox"] {
     sections.forEach(s => sio.observe(s));
   }
 
-  // 9. Minimalist interactive Hero canvas (data nodes + subtle financial curve)
+  // 9. Helper to draw triangles, circles, and squares
+  const drawShape = (ctx, type, x, y, size, rot, color, alpha, filled) => {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rot);
+    ctx.globalAlpha = alpha;
+    ctx.strokeStyle = color;
+    ctx.fillStyle = color;
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    if (type === 'circle') {
+      ctx.arc(0, 0, size, 0, Math.PI * 2);
+    } else if (type === 'square') {
+      const s = size * 1.55;
+      ctx.roundRect ? ctx.roundRect(-s / 2, -s / 2, s, s, 3) : ctx.rect(-s / 2, -s / 2, s, s);
+    } else {
+      // triangle
+      const r = size * 1.25;
+      ctx.moveTo(0, -r);
+      ctx.lineTo(r * 0.88, r * 0.72);
+      ctx.lineTo(-r * 0.88, r * 0.72);
+      ctx.closePath();
+    }
+    if (filled) ctx.fill();
+    else ctx.stroke();
+    ctx.restore();
+  };
+
+  // 10. Full-page ambient drifting geometric shapes + tap/click burst physics
+  if (!prefersReduced) {
+    const amb = document.createElement('canvas');
+    amb.id = 'rr-ambient-canvas';
+    amb.setAttribute('aria-hidden', 'true');
+    document.body.prepend(amb);
+    const actx = amb.getContext('2d');
+    const shapeTypes = ['triangle', 'circle', 'square'];
+    let aw = 0, ah = 0, adpr = 1, ambShapes = [], bursts = [], ambId = null;
+
+    const resizeAmb = () => {
+      aw = window.innerWidth;
+      ah = window.innerHeight;
+      adpr = Math.min(window.devicePixelRatio || 1, 2);
+      amb.width = aw * adpr;
+      amb.height = ah * adpr;
+      amb.style.width = `${aw}px`;
+      amb.style.height = `${ah}px`;
+      actx.setTransform(adpr, 0, 0, adpr, 0, 0);
+      const count = aw < 640 ? 16 : aw < 1024 ? 24 : 34;
+      ambShapes = Array.from({ length: count }, (_, i) => ({
+        type: shapeTypes[i % 3],
+        x: Math.random() * aw,
+        y: Math.random() * ah,
+        size: 6 + Math.random() * 11,
+        vx: (Math.random() - 0.5) * 0.42,
+        vy: (Math.random() - 0.5) * 0.34,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.008,
+        depth: 0.35 + Math.random() * 0.85,
+        tone: i % 3,
+        filled: i % 5 === 0
+      }));
+    };
+
+    const spawnBurst = (cx, cy) => {
+      const count = 9;
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
+        const speed = 1.6 + Math.random() * 3.1;
+        bursts.push({
+          type: shapeTypes[i % 3],
+          x: cx,
+          y: cy,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          size: 5 + Math.random() * 8,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.11,
+          life: 1,
+          decay: 0.014 + Math.random() * 0.01,
+          tone: i % 3,
+          filled: i % 2 === 0
+        });
+      }
+      if (bursts.length > 90) bursts = bursts.slice(-90);
+    };
+
+    const colorFor = (tone) => {
+      if (isLight()) {
+        return tone === 0 ? '#0284c7' : tone === 1 ? '#4d7c0f' : '#475569';
+      }
+      return tone === 0 ? '#38bdf8' : tone === 1 ? '#a3e635' : '#94a3b8';
+    };
+
+    const tickAmb = () => {
+      actx.clearRect(0, 0, aw, ah);
+      const scrollShift = window.scrollY || 0;
+      const baseAlpha = isLight() ? 0.2 : 0.22;
+
+      for (const s of ambShapes) {
+        s.x += s.vx;
+        s.y += s.vy;
+        s.rot += s.vrot;
+        if (s.x < -30) s.x = aw + 30;
+        if (s.x > aw + 30) s.x = -30;
+        if (s.y < -30) s.y = ah + 30;
+        if (s.y > ah + 30) s.y = -30;
+        const py = ((s.y - scrollShift * s.depth * 0.16) % (ah + 60) + (ah + 60)) % (ah + 60) - 30;
+        drawShape(actx, s.type, s.x, py, s.size, s.rot, colorFor(s.tone), baseAlpha * s.depth, s.filled);
+      }
+
+      for (let i = bursts.length - 1; i >= 0; i--) {
+        const b = bursts[i];
+        b.x += b.vx;
+        b.y += b.vy;
+        b.vx *= 0.975;
+        b.vy *= 0.975;
+        b.rot += b.vrot;
+        b.life -= b.decay;
+        if (b.life <= 0) {
+          bursts.splice(i, 1);
+          continue;
+        }
+        drawShape(actx, b.type, b.x, b.y, b.size * (0.65 + 0.5 * (1 - b.life)), b.rot, colorFor(b.tone), b.life * (isLight() ? 0.65 : 0.78), b.filled);
+      }
+
+      ambId = requestAnimationFrame(tickAmb);
+    };
+
+    resizeAmb();
+    ambId = requestAnimationFrame(tickAmb);
+    window.addEventListener('resize', resizeAmb, { passive: true });
+    document.addEventListener('pointerdown', (e) => {
+      spawnBurst(e.clientX, e.clientY);
+    }, { passive: true });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden && ambId) {
+        cancelAnimationFrame(ambId);
+        ambId = null;
+      } else if (!document.hidden && !ambId) {
+        ambId = requestAnimationFrame(tickAmb);
+      }
+    });
+  }
+
+  // 11. Hero interactive network & signal canvas (adapts to light/dark)
   const canvas = document.getElementById('rr-hero-canvas');
   if (canvas) {
     const ctx = canvas.getContext('2d');
     let width = 0, height = 0, dpr = 1, nodes = [], animId = null;
     const pointer = { x: -9999, y: -9999 };
+    const shapeTypes = ['triangle', 'circle', 'square'];
+
     const resize = () => {
       const parent = canvas.parentElement;
       if (!parent) return;
@@ -1184,25 +1401,30 @@ ul.task-list li input[type="checkbox"] {
       nodes = Array.from({ length: count }, (_, i) => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.28,
-        vy: (Math.random() - 0.5) * 0.22,
-        r: Math.random() * 1.6 + 0.9,
-        accent: i % 6 === 0
+        vx: (Math.random() - 0.5) * 0.34,
+        vy: (Math.random() - 0.5) * 0.26,
+        r: Math.random() * 2 + 1.4,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.014,
+        type: shapeTypes[i % 3],
+        accent: i % 5 === 0
       }));
     };
 
     const drawFrame = (t) => {
       ctx.clearRect(0, 0, width, height);
+      const light = isLight();
+      const cBlue = light ? 'rgba(2, 132, 199, ' : 'rgba(56, 189, 248, ';
+      const cLime = light ? 'rgba(77, 124, 15, ' : 'rgba(163, 230, 53, ';
 
-      // Subtle rising signal curves inspired by quantitative series
       for (let c = 0; c < 2; c++) {
         ctx.beginPath();
         const baseY = height * (c === 0 ? 0.72 : 0.58);
-        const amp = c === 0 ? 28 : 18;
-        ctx.strokeStyle = c === 0 ? 'rgba(56, 189, 248, 0.14)' : 'rgba(163, 230, 53, 0.08)';
-        ctx.lineWidth = c === 0 ? 1.5 : 1;
+        const amp = c === 0 ? 30 : 20;
+        ctx.strokeStyle = c === 0 ? `${cBlue}0.22)` : `${cLime}0.16)`;
+        ctx.lineWidth = c === 0 ? 1.8 : 1.2;
         for (let x = 0; x <= width; x += 20) {
-          const phase = t * 0.00025 + c * 1.9;
+          const phase = t * 0.00035 + c * 1.9;
           const drift = (x / Math.max(width, 1)) * -60;
           const y = baseY + drift + Math.sin(x * 0.006 + phase) * amp + Math.cos(x * 0.015 - phase * 0.7) * (amp * 0.35);
           if (x === 0) ctx.moveTo(x, y);
@@ -1211,44 +1433,38 @@ ul.task-list li input[type="checkbox"] {
         ctx.stroke();
       }
 
-      // Update & draw constellation nodes
-      const maxDist = width < 640 ? 115 : 145;
+      const maxDist = width < 640 ? 120 : 155;
       for (let i = 0; i < nodes.length; i++) {
         const n = nodes[i];
         if (!prefersReduced) {
           n.x += n.vx;
           n.y += n.vy;
-          if (n.x < -10) n.x = width + 10;
-          if (n.x > width + 10) n.x = -10;
-          if (n.y < -10) n.y = height + 10;
-          if (n.y > height + 10) n.y = -10;
+          n.rot += n.vrot;
+          if (n.x < -14) n.x = width + 14;
+          if (n.x > width + 14) n.x = -14;
+          if (n.y < -14) n.y = height + 14;
+          if (n.y > height + 14) n.y = -14;
         }
-
-        // Subtle pointer pull
         const pdx = pointer.x - n.x;
         const pdy = pointer.y - n.y;
         const pdist = Math.hypot(pdx, pdy);
-        const ox = pdist < 160 && pdist > 0 ? (pdx / pdist) * (1 - pdist / 160) * 10 : 0;
-        const oy = pdist < 160 && pdist > 0 ? (pdy / pdist) * (1 - pdist / 160) * 10 : 0;
+        const ox = pdist < 170 && pdist > 0 ? (pdx / pdist) * (1 - pdist / 170) * 14 : 0;
+        const oy = pdist < 170 && pdist > 0 ? (pdy / pdist) * (1 - pdist / 170) * 14 : 0;
 
         for (let j = i + 1; j < nodes.length; j++) {
           const m = nodes[j];
           const d = Math.hypot(n.x - m.x, n.y - m.y);
           if (d < maxDist) {
-            const alpha = (1 - d / maxDist) * 0.14;
-            ctx.strokeStyle = `rgba(56, 189, 248, ${alpha.toFixed(3)})`;
-            ctx.lineWidth = 0.8;
+            const alpha = (1 - d / maxDist) * (light ? 0.16 : 0.19);
+            ctx.strokeStyle = `${cBlue}${alpha.toFixed(3)})`;
+            ctx.lineWidth = 0.85;
             ctx.beginPath();
             ctx.moveTo(n.x + ox, n.y + oy);
             ctx.lineTo(m.x, m.y);
             ctx.stroke();
           }
         }
-
-        ctx.beginPath();
-        ctx.arc(n.x + ox, n.y + oy, n.r, 0, Math.PI * 2);
-        ctx.fillStyle = n.accent ? 'rgba(163, 230, 53, 0.72)' : 'rgba(56, 189, 248, 0.55)';
-        ctx.fill();
+        drawShape(ctx, n.type, n.x + ox, n.y + oy, n.r * 1.45, n.rot, n.accent ? (light ? '#4d7c0f' : '#a3e635') : (light ? '#0284c7' : '#38bdf8'), light ? 0.55 : 0.65, n.type === 'circle');
       }
     };
 
@@ -1258,17 +1474,10 @@ ul.task-list li input[type="checkbox"] {
     };
 
     resize();
-    if (prefersReduced) {
-      drawFrame(0);
-    } else {
-      animId = requestAnimationFrame(loop);
-    }
+    if (prefersReduced) drawFrame(0);
+    else animId = requestAnimationFrame(loop);
 
-    window.addEventListener('resize', () => {
-      resize();
-      if (prefersReduced) drawFrame(0);
-    }, { passive: true });
-
+    window.addEventListener('resize', () => { resize(); if (prefersReduced) drawFrame(0); }, { passive: true });
     const hero = canvas.parentElement;
     if (hero && !prefersReduced) {
       hero.addEventListener('mousemove', (e) => {
@@ -1276,19 +1485,11 @@ ul.task-list li input[type="checkbox"] {
         pointer.x = e.clientX - rect.left;
         pointer.y = e.clientY - rect.top;
       }, { passive: true });
-      hero.addEventListener('mouseleave', () => {
-        pointer.x = -9999;
-        pointer.y = -9999;
-      }, { passive: true });
+      hero.addEventListener('mouseleave', () => { pointer.x = -9999; pointer.y = -9999; }, { passive: true });
     }
-
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden && animId) {
-        cancelAnimationFrame(animId);
-        animId = null;
-      } else if (!document.hidden && !prefersReduced && !animId) {
-        animId = requestAnimationFrame(loop);
-      }
+      if (document.hidden && animId) { cancelAnimationFrame(animId); animId = null; }
+      else if (!document.hidden && !prefersReduced && !animId) { animId = requestAnimationFrame(loop); }
     });
   }
 })();

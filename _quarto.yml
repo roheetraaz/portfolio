@@ -17,7 +17,7 @@ project:
 website:
   title: "Rohit Raj"
   site-url: https://rohitraj.site
-  description: "Rohit Raj — Turning Data Into Decisions. Product Analytics, Business Analytics & Quantitative Finance."
+  description: "Rohit Raj - Turning Data Into Decisions. Product Analytics, Business Analytics & AI / Prompt Engineering. Exploring Quantitative Finance."
   navbar:
     pinned: true
     search: false
