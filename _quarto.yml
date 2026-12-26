@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - ".nojekyll"
+    - "CNAME"
   render:
     - "*.qmd"
     - "quant/*.qmd"
@@ -14,6 +15,7 @@ project:
 
 website:
   title: "Rohit Raj"
+  site-url: https://rohitraj.site
   description: "Rohit Raj — Quantitative Finance, Business Analytics & Product Analytics Portfolio"
   navbar:
     background: primary

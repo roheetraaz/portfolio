@@ -2,3 +2,5 @@
 _freeze/
 *.log
 Rohit Resume Q.pdf
+
+**/*.quarto_ipynb
