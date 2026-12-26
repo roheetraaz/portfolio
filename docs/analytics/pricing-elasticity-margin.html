@@ -107,7 +107,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed rr-case-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -168,20 +168,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#problem-business-context" id="toc-problem-business-context" class="nav-link active" data-scroll-target="#problem-business-context">Problem &amp; Business Context</a></li>
-  <li><a href="#analytical-approach" id="toc-analytical-approach" class="nav-link" data-scroll-target="#analytical-approach">Analytical Approach</a></li>
-  <li><a href="#tools" id="toc-tools" class="nav-link" data-scroll-target="#tools">Tools</a></li>
-  <li><a href="#measured-impact" id="toc-measured-impact" class="nav-link" data-scroll-target="#measured-impact">Measured Impact</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -202,7 +191,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta column-page">
 
     
     <div>
@@ -220,6 +209,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<a class="rr-case-back" href="../index.html#projects"><i class="bi bi-arrow-left"></i> Back to Projects</a>
+
 <div class="rr-case-kpis">
   <div class="rr-case-kpi">
     <div class="rr-case-kpi-val">1,000+</div>
@@ -234,31 +225,44 @@ ul.task-list li input[type="checkbox"] {
     <div class="rr-case-kpi-lbl">Protected Across Regions</div>
   </div>
 </div>
-<section id="problem-business-context" class="level2">
-<h2 class="anchored" data-anchor-id="problem-business-context">Problem &amp; Business Context</h2>
-<p>Commercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices.</p>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3 class="anchored">Problem &amp; Business Context</h3>
+    <p>Commercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3 class="anchored">Measured Impact</h3>
+    <p>Reduced strategic pricing decision turnaround time by <strong>50%</strong> while safeguarding gross margins across regions.</p>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Analytical Approach</h3>
+  <ul>
+    <li><strong>Data Preparation:</strong> Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.</li>
+    <li><strong>Price Sensitivity Modeling:</strong> Built a dynamic sensitivity model across <strong>1,000+ SKUs</strong> separating inelastic margin drivers from elastic volume-sensitive lines.</li>
+    <li><strong>Scenario Simulation:</strong> Quantified revenue and margin impact across candidate price corridors for stakeholder review.</li>
+  </ul>
 </section>
-<section id="analytical-approach" class="level2">
-<h2 class="anchored" data-anchor-id="analytical-approach">Analytical Approach</h2>
-<ul>
-<li><strong>Data Preparation:</strong> Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.</li>
-<li><strong>Price Sensitivity Modeling:</strong> Built a dynamic sensitivity model across <strong>1,000+ SKUs</strong> separating inelastic margin drivers from elastic volume-sensitive lines.</li>
-<li><strong>Scenario Simulation:</strong> Quantified revenue and margin impact across candidate price corridors for stakeholder review.</li>
-</ul>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Technology &amp; Tools</h3>
+  <div class="rr-case-tools-row">
+    <span class="rr-pill is-core">SQL</span>
+    <span class="rr-pill is-core">Python (Pandas)</span>
+    <span class="rr-pill">DAX</span>
+    <span class="rr-pill">Power BI</span>
+    <span class="rr-pill">Excel (VBA)</span>
+  </div>
 </section>
-<section id="tools" class="level2">
-<h2 class="anchored" data-anchor-id="tools">Tools</h2>
-<p><code>SQL</code> · <code>Python (Pandas)</code> · <code>DAX</code> · <code>Power BI</code> · <code>Excel (VBA)</code></p>
-</section>
-<section id="measured-impact" class="level2">
-<h2 class="anchored" data-anchor-id="measured-impact">Measured Impact</h2>
-<p>Reduced strategic pricing decision turnaround time by <strong>50%</strong> while safeguarding gross margins across regions.</p>
+
 <div class="stub-banner">
-<p><strong>Notebook Coming Soon:</strong> Sanitized elasticity regression notebook and regional price-corridor chart coming soon.</p>
+  <strong>Notebook Coming Soon:</strong> Sanitized elasticity regression notebook and regional price-corridor chart coming soon.
 </div>
 
 
-</section>
 
 </main> <!-- /main -->
 <script>

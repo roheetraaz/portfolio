@@ -4,10 +4,13 @@ date: "2026-04-01"
 date-format: "MMM YYYY"
 description: "Demand & launch-planning analytics across 50+ new SKUs evaluating 12% cannibalization risk, North Star driver trees, and 20% inventory planning lift."
 categories: [Product Strategy, Metric Trees, Launch Analytics, Cannibalization, Forecasting]
-toc: true
+body-classes: rr-case-page
+toc: false
 ---
 
 ```{=html}
+<a class="rr-case-back" href="../index.html#projects"><i class="bi bi-arrow-left"></i> Back to Projects</a>
+
 <div class="rr-case-kpis">
   <div class="rr-case-kpi">
     <div class="rr-case-kpi-val">50+ SKUs</div>
@@ -22,26 +25,40 @@ toc: true
     <div class="rr-case-kpi-lbl">Inventory Planning Improvement</div>
   </div>
 </div>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3>Problem &amp; Business Context</h3>
+    <p>New SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3>Measured Impact</h3>
+    <p>Evaluated projected <strong>12% cannibalization risk</strong> across <strong>50+ new SKUs</strong> and improved <strong>inventory planning by 20%</strong>.</p>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Analytical Approach &amp; Metric Tree</h3>
+  <ul>
+    <li><strong>North Star Metric:</strong> Incremental Net Gross Margin Dollar per Launch Window.</li>
+    <li><strong>Driver Tree:</strong> Distribution Reach &rarr; Trial Conversion &rarr; Repeat Rate &rarr; Basket Expansion &minus; <strong>Cannibalization Rate</strong> &minus; <strong>Return Rate</strong>.</li>
+    <li><strong>Guardrails:</strong> Hero-SKU baseline velocity, stockout risk, and excess holding cost.</li>
+  </ul>
+</section>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Technology &amp; Tools</h3>
+  <div class="rr-case-tools-row">
+    <span class="rr-pill is-core">SQL</span>
+    <span class="rr-pill is-core">Python</span>
+    <span class="rr-pill">Metric Trees</span>
+    <span class="rr-pill">Demand Forecasting</span>
+    <span class="rr-pill">Power BI</span>
+  </div>
+</section>
+
+<div class="stub-banner">
+  <strong>Notebook Coming Soon:</strong> Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next.
+</div>
 ```
-
-## Problem & Business Context
-
-New SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory.
-
-## Analytical Approach & Metric Tree
-
-- **North Star Metric:** Incremental Net Gross Margin Dollar per Launch Window.
-- **Driver Tree:** Distribution Reach -> Trial Conversion -> Repeat Rate -> Basket Expansion - **Cannibalization Rate** - **Return Rate**.
-- **Guardrails:** Hero-SKU baseline velocity, stockout risk, and excess holding cost.
-
-## Tools
-
-`SQL` · `Python` · `Metric Trees` · `Demand Forecasting` · `Power BI`
-
-## Measured Impact
-
-Evaluated projected **12% cannibalization risk** across **50+ new SKUs** and improved **inventory planning by 20%**.
-
-::: {.stub-banner}
-**Notebook Coming Soon:** Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next.
-:::

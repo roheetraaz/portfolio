@@ -4,10 +4,14 @@ date: "2026-12-01"
 date-format: "MMM YYYY"
 description: "End-to-end Shopify jewellery storefront, 70 structured SKUs, and AI-generated promotional videos shipped in 5 days using Google Antigravity."
 categories: [AI & Launch, Shopify, Google Antigravity, Generative AI, Prompt Engineering]
-toc: true
+image: ../assets/karla-jewels-hero.png
+body-classes: rr-case-page
+toc: false
 ---
 
 ```{=html}
+<a class="rr-case-back" href="../index.html#projects"><i class="bi bi-arrow-left"></i> Back to Projects</a>
+
 <div class="rr-case-kpis">
   <div class="rr-case-kpi">
     <div class="rr-case-kpi-val">5 Days</div>
@@ -21,25 +25,70 @@ toc: true
     <div class="rr-case-kpi-val">End-to-End</div>
     <div class="rr-case-kpi-lbl">Store, Brand &amp; Video Assets</div>
   </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val"><a href="https://karlajewels.com" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Live Store <i class="bi bi-box-arrow-up-right" style="font-size:0.95rem;"></i></a></div>
+    <div class="rr-case-kpi-lbl">karlajewels.com</div>
+  </div>
 </div>
+
+<div class="rr-gallery-grid">
+  <figure class="rr-browser-frame" style="margin:0;">
+    <div class="rr-browser-bar">
+      <span class="rr-b-dot r"></span><span class="rr-b-dot y"></span><span class="rr-b-dot g"></span>
+      <span class="rr-browser-url">https://karlajewels.com/</span>
+    </div>
+    <img src="../assets/karla-jewels-hero.png" alt="Karla Jewels live Shopify homepage hero showing category strip, sale banner, and editorial jewellery hero imagery" loading="lazy" />
+    <figcaption class="rr-browser-cap">
+      <span>Live Snapshot 01 &middot; Homepage Hero &amp; Category Navigation</span>
+      <a class="rr-edu-link" href="https://karlajewels.com" target="_blank" rel="noopener">Visit karlajewels.com <i class="bi bi-box-arrow-up-right"></i></a>
+    </figcaption>
+  </figure>
+
+  <figure class="rr-browser-frame" style="margin:0;">
+    <div class="rr-browser-bar">
+      <span class="rr-b-dot r"></span><span class="rr-b-dot y"></span><span class="rr-b-dot g"></span>
+      <span class="rr-browser-url">https://karlajewels.com/#collections</span>
+    </div>
+    <img src="../assets/karla-jewels-catalog.png" alt="Karla Jewels product catalog grid showing Trending Right Now and Featured Bestsellers jewellery collections" loading="lazy" />
+    <figcaption class="rr-browser-cap">
+      <span>Live Snapshot 02 &middot; Product Catalog &amp; Featured Bestsellers</span>
+      <span>70 structured SKUs across categories</span>
+    </figcaption>
+  </figure>
+</div>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3>Problem &amp; Context</h3>
+    <p>Launching a D2C jewellery e-commerce store normally requires weeks across storefront engineering, catalog structuring, visual content production, and QA. The objective was to validate and ship <strong>Karla Jewels</strong> end-to-end in just <strong>5 days</strong> without sacrificing presentation quality.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3>Key Takeaway</h3>
+    <p>AI-assisted execution - paired with hands-on product judgment and rigorous manual human QA - compresses an end-to-end e-commerce launch from concept to a functional, live storefront into <strong>5 days</strong>.</p>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Approach &amp; Key Deliverables</h3>
+  <ul>
+    <li>Designed and developed a complete <strong>Shopify e-commerce website</strong> live at <a href="https://karlajewels.com" target="_blank" rel="noopener">karlajewels.com</a>.</li>
+    <li>Added, categorized, and organized <strong>70 inventory products</strong> with consistent merchandising and pricing presentation.</li>
+    <li>Created <strong>brand promotional videos</strong> using AI-powered creative tools.</li>
+    <li>Operated across website development, product presentation, brand identity, and digital marketing assets.</li>
+    <li>Conducted <strong>manual reviews and cross-validation</strong> of AI-generated outputs to ensure accuracy, consistency, and launch quality across the entire storefront.</li>
+  </ul>
+</section>
+
+<section class="rr-case-panel">
+  <h3>Technology &amp; Tools</h3>
+  <div class="rr-case-tools-row">
+    <span class="rr-pill is-core">Shopify</span>
+    <span class="rr-pill is-core">Google Antigravity</span>
+    <span class="rr-pill">Generative AI</span>
+    <span class="rr-pill">AI Video Generation</span>
+    <span class="rr-pill">Prompt Engineering</span>
+    <span class="rr-pill">Human QA</span>
+  </div>
+</section>
 ```
-
-## Problem & Context
-
-Launching a D2C jewellery e-commerce store normally requires weeks across storefront engineering, catalog structuring, visual content production, and QA. The goal was to validate and launch [**Karla Jewels**](https://karlajewels.com){target="_blank" rel="noopener"} end-to-end in just **5 days**.
-
-## Approach & Key Deliverables
-
-- Designed and developed a complete **Shopify e-commerce website** live at [karlajewels.com](https://karlajewels.com){target="_blank" rel="noopener"}.
-- Added, categorized, and organized **70 inventory products** with structured presentation.
-- Created **brand promotional videos** using AI-powered creative tools.
-- Operated across website development, product presentation, brand identity, and digital marketing assets.
-- Conducted **manual reviews and cross-validation** of AI-generated outputs to ensure accuracy, brand consistency, and launch quality.
-
-## Technology & Tools
-
-`Shopify` · `Google Antigravity` · `Generative AI` · `AI Video Generation` · `Prompt Engineering`
-
-## Key Takeaway
-
-AI-assisted execution - paired with hands-on product judgment and rigorous human QA - compresses an end-to-end e-commerce launch from concept to a live storefront into **5 days**.

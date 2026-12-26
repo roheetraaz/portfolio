@@ -103,40 +103,11 @@ ul.task-list li input[type="checkbox"] {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed rr-case-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -239,30 +210,52 @@ window.Quarto = {
 </header>
 
 
-<section id="overview" class="level2">
-<h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks.</p>
+<a class="rr-case-back" href="../index.html#exploring"><i class="bi bi-arrow-left"></i> Back to Exploring: Quant</a>
+
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">100,000</div>
+    <div class="rr-case-kpi-lbl">CIR Monte Carlo Paths</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">0.85 - 1.15</div>
+    <div class="rr-case-kpi-lbl">Moneyness Validation Range</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">Heston / Bates</div>
+    <div class="rr-case-kpi-lbl">Fourier Calibration Models</div>
+  </div>
+</div>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3 class="anchored">Research Goal</h3>
+    <p>End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3 class="anchored">Key Highlights</h3>
+    <ul>
+      <li>Calibrated <strong>Heston</strong> and <strong>Bates</strong> models via Fourier pricing (Lewis, Carr-Madan) and priced vanilla, Asian, and knock-in barrier options under Heston &amp; Merton jump-diffusion with finite-difference Greeks (Delta, Gamma).</li>
+      <li>Calibrated the <strong>CIR</strong> short-rate model to the Euribor term structure via cubic spline interpolation and ran <strong>100,000 Monte Carlo simulations</strong>.</li>
+    </ul>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Methodology Outline</h3>
+  <ul>
+    <li><strong>Fourier Calibration:</strong> Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.</li>
+    <li><strong>Exotic Valuation &amp; Greeks:</strong> Simulate risk-neutral paths under Heston and Merton dynamics for path-dependent payoffs with put-call parity checks.</li>
+    <li><strong>Term-Structure Modeling:</strong> Interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters, and generate 100K forward short-rate paths.</li>
+  </ul>
 </section>
-<section id="key-highlights" class="level2">
-<h2 class="anchored" data-anchor-id="key-highlights">Key Highlights</h2>
-<ul>
-<li>Calibrated <strong>Heston</strong> and <strong>Bates</strong> stochastic volatility models via <strong>Fourier pricing (Lewis, Carr-Madan)</strong> and priced <strong>vanilla, Asian, and knock-in barrier options</strong> under Heston and <strong>Merton jump-diffusion</strong> via Monte Carlo, computing finite-difference <strong>Greeks (Delta, Gamma)</strong> and validating put-call parity across strikes (<strong>0.85–1.15 moneyness</strong>).</li>
-<li>Calibrated the <strong>Cox-Ingersoll-Ross (CIR)</strong> interest rate model to the <strong>Euribor term structure</strong> using cubic spline interpolation and ran <strong>100,000 Monte Carlo simulations</strong> to forecast future interest rate distributions.</li>
-</ul>
-</section>
-<section id="methodology-outline" class="level2">
-<h2 class="anchored" data-anchor-id="methodology-outline">Methodology Outline</h2>
-<ol type="1">
-<li><strong>Fourier Model Calibration</strong>: Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.</li>
-<li><strong>Exotic Valuation &amp; Greeks</strong>: Simulate risk-neutral asset paths under Heston and Merton dynamics for path-dependent payoffs (Asian, knock-in barrier) with finite-difference Delta/Gamma verification.</li>
-<li><strong>Term-Structure Modeling</strong>: Bootstrap/interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters <span class="math inline">\((\kappa, \theta, \sigma)\)</span>, and generate 100k forward short-rate paths.</li>
-</ol>
+
 <div class="stub-banner">
-<p><strong>Status:</strong> Full notebook &amp; charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a <code>.ipynb</code> notebook.</p>
+  <strong>Notebook Coming Soon:</strong> Full executable Python notebook &amp; calibration plots will be published here next.
 </div>
 
 
-</section>
 
 </main> <!-- /main -->
 <script>

@@ -4,28 +4,7 @@
     "href": "quant/stochastic-derivatives-cir.html",
     "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
     "section": "",
-    "text": "End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks."
-  },
-  {
-    "objectID": "quant/stochastic-derivatives-cir.html#overview",
-    "href": "quant/stochastic-derivatives-cir.html#overview",
-    "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
-    "section": "",
-    "text": "End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks."
-  },
-  {
-    "objectID": "quant/stochastic-derivatives-cir.html#key-highlights",
-    "href": "quant/stochastic-derivatives-cir.html#key-highlights",
-    "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
-    "section": "Key Highlights",
-    "text": "Key Highlights\n\nCalibrated Heston and Bates stochastic volatility models via Fourier pricing (Lewis, Carr-Madan) and priced vanilla, Asian, and knock-in barrier options under Heston and Merton jump-diffusion via Monte Carlo, computing finite-difference Greeks (Delta, Gamma) and validating put-call parity across strikes (0.85–1.15 moneyness).\nCalibrated the Cox-Ingersoll-Ross (CIR) interest rate model to the Euribor term structure using cubic spline interpolation and ran 100,000 Monte Carlo simulations to forecast future interest rate distributions."
-  },
-  {
-    "objectID": "quant/stochastic-derivatives-cir.html#methodology-outline",
-    "href": "quant/stochastic-derivatives-cir.html#methodology-outline",
-    "title": "Stochastic Derivatives, Exotic Pricing & Interest Rate Modeling",
-    "section": "Methodology Outline",
-    "text": "Methodology Outline\n\nFourier Model Calibration: Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.\nExotic Valuation & Greeks: Simulate risk-neutral asset paths under Heston and Merton dynamics for path-dependent payoffs (Asian, knock-in barrier) with finite-difference Delta/Gamma verification.\nTerm-Structure Modeling: Bootstrap/interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters \\((\\kappa, \\theta, \\sigma)\\), and generate 100k forward short-rate paths.\n\n\nStatus: Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a .ipynb notebook."
+    "text": "Back to Exploring: Quant\n\n\n  \n    100,000\n    CIR Monte Carlo Paths\n  \n  \n    0.85 - 1.15\n    Moneyness Validation Range\n  \n  \n    Heston / Bates\n    Fourier Calibration Models\n  \n\n\n\n  \n    Research Goal\n    End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks.\n  \n\n  \n    Key Highlights\n    \n      Calibrated Heston and Bates models via Fourier pricing (Lewis, Carr-Madan) and priced vanilla, Asian, and knock-in barrier options under Heston & Merton jump-diffusion with finite-difference Greeks (Delta, Gamma).\n      Calibrated the CIR short-rate model to the Euribor term structure via cubic spline interpolation and ran 100,000 Monte Carlo simulations.\n    \n  \n\n\n\n  Methodology Outline\n  \n    Fourier Calibration: Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.\n    Exotic Valuation & Greeks: Simulate risk-neutral paths under Heston and Merton dynamics for path-dependent payoffs with put-call parity checks.\n    Term-Structure Modeling: Interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters, and generate 100K forward short-rate paths.\n  \n\n\n\n  Notebook Coming Soon: Full executable Python notebook & calibration plots will be published here next."
   },
   {
     "objectID": "quant/index.html",
@@ -39,105 +18,21 @@
     "href": "product/karla-jewels-ai-launch.html",
     "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
     "section": "",
-    "text": "5 Days\n    Concept to Live Storefront\n  \n  \n    70 SKUs\n    Inventory Organized\n  \n  \n    End-to-End\n    Store, Brand & Video Assets"
-  },
-  {
-    "objectID": "product/karla-jewels-ai-launch.html#problem-context",
-    "href": "product/karla-jewels-ai-launch.html#problem-context",
-    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
-    "section": "Problem & Context",
-    "text": "Problem & Context\nLaunching a D2C jewellery e-commerce store normally requires weeks across storefront engineering, catalog structuring, visual content production, and QA. The goal was to validate and launch Karla Jewels end-to-end in just 5 days."
-  },
-  {
-    "objectID": "product/karla-jewels-ai-launch.html#approach-key-deliverables",
-    "href": "product/karla-jewels-ai-launch.html#approach-key-deliverables",
-    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
-    "section": "Approach & Key Deliverables",
-    "text": "Approach & Key Deliverables\n\nDesigned and developed a complete Shopify e-commerce website live at karlajewels.com.\nAdded, categorized, and organized 70 inventory products with structured presentation.\nCreated brand promotional videos using AI-powered creative tools.\nOperated across website development, product presentation, brand identity, and digital marketing assets.\nConducted manual reviews and cross-validation of AI-generated outputs to ensure accuracy, brand consistency, and launch quality."
-  },
-  {
-    "objectID": "product/karla-jewels-ai-launch.html#technology-tools",
-    "href": "product/karla-jewels-ai-launch.html#technology-tools",
-    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
-    "section": "Technology & Tools",
-    "text": "Technology & Tools\nShopify · Google Antigravity · Generative AI · AI Video Generation · Prompt Engineering"
-  },
-  {
-    "objectID": "product/karla-jewels-ai-launch.html#key-takeaway",
-    "href": "product/karla-jewels-ai-launch.html#key-takeaway",
-    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
-    "section": "Key Takeaway",
-    "text": "Key Takeaway\nAI-assisted execution - paired with hands-on product judgment and rigorous human QA - compresses an end-to-end e-commerce launch from concept to a live storefront into 5 days."
+    "text": "Back to Projects\n\n\n  \n    5 Days\n    Concept to Live Storefront\n  \n  \n    70 SKUs\n    Inventory Organized\n  \n  \n    End-to-End\n    Store, Brand & Video Assets\n  \n  \n    Live Store \n    karlajewels.com\n  \n\n\n\n  \n    \n      \n      https://karlajewels.com/\n    \n    \n    \n      Live Snapshot 01 · Homepage Hero & Category Navigation\n      Visit karlajewels.com \n    \n  \n\n  \n    \n      \n      https://karlajewels.com/#collections\n    \n    \n    \n      Live Snapshot 02 · Product Catalog & Featured Bestsellers\n      70 structured SKUs across categories\n    \n  \n\n\n\n  \n    Problem & Context\n    Launching a D2C jewellery e-commerce store normally requires weeks across storefront engineering, catalog structuring, visual content production, and QA. The objective was to validate and ship Karla Jewels end-to-end in just 5 days without sacrificing presentation quality.\n  \n\n  \n    Key Takeaway\n    AI-assisted execution - paired with hands-on product judgment and rigorous manual human QA - compresses an end-to-end e-commerce launch from concept to a functional, live storefront into 5 days.\n  \n\n\n\n  Approach & Key Deliverables\n  \n    Designed and developed a complete Shopify e-commerce website live at karlajewels.com.\n    Added, categorized, and organized 70 inventory products with consistent merchandising and pricing presentation.\n    Created brand promotional videos using AI-powered creative tools.\n    Operated across website development, product presentation, brand identity, and digital marketing assets.\n    Conducted manual reviews and cross-validation of AI-generated outputs to ensure accuracy, consistency, and launch quality across the entire storefront.\n  \n\n\n\n  Technology & Tools\n  \n    Shopify\n    Google Antigravity\n    Generative AI\n    AI Video Generation\n    Prompt Engineering\n    Human QA"
   },
   {
     "objectID": "product/ab-experimentation-funnel.html",
     "href": "product/ab-experimentation-funnel.html",
     "title": "Customer Retention & Dormant Account Re-engagement",
     "section": "",
-    "text": "20%\n    Dormant Accounts Re-engaged\n  \n  \n    12+ mo\n    Inactivity Window Modeled\n  \n  \n    Cohort-Led\n    Targeted Win-Back Prioritization"
-  },
-  {
-    "objectID": "product/ab-experimentation-funnel.html#problem-business-context",
-    "href": "product/ab-experimentation-funnel.html#problem-business-context",
-    "title": "Customer Retention & Dormant Account Re-engagement",
-    "section": "Problem & Business Context",
-    "text": "Problem & Business Context\nRetaining existing buyers costs far less than net-new acquisition. Active accounts were quietly drifting past their natural reorder window without structured dormancy triggers or win-back segmentation."
-  },
-  {
-    "objectID": "product/ab-experimentation-funnel.html#analytical-approach",
-    "href": "product/ab-experimentation-funnel.html#analytical-approach",
-    "title": "Customer Retention & Dormant Account Re-engagement",
-    "section": "Analytical Approach",
-    "text": "Analytical Approach\n\nInactivity & Cohort Segmentation: Defined dormancy thresholds from historical transaction and purchase-frequency distributions (12+ months inactive) rather than arbitrary calendar cutoffs.\nOpportunity Sizing: Ranked dormant accounts by historical value, purchase cadence, and category affinity to focus outreach where recovery probability was highest.\nExperimentation & Guardrails: Tracked win-back conversion -&gt; first repeat order -&gt; sustained retention alongside discount/margin guardrails."
-  },
-  {
-    "objectID": "product/ab-experimentation-funnel.html#tools",
-    "href": "product/ab-experimentation-funnel.html#tools",
-    "title": "Customer Retention & Dormant Account Re-engagement",
-    "section": "Tools",
-    "text": "Tools\nSQL · Python (Pandas) · Cohort Analysis · Retention Analytics · Power BI"
-  },
-  {
-    "objectID": "product/ab-experimentation-funnel.html#measured-impact",
-    "href": "product/ab-experimentation-funnel.html#measured-impact",
-    "title": "Customer Retention & Dormant Account Re-engagement",
-    "section": "Measured Impact",
-    "text": "Measured Impact\nSupported targeted retention campaigns that re-engaged 20% of dormant accounts.\n\nNotebook Coming Soon: Sanitized inter-purchase interval curve, cohort retention heatmap, and A/B readout will be added here as an executable .ipynb notebook."
+    "text": "Back to Projects\n\n\n  \n    20%\n    Dormant Accounts Re‑engaged\n  \n  \n    12+ mo\n    Inactivity Window Modeled\n  \n  \n    Cohort-Led\n    Targeted Win-Back Prioritization\n  \n\n\n\n  \n    Problem & Business Context\n    Retaining existing buyers costs far less than net-new acquisition. Active accounts were quietly drifting past their natural reorder window without structured dormancy triggers or win-back segmentation.\n  \n\n  \n    Measured Impact\n    Supported targeted retention campaigns that re‑engaged 20% of dormant accounts by focusing outreach where historical recovery probability was highest.\n  \n\n\n\n  Analytical Approach\n  \n    Inactivity & Cohort Segmentation: Defined dormancy thresholds from historical transaction and purchase-frequency distributions (12+ months inactive) rather than arbitrary calendar cutoffs.\n    Opportunity Sizing: Ranked dormant accounts by historical value, purchase cadence, and category affinity to prioritize campaign outreach.\n    Experimentation & Guardrails: Tracked win-back conversion → first repeat order → sustained retention alongside discount/margin guardrails.\n  \n\n\n\n  Technology & Tools\n  \n    SQL\n    Python (Pandas)\n    Cohort Analysis\n    Retention Analytics\n    Power BI\n  \n\n\n\n  Notebook Coming Soon: Sanitized inter-purchase interval curve, cohort retention heatmap, and A/B readout will be added here as an executable .ipynb notebook."
   },
   {
     "objectID": "analytics/working-capital-revenue-leakage.html",
     "href": "analytics/working-capital-revenue-leakage.html",
     "title": "Working Capital, Returns Audit & BI Automation",
     "section": "",
-    "text": "$1M / mo\n    Return-Loss Reduction\n  \n  \n    +30% CEI\n    Collection Effectiveness Lift\n  \n  \n    3× / 80%\n    Faster BI / Less Manual Work\n  \n  \n    +10pp\n    Forecast Accuracy Lift"
-  },
-  {
-    "objectID": "analytics/working-capital-revenue-leakage.html#problem-business-context",
-    "href": "analytics/working-capital-revenue-leakage.html#problem-business-context",
-    "title": "Working Capital, Returns Audit & BI Automation",
-    "section": "Problem & Business Context",
-    "text": "Problem & Business Context\nLeadership faced four intertwined bottlenecks: high return-driven operational losses, slow overdue AR follow-up, fragmented ERP/CRM reporting requiring manual effort, and forecast variance across shifting macro conditions."
-  },
-  {
-    "objectID": "analytics/working-capital-revenue-leakage.html#approach-execution",
-    "href": "analytics/working-capital-revenue-leakage.html#approach-execution",
-    "title": "Working Capital, Returns Audit & BI Automation",
-    "section": "Approach & Execution",
-    "text": "Approach & Execution\n\nReturns & SKU Rationalization: Audited 100K+ returned and discounted orders to pinpoint high-return categories and inform targeted SKU discontinuations.\nWorking Capital Analytics: Integrated Salesforce CRM and financial data into an Accounts Receivable dashboard tracking DSO and CEI.\nBI Scale & Governance: Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with RLS & OLS across 4+ tiers for 250+ enterprise users.\nPipeline Automation & Macro Forecasting: Automated SQL and Snowflake pipelines integrating NetSuite, and built revenue forecasts incorporating US Labor Data, CPI, and GDP."
-  },
-  {
-    "objectID": "analytics/working-capital-revenue-leakage.html#tools",
-    "href": "analytics/working-capital-revenue-leakage.html#tools",
-    "title": "Working Capital, Returns Audit & BI Automation",
-    "section": "Tools",
-    "text": "Tools\nSnowflake · SQL · NetSuite · Salesforce CRM · Power BI (RLS/OLS, DirectQuery)"
-  },
-  {
-    "objectID": "analytics/working-capital-revenue-leakage.html#measured-impact",
-    "href": "analytics/working-capital-revenue-leakage.html#measured-impact",
-    "title": "Working Capital, Returns Audit & BI Automation",
-    "section": "Measured Impact",
-    "text": "Measured Impact\n\n$1M/month reduction in returns\n+30% Collection Effectiveness Index (CEI)\n3× faster dashboard refresh/load across 250+ users\n80% reduction in recurring manual analysis effort\n+10 percentage points improvement in revenue projection accuracy\n\n\nNotebook Coming Soon: Sanitized SQL pipeline architecture, aging waterfall, and BI composite-model benchmark visuals coming soon."
+    "text": "Back to Projects\n\n\n  \n    $1M / mo\n    Return-Loss Reduction\n  \n  \n    +30% CEI\n    Collection Effectiveness Lift\n  \n  \n    3× / 80%\n    Faster BI / Less Manual Work\n  \n  \n    +10pp\n    Forecast Accuracy Lift\n  \n\n\n\n  \n    Problem & Business Context\n    Leadership faced four intertwined bottlenecks: high return-driven operational losses, slow overdue AR follow-up, fragmented ERP/CRM reporting requiring manual effort, and forecast variance across shifting macro conditions.\n  \n\n  \n    Measured Impact\n    \n      $1M/month reduction in returns\n      +30% Collection Effectiveness Index (CEI)\n      3× faster dashboard refresh/load across 250+ users\n      80% reduction in recurring manual analysis effort\n      +10pp improvement in revenue forecast accuracy\n    \n  \n\n\n\n  Approach & Execution\n  \n    Returns & SKU Rationalization: Audited 100K+ returned and discounted orders to pinpoint high-return categories and inform targeted SKU discontinuations.\n    Working Capital Analytics: Integrated Salesforce CRM and financial data into an Accounts Receivable dashboard tracking DSO and CEI.\n    BI Scale & Governance: Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with RLS & OLS across 4+ tiers for 250+ enterprise users.\n    Pipeline Automation & Macro Forecasting: Automated SQL and Snowflake pipelines integrating NetSuite, and built revenue forecasts incorporating US Labor Data, CPI, and GDP.\n  \n\n\n\n  Technology & Tools\n  \n    Snowflake\n    SQL\n    NetSuite\n    Salesforce CRM\n    Power BI (RLS/OLS, DirectQuery)\n  \n\n\n\n  Notebook Coming Soon: Sanitized SQL pipeline architecture, aging waterfall, and BI composite-model benchmark visuals coming soon."
   },
   {
     "objectID": "analytics/index.html",
@@ -151,35 +46,7 @@
     "href": "analytics/pricing-elasticity-margin.html",
     "title": "Pricing Elasticity & Margin Optimization",
     "section": "",
-    "text": "1,000+\n    SKUs Modeled\n  \n  \n    50%\n    Decision Turnaround Reduced\n  \n  \n    Gross Margin\n    Protected Across Regions"
-  },
-  {
-    "objectID": "analytics/pricing-elasticity-margin.html#problem-business-context",
-    "href": "analytics/pricing-elasticity-margin.html#problem-business-context",
-    "title": "Pricing Elasticity & Margin Optimization",
-    "section": "Problem & Business Context",
-    "text": "Problem & Business Context\nCommercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices."
-  },
-  {
-    "objectID": "analytics/pricing-elasticity-margin.html#analytical-approach",
-    "href": "analytics/pricing-elasticity-margin.html#analytical-approach",
-    "title": "Pricing Elasticity & Margin Optimization",
-    "section": "Analytical Approach",
-    "text": "Analytical Approach\n\nData Preparation: Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.\nPrice Sensitivity Modeling: Built a dynamic sensitivity model across 1,000+ SKUs separating inelastic margin drivers from elastic volume-sensitive lines.\nScenario Simulation: Quantified revenue and margin impact across candidate price corridors for stakeholder review."
-  },
-  {
-    "objectID": "analytics/pricing-elasticity-margin.html#tools",
-    "href": "analytics/pricing-elasticity-margin.html#tools",
-    "title": "Pricing Elasticity & Margin Optimization",
-    "section": "Tools",
-    "text": "Tools\nSQL · Python (Pandas) · DAX · Power BI · Excel (VBA)"
-  },
-  {
-    "objectID": "analytics/pricing-elasticity-margin.html#measured-impact",
-    "href": "analytics/pricing-elasticity-margin.html#measured-impact",
-    "title": "Pricing Elasticity & Margin Optimization",
-    "section": "Measured Impact",
-    "text": "Measured Impact\nReduced strategic pricing decision turnaround time by 50% while safeguarding gross margins across regions.\n\nNotebook Coming Soon: Sanitized elasticity regression notebook and regional price-corridor chart coming soon."
+    "text": "Back to Projects\n\n\n  \n    1,000+\n    SKUs Modeled\n  \n  \n    50%\n    Decision Turnaround Reduced\n  \n  \n    Gross Margin\n    Protected Across Regions\n  \n\n\n\n  \n    Problem & Business Context\n    Commercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices.\n  \n\n  \n    Measured Impact\n    Reduced strategic pricing decision turnaround time by 50% while safeguarding gross margins across regions.\n  \n\n\n\n  Analytical Approach\n  \n    Data Preparation: Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.\n    Price Sensitivity Modeling: Built a dynamic sensitivity model across 1,000+ SKUs separating inelastic margin drivers from elastic volume-sensitive lines.\n    Scenario Simulation: Quantified revenue and margin impact across candidate price corridors for stakeholder review.\n  \n\n\n\n  Technology & Tools\n  \n    SQL\n    Python (Pandas)\n    DAX\n    Power BI\n    Excel (VBA)\n  \n\n\n\n  Notebook Coming Soon: Sanitized elasticity regression notebook and regional price-corridor chart coming soon."
   },
   {
     "objectID": "index.html",
@@ -200,62 +67,13 @@
     "href": "product/product-teardown-metric-tree.html",
     "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
     "section": "",
-    "text": "50+ SKUs\n    New Launches Evaluated\n  \n  \n    12%\n    Projected Cannibalization Risk\n  \n  \n    +20%\n    Inventory Planning Improvement"
-  },
-  {
-    "objectID": "product/product-teardown-metric-tree.html#problem-business-context",
-    "href": "product/product-teardown-metric-tree.html#problem-business-context",
-    "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
-    "section": "Problem & Business Context",
-    "text": "Problem & Business Context\nNew SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory."
-  },
-  {
-    "objectID": "product/product-teardown-metric-tree.html#analytical-approach-metric-tree",
-    "href": "product/product-teardown-metric-tree.html#analytical-approach-metric-tree",
-    "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
-    "section": "Analytical Approach & Metric Tree",
-    "text": "Analytical Approach & Metric Tree\n\nNorth Star Metric: Incremental Net Gross Margin Dollar per Launch Window.\nDriver Tree: Distribution Reach -&gt; Trial Conversion -&gt; Repeat Rate -&gt; Basket Expansion - Cannibalization Rate - Return Rate.\nGuardrails: Hero-SKU baseline velocity, stockout risk, and excess holding cost."
-  },
-  {
-    "objectID": "product/product-teardown-metric-tree.html#tools",
-    "href": "product/product-teardown-metric-tree.html#tools",
-    "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
-    "section": "Tools",
-    "text": "Tools\nSQL · Python · Metric Trees · Demand Forecasting · Power BI"
-  },
-  {
-    "objectID": "product/product-teardown-metric-tree.html#measured-impact",
-    "href": "product/product-teardown-metric-tree.html#measured-impact",
-    "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
-    "section": "Measured Impact",
-    "text": "Measured Impact\nEvaluated projected 12% cannibalization risk across 50+ new SKUs and improved inventory planning by 20%.\n\nNotebook Coming Soon: Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next."
+    "text": "Back to Projects\n\n\n  \n    50+ SKUs\n    New Launches Evaluated\n  \n  \n    12%\n    Projected Cannibalization Risk\n  \n  \n    +20%\n    Inventory Planning Improvement\n  \n\n\n\n  \n    Problem & Business Context\n    New SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory.\n  \n\n  \n    Measured Impact\n    Evaluated projected 12% cannibalization risk across 50+ new SKUs and improved inventory planning by 20%.\n  \n\n\n\n  Analytical Approach & Metric Tree\n  \n    North Star Metric: Incremental Net Gross Margin Dollar per Launch Window.\n    Driver Tree: Distribution Reach → Trial Conversion → Repeat Rate → Basket Expansion − Cannibalization Rate − Return Rate.\n    Guardrails: Hero-SKU baseline velocity, stockout risk, and excess holding cost.\n  \n\n\n\n  Technology & Tools\n  \n    SQL\n    Python\n    Metric Trees\n    Demand Forecasting\n    Power BI\n  \n\n\n\n  Notebook Coming Soon: Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next."
   },
   {
     "objectID": "quant/regime-multi-asset-allocation.html",
     "href": "quant/regime-multi-asset-allocation.html",
     "title": "Regime-Based Multi-Asset Portfolio Allocation",
     "section": "",
-    "text": "A systematic multi-asset allocation framework that identifies market volatility regimes from VIX dynamics and rotates exposure across equities (SPY), long-duration Treasuries (TLT), and gold (GLD) using state-conditional return estimates."
-  },
-  {
-    "objectID": "quant/regime-multi-asset-allocation.html#overview",
-    "href": "quant/regime-multi-asset-allocation.html#overview",
-    "title": "Regime-Based Multi-Asset Portfolio Allocation",
-    "section": "",
-    "text": "A systematic multi-asset allocation framework that identifies market volatility regimes from VIX dynamics and rotates exposure across equities (SPY), long-duration Treasuries (TLT), and gold (GLD) using state-conditional return estimates."
-  },
-  {
-    "objectID": "quant/regime-multi-asset-allocation.html#key-highlights",
-    "href": "quant/regime-multi-asset-allocation.html#key-highlights",
-    "title": "Regime-Based Multi-Asset Portfolio Allocation",
-    "section": "Key Highlights",
-    "text": "Key Highlights\n\nDeveloped volatility regime identification models using Markov Chains and Hidden Markov Models (HMMs) on VIX movements, evaluating and selecting optimal model specifications via log-likelihood, AIC, and BIC.\nDesigned and backtested a 1-day lagged asset rotation strategy across TLT, GLD, and SPY using state-conditional returns, benchmarking Sharpe ratio, annualized return, volatility, and max drawdown against equal-weight and SPY buy-and-hold portfolios."
-  },
-  {
-    "objectID": "quant/regime-multi-asset-allocation.html#methodology-outline",
-    "href": "quant/regime-multi-asset-allocation.html#methodology-outline",
-    "title": "Regime-Based Multi-Asset Portfolio Allocation",
-    "section": "Methodology Outline",
-    "text": "Methodology Outline\n\nRegime Estimation: Fit discrete-state Markov Chains and Gaussian HMMs to VIX level/change series and compare 2-state vs. 3-state specifications via AIC/BIC.\nSignal Construction: Compute out-of-sample / expanding-window state-conditional expected returns and apply a 1-day execution lag to eliminate look-ahead bias.\nPortfolio Benchmarking: Compare regime-conditioned weights against static 1/N equal-weight and SPY buy-and-hold baselines.\n\n\nStatus: Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a .ipynb notebook."
+    "text": "Back to Exploring: Quant\n\n\n  \n    TLT / GLD / SPY\n    Rotation Universe\n  \n  \n    1-Day Lag\n    Zero Look-Ahead Backtest\n  \n  \n    AIC / BIC\n    Model Selection Criteria\n  \n\n\n\n  \n    Research Goal\n    A systematic multi-asset allocation framework testing whether identifying market volatility regimes from VIX dynamics improves risk-adjusted rotation across equities (SPY), long-duration Treasuries (TLT), and gold (GLD).\n  \n\n  \n    Key Highlights\n    \n      Fit Markov Chains and Hidden Markov Models (HMMs) on VIX movements, selecting optimal specifications via log-likelihood, AIC, and BIC.\n      Backtested a 1-day lagged rotation strategy benchmarking Sharpe ratio, annualized return, volatility, and max drawdown against equal-weight and SPY buy-and-hold.\n    \n  \n\n\n\n  Methodology Outline\n  \n    Regime Estimation: Fit discrete-state Markov Chains and Gaussian HMMs to VIX series and compare 2-state vs. 3-state specifications via AIC/BIC.\n    Signal Construction: Compute state-conditional expected returns with a 1-day execution lag to eliminate look-ahead bias.\n    Portfolio Benchmarking: Compare regime-conditioned weights against static 1/N equal-weight and SPY buy-and-hold baselines.\n  \n\n\n\n  Notebook Coming Soon: Full executable Python notebook & regime backtest charts will be published here next."
   }
 ]

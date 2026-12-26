@@ -107,7 +107,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed rr-case-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -168,20 +168,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#problem-business-context" id="toc-problem-business-context" class="nav-link active" data-scroll-target="#problem-business-context">Problem &amp; Business Context</a></li>
-  <li><a href="#approach-execution" id="toc-approach-execution" class="nav-link" data-scroll-target="#approach-execution">Approach &amp; Execution</a></li>
-  <li><a href="#tools" id="toc-tools" class="nav-link" data-scroll-target="#tools">Tools</a></li>
-  <li><a href="#measured-impact" id="toc-measured-impact" class="nav-link" data-scroll-target="#measured-impact">Measured Impact</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -203,7 +192,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta column-page">
 
     
     <div>
@@ -220,6 +209,8 @@ ul.task-list li input[type="checkbox"] {
 
 </header>
 
+
+<a class="rr-case-back" href="../index.html#projects"><i class="bi bi-arrow-left"></i> Back to Projects</a>
 
 <div class="rr-case-kpis">
   <div class="rr-case-kpi">
@@ -239,38 +230,51 @@ ul.task-list li input[type="checkbox"] {
     <div class="rr-case-kpi-lbl">Forecast Accuracy Lift</div>
   </div>
 </div>
-<section id="problem-business-context" class="level2">
-<h2 class="anchored" data-anchor-id="problem-business-context">Problem &amp; Business Context</h2>
-<p>Leadership faced four intertwined bottlenecks: high return-driven operational losses, slow overdue AR follow-up, fragmented ERP/CRM reporting requiring manual effort, and forecast variance across shifting macro conditions.</p>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3 class="anchored">Problem &amp; Business Context</h3>
+    <p>Leadership faced four intertwined bottlenecks: high return-driven operational losses, slow overdue AR follow-up, fragmented ERP/CRM reporting requiring manual effort, and forecast variance across shifting macro conditions.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3 class="anchored">Measured Impact</h3>
+    <ul>
+      <li><strong>$1M/month</strong> reduction in returns</li>
+      <li><strong>+30%</strong> Collection Effectiveness Index (CEI)</li>
+      <li><strong>3×</strong> faster dashboard refresh/load across <strong>250+ users</strong></li>
+      <li><strong>80%</strong> reduction in recurring manual analysis effort</li>
+      <li><strong>+10pp</strong> improvement in revenue forecast accuracy</li>
+    </ul>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Approach &amp; Execution</h3>
+  <ul>
+    <li><strong>Returns &amp; SKU Rationalization:</strong> Audited <strong>100K+ returned and discounted orders</strong> to pinpoint high-return categories and inform targeted SKU discontinuations.</li>
+    <li><strong>Working Capital Analytics:</strong> Integrated <strong>Salesforce CRM</strong> and financial data into an Accounts Receivable dashboard tracking <strong>DSO</strong> and <strong>CEI</strong>.</li>
+    <li><strong>BI Scale &amp; Governance:</strong> Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with <strong>RLS &amp; OLS</strong> across 4+ tiers for <strong>250+ enterprise users</strong>.</li>
+    <li><strong>Pipeline Automation &amp; Macro Forecasting:</strong> Automated SQL and Snowflake pipelines integrating <strong>NetSuite</strong>, and built revenue forecasts incorporating <strong>US Labor Data, CPI, and GDP</strong>.</li>
+  </ul>
 </section>
-<section id="approach-execution" class="level2">
-<h2 class="anchored" data-anchor-id="approach-execution">Approach &amp; Execution</h2>
-<ul>
-<li><strong>Returns &amp; SKU Rationalization:</strong> Audited <strong>100K+ returned and discounted orders</strong> to pinpoint high-return categories and inform targeted SKU discontinuations.</li>
-<li><strong>Working Capital Analytics:</strong> Integrated <strong>Salesforce CRM</strong> and financial data into an Accounts Receivable dashboard tracking <strong>DSO</strong> and <strong>CEI</strong>.</li>
-<li><strong>BI Scale &amp; Governance:</strong> Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with <strong>RLS &amp; OLS</strong> across 4+ tiers for <strong>250+ enterprise users</strong>.</li>
-<li><strong>Pipeline Automation &amp; Macro Forecasting:</strong> Automated SQL and Snowflake pipelines integrating <strong>NetSuite</strong>, and built revenue forecasts incorporating <strong>US Labor Data, CPI, and GDP</strong>.</li>
-</ul>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Technology &amp; Tools</h3>
+  <div class="rr-case-tools-row">
+    <span class="rr-pill is-core">Snowflake</span>
+    <span class="rr-pill is-core">SQL</span>
+    <span class="rr-pill">NetSuite</span>
+    <span class="rr-pill">Salesforce CRM</span>
+    <span class="rr-pill">Power BI (RLS/OLS, DirectQuery)</span>
+  </div>
 </section>
-<section id="tools" class="level2">
-<h2 class="anchored" data-anchor-id="tools">Tools</h2>
-<p><code>Snowflake</code> · <code>SQL</code> · <code>NetSuite</code> · <code>Salesforce CRM</code> · <code>Power BI (RLS/OLS, DirectQuery)</code></p>
-</section>
-<section id="measured-impact" class="level2">
-<h2 class="anchored" data-anchor-id="measured-impact">Measured Impact</h2>
-<ul>
-<li><strong>$1M/month</strong> reduction in returns</li>
-<li><strong>+30%</strong> Collection Effectiveness Index (CEI)</li>
-<li><strong>3×</strong> faster dashboard refresh/load across <strong>250+ users</strong></li>
-<li><strong>80%</strong> reduction in recurring manual analysis effort</li>
-<li><strong>+10 percentage points</strong> improvement in revenue projection accuracy</li>
-</ul>
+
 <div class="stub-banner">
-<p><strong>Notebook Coming Soon:</strong> Sanitized SQL pipeline architecture, aging waterfall, and BI composite-model benchmark visuals coming soon.</p>
+  <strong>Notebook Coming Soon:</strong> Sanitized SQL pipeline architecture, aging waterfall, and BI composite-model benchmark visuals coming soon.
 </div>
 
 
-</section>
 
 </main> <!-- /main -->
 <script>

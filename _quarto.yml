@@ -5,6 +5,8 @@ project:
     - ".nojekyll"
     - "CNAME"
     - "assets/og-preview.png"
+    - "assets/karla-jewels-hero.png"
+    - "assets/karla-jewels-catalog.png"
   render:
     - "*.qmd"
     - "product/*.qmd"

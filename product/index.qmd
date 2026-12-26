@@ -11,5 +11,6 @@ listing:
   categories: true
   fields: [title, date, description, categories]
 page-layout: full
+body-classes: rr-subpage
 toc: false
 ---

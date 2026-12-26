@@ -4,14 +4,17 @@ date: "2026-06-01"
 date-format: "MMM YYYY"
 description: "Purchase-frequency & cohort analysis identifying 12+ month inactive buyers to power targeted retention campaigns (20% dormant re-engagement)."
 categories: [Product Analytics, Retention, Cohort Analysis, SQL, Python]
-toc: true
+body-classes: rr-case-page
+toc: false
 ---
 
 ```{=html}
+<a class="rr-case-back" href="../index.html#projects"><i class="bi bi-arrow-left"></i> Back to Projects</a>
+
 <div class="rr-case-kpis">
   <div class="rr-case-kpi">
     <div class="rr-case-kpi-val">20%</div>
-    <div class="rr-case-kpi-lbl">Dormant Accounts Re-engaged</div>
+    <div class="rr-case-kpi-lbl">Dormant Accounts Re&#8209;engaged</div>
   </div>
   <div class="rr-case-kpi">
     <div class="rr-case-kpi-val">12+ mo</div>
@@ -22,26 +25,40 @@ toc: true
     <div class="rr-case-kpi-lbl">Targeted Win-Back Prioritization</div>
   </div>
 </div>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3>Problem &amp; Business Context</h3>
+    <p>Retaining existing buyers costs far less than net-new acquisition. Active accounts were quietly drifting past their natural reorder window without structured dormancy triggers or win-back segmentation.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3>Measured Impact</h3>
+    <p>Supported targeted retention campaigns that <strong>re&#8209;engaged 20% of dormant accounts</strong> by focusing outreach where historical recovery probability was highest.</p>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Analytical Approach</h3>
+  <ul>
+    <li><strong>Inactivity &amp; Cohort Segmentation:</strong> Defined dormancy thresholds from historical transaction and purchase-frequency distributions (<strong>12+ months inactive</strong>) rather than arbitrary calendar cutoffs.</li>
+    <li><strong>Opportunity Sizing:</strong> Ranked dormant accounts by historical value, purchase cadence, and category affinity to prioritize campaign outreach.</li>
+    <li><strong>Experimentation &amp; Guardrails:</strong> Tracked win-back conversion &rarr; first repeat order &rarr; sustained retention alongside discount/margin guardrails.</li>
+  </ul>
+</section>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Technology &amp; Tools</h3>
+  <div class="rr-case-tools-row">
+    <span class="rr-pill is-core">SQL</span>
+    <span class="rr-pill is-core">Python (Pandas)</span>
+    <span class="rr-pill">Cohort Analysis</span>
+    <span class="rr-pill">Retention Analytics</span>
+    <span class="rr-pill">Power BI</span>
+  </div>
+</section>
+
+<div class="stub-banner">
+  <strong>Notebook Coming Soon:</strong> Sanitized inter-purchase interval curve, cohort retention heatmap, and A/B readout will be added here as an executable <code>.ipynb</code> notebook.
+</div>
 ```
-
-## Problem & Business Context
-
-Retaining existing buyers costs far less than net-new acquisition. Active accounts were quietly drifting past their natural reorder window without structured dormancy triggers or win-back segmentation.
-
-## Analytical Approach
-
-- **Inactivity & Cohort Segmentation:** Defined dormancy thresholds from historical transaction and purchase-frequency distributions (**12+ months inactive**) rather than arbitrary calendar cutoffs.
-- **Opportunity Sizing:** Ranked dormant accounts by historical value, purchase cadence, and category affinity to focus outreach where recovery probability was highest.
-- **Experimentation & Guardrails:** Tracked win-back conversion -> first repeat order -> sustained retention alongside discount/margin guardrails.
-
-## Tools
-
-`SQL` · `Python (Pandas)` · `Cohort Analysis` · `Retention Analytics` · `Power BI`
-
-## Measured Impact
-
-Supported targeted retention campaigns that **re-engaged 20% of dormant accounts**.
-
-::: {.stub-banner}
-**Notebook Coming Soon:** Sanitized inter-purchase interval curve, cohort retention heatmap, and A/B readout will be added here as an executable `.ipynb` notebook.
-:::

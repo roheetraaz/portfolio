@@ -107,7 +107,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed rr-case-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -168,20 +168,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#problem-business-context" id="toc-problem-business-context" class="nav-link active" data-scroll-target="#problem-business-context">Problem &amp; Business Context</a></li>
-  <li><a href="#analytical-approach-metric-tree" id="toc-analytical-approach-metric-tree" class="nav-link" data-scroll-target="#analytical-approach-metric-tree">Analytical Approach &amp; Metric Tree</a></li>
-  <li><a href="#tools" id="toc-tools" class="nav-link" data-scroll-target="#tools">Tools</a></li>
-  <li><a href="#measured-impact" id="toc-measured-impact" class="nav-link" data-scroll-target="#measured-impact">Measured Impact</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -202,7 +191,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta column-page">
 
     
     <div>
@@ -220,6 +209,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<a class="rr-case-back" href="../index.html#projects"><i class="bi bi-arrow-left"></i> Back to Projects</a>
+
 <div class="rr-case-kpis">
   <div class="rr-case-kpi">
     <div class="rr-case-kpi-val">50+ SKUs</div>
@@ -234,31 +225,44 @@ ul.task-list li input[type="checkbox"] {
     <div class="rr-case-kpi-lbl">Inventory Planning Improvement</div>
   </div>
 </div>
-<section id="problem-business-context" class="level2">
-<h2 class="anchored" data-anchor-id="problem-business-context">Problem &amp; Business Context</h2>
-<p>New SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory.</p>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3 class="anchored">Problem &amp; Business Context</h3>
+    <p>New SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3 class="anchored">Measured Impact</h3>
+    <p>Evaluated projected <strong>12% cannibalization risk</strong> across <strong>50+ new SKUs</strong> and improved <strong>inventory planning by 20%</strong>.</p>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Analytical Approach &amp; Metric Tree</h3>
+  <ul>
+    <li><strong>North Star Metric:</strong> Incremental Net Gross Margin Dollar per Launch Window.</li>
+    <li><strong>Driver Tree:</strong> Distribution Reach → Trial Conversion → Repeat Rate → Basket Expansion − <strong>Cannibalization Rate</strong> − <strong>Return Rate</strong>.</li>
+    <li><strong>Guardrails:</strong> Hero-SKU baseline velocity, stockout risk, and excess holding cost.</li>
+  </ul>
 </section>
-<section id="analytical-approach-metric-tree" class="level2">
-<h2 class="anchored" data-anchor-id="analytical-approach-metric-tree">Analytical Approach &amp; Metric Tree</h2>
-<ul>
-<li><strong>North Star Metric:</strong> Incremental Net Gross Margin Dollar per Launch Window.</li>
-<li><strong>Driver Tree:</strong> Distribution Reach -&gt; Trial Conversion -&gt; Repeat Rate -&gt; Basket Expansion - <strong>Cannibalization Rate</strong> - <strong>Return Rate</strong>.</li>
-<li><strong>Guardrails:</strong> Hero-SKU baseline velocity, stockout risk, and excess holding cost.</li>
-</ul>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Technology &amp; Tools</h3>
+  <div class="rr-case-tools-row">
+    <span class="rr-pill is-core">SQL</span>
+    <span class="rr-pill is-core">Python</span>
+    <span class="rr-pill">Metric Trees</span>
+    <span class="rr-pill">Demand Forecasting</span>
+    <span class="rr-pill">Power BI</span>
+  </div>
 </section>
-<section id="tools" class="level2">
-<h2 class="anchored" data-anchor-id="tools">Tools</h2>
-<p><code>SQL</code> · <code>Python</code> · <code>Metric Trees</code> · <code>Demand Forecasting</code> · <code>Power BI</code></p>
-</section>
-<section id="measured-impact" class="level2">
-<h2 class="anchored" data-anchor-id="measured-impact">Measured Impact</h2>
-<p>Evaluated projected <strong>12% cannibalization risk</strong> across <strong>50+ new SKUs</strong> and improved <strong>inventory planning by 20%</strong>.</p>
+
 <div class="stub-banner">
-<p><strong>Notebook Coming Soon:</strong> Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next.</p>
+  <strong>Notebook Coming Soon:</strong> Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next.
 </div>
 
 
-</section>
 
 </main> <!-- /main -->
 <script>

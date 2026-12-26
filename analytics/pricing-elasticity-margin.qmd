@@ -4,10 +4,13 @@ date: "2026-05-01"
 date-format: "MMM YYYY"
 description: "Dynamic price sensitivity modeling across 1,000+ SKUs quantifying YoY revenue & gross margin trade-offs and cutting decision turnaround by 50%."
 categories: [Pricing Analytics, Elasticity, SQL, Python, Power BI]
-toc: true
+body-classes: rr-case-page
+toc: false
 ---
 
 ```{=html}
+<a class="rr-case-back" href="../index.html#projects"><i class="bi bi-arrow-left"></i> Back to Projects</a>
+
 <div class="rr-case-kpis">
   <div class="rr-case-kpi">
     <div class="rr-case-kpi-val">1,000+</div>
@@ -22,26 +25,40 @@ toc: true
     <div class="rr-case-kpi-lbl">Protected Across Regions</div>
   </div>
 </div>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3>Problem &amp; Business Context</h3>
+    <p>Commercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices.</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3>Measured Impact</h3>
+    <p>Reduced strategic pricing decision turnaround time by <strong>50%</strong> while safeguarding gross margins across regions.</p>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Analytical Approach</h3>
+  <ul>
+    <li><strong>Data Preparation:</strong> Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.</li>
+    <li><strong>Price Sensitivity Modeling:</strong> Built a dynamic sensitivity model across <strong>1,000+ SKUs</strong> separating inelastic margin drivers from elastic volume-sensitive lines.</li>
+    <li><strong>Scenario Simulation:</strong> Quantified revenue and margin impact across candidate price corridors for stakeholder review.</li>
+  </ul>
+</section>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Technology &amp; Tools</h3>
+  <div class="rr-case-tools-row">
+    <span class="rr-pill is-core">SQL</span>
+    <span class="rr-pill is-core">Python (Pandas)</span>
+    <span class="rr-pill">DAX</span>
+    <span class="rr-pill">Power BI</span>
+    <span class="rr-pill">Excel (VBA)</span>
+  </div>
+</section>
+
+<div class="stub-banner">
+  <strong>Notebook Coming Soon:</strong> Sanitized elasticity regression notebook and regional price-corridor chart coming soon.
+</div>
 ```
-
-## Problem & Business Context
-
-Commercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices.
-
-## Analytical Approach
-
-- **Data Preparation:** Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.
-- **Price Sensitivity Modeling:** Built a dynamic sensitivity model across **1,000+ SKUs** separating inelastic margin drivers from elastic volume-sensitive lines.
-- **Scenario Simulation:** Quantified revenue and margin impact across candidate price corridors for stakeholder review.
-
-## Tools
-
-`SQL` · `Python (Pandas)` · `DAX` · `Power BI` · `Excel (VBA)`
-
-## Measured Impact
-
-Reduced strategic pricing decision turnaround time by **50%** while safeguarding gross margins across regions.
-
-::: {.stub-banner}
-**Notebook Coming Soon:** Sanitized elasticity regression notebook and regional price-corridor chart coming soon.
-:::

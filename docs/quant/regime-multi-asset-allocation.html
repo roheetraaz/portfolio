@@ -107,7 +107,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed rr-case-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -208,30 +208,52 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level2">
-<h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>A systematic multi-asset allocation framework that identifies market volatility regimes from VIX dynamics and rotates exposure across equities (<strong>SPY</strong>), long-duration Treasuries (<strong>TLT</strong>), and gold (<strong>GLD</strong>) using state-conditional return estimates.</p>
+<a class="rr-case-back" href="../index.html#exploring"><i class="bi bi-arrow-left"></i> Back to Exploring: Quant</a>
+
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">TLT / GLD / SPY</div>
+    <div class="rr-case-kpi-lbl">Rotation Universe</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">1-Day Lag</div>
+    <div class="rr-case-kpi-lbl">Zero Look-Ahead Backtest</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">AIC / BIC</div>
+    <div class="rr-case-kpi-lbl">Model Selection Criteria</div>
+  </div>
+</div>
+
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3 class="anchored">Research Goal</h3>
+    <p>A systematic multi-asset allocation framework testing whether identifying market volatility regimes from VIX dynamics improves risk-adjusted rotation across equities (<strong>SPY</strong>), long-duration Treasuries (<strong>TLT</strong>), and gold (<strong>GLD</strong>).</p>
+  </section>
+
+  <section class="rr-case-panel is-lime">
+    <h3 class="anchored">Key Highlights</h3>
+    <ul>
+      <li>Fit <strong>Markov Chains</strong> and <strong>Hidden Markov Models (HMMs)</strong> on VIX movements, selecting optimal specifications via log-likelihood, AIC, and BIC.</li>
+      <li>Backtested a <strong>1-day lagged rotation strategy</strong> benchmarking Sharpe ratio, annualized return, volatility, and max drawdown against equal-weight and SPY buy-and-hold.</li>
+    </ul>
+  </section>
+</div>
+
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3 class="anchored">Methodology Outline</h3>
+  <ul>
+    <li><strong>Regime Estimation:</strong> Fit discrete-state Markov Chains and Gaussian HMMs to VIX series and compare 2-state vs. 3-state specifications via AIC/BIC.</li>
+    <li><strong>Signal Construction:</strong> Compute state-conditional expected returns with a 1-day execution lag to eliminate look-ahead bias.</li>
+    <li><strong>Portfolio Benchmarking:</strong> Compare regime-conditioned weights against static 1/N equal-weight and SPY buy-and-hold baselines.</li>
+  </ul>
 </section>
-<section id="key-highlights" class="level2">
-<h2 class="anchored" data-anchor-id="key-highlights">Key Highlights</h2>
-<ul>
-<li>Developed volatility regime identification models using <strong>Markov Chains</strong> and <strong>Hidden Markov Models (HMMs)</strong> on VIX movements, evaluating and selecting optimal model specifications via <strong>log-likelihood, AIC, and BIC</strong>.</li>
-<li>Designed and backtested a <strong>1-day lagged asset rotation strategy</strong> across <strong>TLT, GLD, and SPY</strong> using state-conditional returns, benchmarking <strong>Sharpe ratio, annualized return, volatility, and max drawdown</strong> against equal-weight and SPY buy-and-hold portfolios.</li>
-</ul>
-</section>
-<section id="methodology-outline" class="level2">
-<h2 class="anchored" data-anchor-id="methodology-outline">Methodology Outline</h2>
-<ol type="1">
-<li><strong>Regime Estimation</strong>: Fit discrete-state Markov Chains and Gaussian HMMs to VIX level/change series and compare 2-state vs.&nbsp;3-state specifications via AIC/BIC.</li>
-<li><strong>Signal Construction</strong>: Compute out-of-sample / expanding-window state-conditional expected returns and apply a 1-day execution lag to eliminate look-ahead bias.</li>
-<li><strong>Portfolio Benchmarking</strong>: Compare regime-conditioned weights against static 1/N equal-weight and SPY buy-and-hold baselines.</li>
-</ol>
+
 <div class="stub-banner">
-<p><strong>Status:</strong> Full notebook &amp; charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a <code>.ipynb</code> notebook.</p>
+  <strong>Notebook Coming Soon:</strong> Full executable Python notebook &amp; regime backtest charts will be published here next.
 </div>
 
 
-</section>
 
 </main> <!-- /main -->
 <script>

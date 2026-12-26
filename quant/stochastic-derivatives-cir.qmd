@@ -4,23 +4,53 @@ date: "2026-09-01"
 date-format: "MMM YYYY"
 description: "Fourier calibration of Heston & Bates models, Monte Carlo exotic option pricing, finite-difference Greeks, and CIR Euribor term-structure simulation."
 categories: [Python, Monte Carlo, Heston, Bates, Merton, CIR]
+body-classes: rr-case-page
+toc: false
 ---
 
-## Overview
+```{=html}
+<a class="rr-case-back" href="../index.html#exploring"><i class="bi bi-arrow-left"></i> Back to Exploring: Quant</a>
 
-End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks.
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">100,000</div>
+    <div class="rr-case-kpi-lbl">CIR Monte Carlo Paths</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">0.85 - 1.15</div>
+    <div class="rr-case-kpi-lbl">Moneyness Validation Range</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">Heston / Bates</div>
+    <div class="rr-case-kpi-lbl">Fourier Calibration Models</div>
+  </div>
+</div>
 
-## Key Highlights
+<div class="rr-case-grid">
+  <section class="rr-case-panel">
+    <h3>Research Goal</h3>
+    <p>End-to-end calibration, exotic option valuation, and short-rate simulation across stochastic volatility, jump-diffusion, and mean-reverting interest rate frameworks.</p>
+  </section>
 
-- Calibrated **Heston** and **Bates** stochastic volatility models via **Fourier pricing (Lewis, Carr-Madan)** and priced **vanilla, Asian, and knock-in barrier options** under Heston and **Merton jump-diffusion** via Monte Carlo, computing finite-difference **Greeks (Delta, Gamma)** and validating put-call parity across strikes (**0.85–1.15 moneyness**).
-- Calibrated the **Cox-Ingersoll-Ross (CIR)** interest rate model to the **Euribor term structure** using cubic spline interpolation and ran **100,000 Monte Carlo simulations** to forecast future interest rate distributions.
+  <section class="rr-case-panel is-lime">
+    <h3>Key Highlights</h3>
+    <ul>
+      <li>Calibrated <strong>Heston</strong> and <strong>Bates</strong> models via Fourier pricing (Lewis, Carr-Madan) and priced vanilla, Asian, and knock-in barrier options under Heston &amp; Merton jump-diffusion with finite-difference Greeks (Delta, Gamma).</li>
+      <li>Calibrated the <strong>CIR</strong> short-rate model to the Euribor term structure via cubic spline interpolation and ran <strong>100,000 Monte Carlo simulations</strong>.</li>
+    </ul>
+  </section>
+</div>
 
-## Methodology Outline
+<section class="rr-case-panel" style="margin-bottom: 1.15rem;">
+  <h3>Methodology Outline</h3>
+  <ul>
+    <li><strong>Fourier Calibration:</strong> Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.</li>
+    <li><strong>Exotic Valuation &amp; Greeks:</strong> Simulate risk-neutral paths under Heston and Merton dynamics for path-dependent payoffs with put-call parity checks.</li>
+    <li><strong>Term-Structure Modeling:</strong> Interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters, and generate 100K forward short-rate paths.</li>
+  </ul>
+</section>
 
-1. **Fourier Model Calibration**: Minimize pricing errors against market implied volatilities using Lewis and Carr-Madan FFT characteristic-function integration.
-2. **Exotic Valuation & Greeks**: Simulate risk-neutral asset paths under Heston and Merton dynamics for path-dependent payoffs (Asian, knock-in barrier) with finite-difference Delta/Gamma verification.
-3. **Term-Structure Modeling**: Bootstrap/interpolate Euribor zero rates with cubic splines, fit CIR mean-reversion parameters $(\kappa, \theta, \sigma)$, and generate 100k forward short-rate paths.
-
-::: {.stub-banner}
-**Status:** Full notebook & charts coming soon. Replace or extend this file with executable Python code blocks or convert directly to a `.ipynb` notebook.
-:::
+<div class="stub-banner">
+  <strong>Notebook Coming Soon:</strong> Full executable Python notebook &amp; calibration plots will be published here next.
+</div>
+```
