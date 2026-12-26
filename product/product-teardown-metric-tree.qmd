@@ -4,23 +4,44 @@ date: "2026-04-01"
 date-format: "MMM YYYY"
 description: "Demand & launch-planning analytics across 50+ new SKUs evaluating 12% cannibalization risk, North Star driver trees, and 20% inventory planning lift."
 categories: [Product Strategy, Metric Trees, Launch Analytics, Cannibalization, Forecasting]
+toc: true
 ---
 
+```{=html}
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">50+ SKUs</div>
+    <div class="rr-case-kpi-lbl">New Launches Evaluated</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">12%</div>
+    <div class="rr-case-kpi-lbl">Projected Cannibalization Risk</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">+20%</div>
+    <div class="rr-case-kpi-lbl">Inventory Planning Improvement</div>
+  </div>
+</div>
+```
+
+## Problem & Business Context
+
+New SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory.
+
+## Analytical Approach & Metric Tree
+
+- **North Star Metric:** Incremental Net Gross Margin Dollar per Launch Window.
+- **Driver Tree:** Distribution Reach -> Trial Conversion -> Repeat Rate -> Basket Expansion - **Cannibalization Rate** - **Return Rate**.
+- **Guardrails:** Hero-SKU baseline velocity, stockout risk, and excess holding cost.
+
+## Tools
+
+`SQL` · `Python` · `Metric Trees` · `Demand Forecasting` · `Power BI`
+
+## Measured Impact
+
+Evaluated projected **12% cannibalization risk** across **50+ new SKUs** and improved **inventory planning by 20%**.
+
 ::: {.stub-banner}
-**Case Study Stub — Full notebook & visuals coming soon:** Replace placeholders with driver-tree diagrams, SKU-level simulations, and sanitized launch readouts.
+**Notebook Coming Soon:** Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next.
 :::
-
-## Product Context
-
-New launches drive growth only when incremental demand outweighs substitution. This framework mirrors launch-planning analytics across **50+ new SKUs** evaluating a projected **12% cannibalization risk** and improving inventory planning by **20%**.
-
-## North Star & Driver Tree
-
-- **North Star Metric**: Incremental Net Gross Margin Dollar per Launch Window.
-- **Key Drivers**: Reach / Distribution → Trial Conversion → Repeat Rate → Basket Expansion − **Cannibalization Rate** − **Return Rate**.
-- **Guardrails**: Stockout rate, excess inventory holding cost, and baseline hero-SKU velocity.
-
-## Planned Outputs
-
-- Visual metric tree mapping leading KPIs to net incremental revenue.
-- Launch-curve comparison across analogues (high-cannibalization vs. net-new demand SKUs).

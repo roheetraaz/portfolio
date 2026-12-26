@@ -1,16 +1,17 @@
 [
   {
+    "listing": "/product/index.html",
+    "items": [
+      "/product/karla-jewels-ai-launch.html",
+      "/product/ab-experimentation-funnel.html",
+      "/product/product-teardown-metric-tree.html"
+    ]
+  },
+  {
     "listing": "/analytics/index.html",
     "items": [
       "/analytics/pricing-elasticity-margin.html",
       "/analytics/working-capital-revenue-leakage.html"
-    ]
-  },
-  {
-    "listing": "/product/index.html",
-    "items": [
-      "/product/ab-experimentation-funnel.html",
-      "/product/product-teardown-metric-tree.html"
     ]
   },
   {

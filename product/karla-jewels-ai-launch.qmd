@@ -1,0 +1,45 @@
+---
+title: "AI-Powered E-commerce Brand Launch | Karla Jewels"
+date: "2026-12-01"
+date-format: "MMM YYYY"
+description: "End-to-end Shopify jewellery storefront, 70 structured SKUs, and AI-generated promotional videos shipped in 5 days using Google Antigravity."
+categories: [AI & Launch, Shopify, Google Antigravity, Generative AI, Prompt Engineering]
+toc: true
+---
+
+```{=html}
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">5 Days</div>
+    <div class="rr-case-kpi-lbl">Concept to Live Storefront</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">70 SKUs</div>
+    <div class="rr-case-kpi-lbl">Inventory Organized</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">End-to-End</div>
+    <div class="rr-case-kpi-lbl">Store, Brand &amp; Video Assets</div>
+  </div>
+</div>
+```
+
+## Problem & Context
+
+Launching a D2C jewellery e-commerce store normally requires weeks across storefront engineering, catalog structuring, visual content production, and QA. The goal was to validate and launch [**Karla Jewels**](https://karlajewels.com){target="_blank" rel="noopener"} end-to-end in just **5 days**.
+
+## Approach & Key Deliverables
+
+- Designed and developed a complete **Shopify e-commerce website** live at [karlajewels.com](https://karlajewels.com){target="_blank" rel="noopener"}.
+- Added, categorized, and organized **70 inventory products** with structured presentation.
+- Created **brand promotional videos** using AI-powered creative tools.
+- Operated across website development, product presentation, brand identity, and digital marketing assets.
+- Conducted **manual reviews and cross-validation** of AI-generated outputs to ensure accuracy, brand consistency, and launch quality.
+
+## Technology & Tools
+
+`Shopify` · `Google Antigravity` · `Generative AI` · `AI Video Generation` · `Prompt Engineering`
+
+## Key Takeaway
+
+AI-assisted execution - paired with hands-on product judgment and rigorous human QA - compresses an end-to-end e-commerce launch from concept to a live storefront into **5 days**.

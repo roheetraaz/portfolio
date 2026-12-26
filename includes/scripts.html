@@ -1,0 +1,278 @@
+<script>
+(() => {
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 1. Scroll state for sticky navbar
+  const header = document.getElementById('quarto-header');
+  const onScroll = () => {
+    if (!header) return;
+    header.classList.toggle('rr-scrolled', window.scrollY > 24);
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // 2. Scroll-triggered reveals
+  const reveals = document.querySelectorAll('.rr-reveal');
+  if (reveals.length) {
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      reveals.forEach(el => el.classList.add('is-visible'));
+    } else {
+      const io = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      reveals.forEach(el => io.observe(el));
+    }
+  }
+
+  // 3. Animated metric counters
+  const counters = document.querySelectorAll('[data-count-to]');
+  const animateCounter = (el) => {
+    const target = parseFloat(el.getAttribute('data-count-to'));
+    const prefix = el.getAttribute('data-prefix') || '';
+    const suffix = el.getAttribute('data-suffix') || '';
+    const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    if (prefersReduced) {
+      el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
+      return;
+    }
+    const duration = 1250;
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const val = target * eased;
+      el.textContent = `${prefix}${val.toFixed(decimals)}${suffix}`;
+      if (t < 1) requestAnimationFrame(tick);
+      else el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
+    };
+    requestAnimationFrame(tick);
+  };
+
+  if (counters.length) {
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      counters.forEach(animateCounter);
+    } else {
+      const cio = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.35 });
+      counters.forEach(el => cio.observe(el));
+    }
+  }
+
+  // 4. Spotlight cursor glow on interactive cards
+  if (!prefersReduced && window.matchMedia('(pointer: fine)').matches) {
+    document.querySelectorAll('.rr-spotlight').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      }, { passive: true });
+    });
+  }
+
+  // 5. Case study filter tabs (homepage Selected Projects)
+  const filterBtns = document.querySelectorAll('.rr-filter-btn');
+  const projectCards = document.querySelectorAll('.rr-project-card[data-category]');
+  if (filterBtns.length && projectCards.length) {
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.getAttribute('data-filter');
+        filterBtns.forEach(b => {
+          b.classList.toggle('is-active', b === btn);
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+        projectCards.forEach(card => {
+          const tags = (card.getAttribute('data-category') || '').split(/\s+/);
+          const show = cat === 'all' || tags.includes(cat);
+          card.hidden = !show;
+          if (show && !prefersReduced) {
+            card.classList.remove('rr-pop');
+            void card.offsetWidth;
+            card.classList.add('rr-pop');
+          }
+        });
+      });
+    });
+  }
+
+  // 6. Interactive Experience Timeline toggles
+  document.querySelectorAll('.rr-tl-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.rr-tl-item');
+      if (!item) return;
+      const expanded = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(expanded));
+      const label = btn.querySelector('.rr-tl-toggle-label');
+      if (label) label.textContent = expanded ? 'Hide impact details' : 'View impact details';
+    });
+  });
+
+  // 7. Close mobile navbar drawer after clicking an in-page anchor
+  document.querySelectorAll('.navbar-nav a[href*="#"]').forEach(link => {
+    link.addEventListener('click', () => {
+      const collapse = document.getElementById('navbarCollapse');
+      if (collapse && collapse.classList.contains('show')) {
+        const toggler = document.querySelector('.navbar-toggler');
+        if (toggler) toggler.click();
+      }
+    });
+  });
+
+  // 8. Active nav highlighting for homepage sections
+  const sections = Array.from(document.querySelectorAll('section[id]'));
+  const navLinks = Array.from(document.querySelectorAll('.navbar-nav a.nav-link'));
+  if (sections.length && navLinks.length) {
+    const sio = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(a => {
+          const href = a.getAttribute('href') || '';
+          const match = href.endsWith(`#${id}`) || (id === 'home' && (href === './index.html' || href === 'index.html' || href.endsWith('#home')));
+          a.classList.toggle('rr-nav-active', match);
+        });
+      });
+    }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+    sections.forEach(s => sio.observe(s));
+  }
+
+  // 9. Minimalist interactive Hero canvas (data nodes + subtle financial curve)
+  const canvas = document.getElementById('rr-hero-canvas');
+  if (canvas) {
+    const ctx = canvas.getContext('2d');
+    let width = 0, height = 0, dpr = 1, nodes = [], animId = null;
+    const pointer = { x: -9999, y: -9999 };
+    const resize = () => {
+      const parent = canvas.parentElement;
+      if (!parent) return;
+      width = parent.clientWidth;
+      height = parent.clientHeight;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = width * dpr;
+      canvas.height = height * dpr;
+      canvas.style.width = `${width}px`;
+      canvas.style.height = `${height}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const count = width < 640 ? 22 : width < 1024 ? 36 : 52;
+      nodes = Array.from({ length: count }, (_, i) => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * 0.28,
+        vy: (Math.random() - 0.5) * 0.22,
+        r: Math.random() * 1.6 + 0.9,
+        accent: i % 6 === 0
+      }));
+    };
+
+    const drawFrame = (t) => {
+      ctx.clearRect(0, 0, width, height);
+
+      // Subtle rising signal curves inspired by quantitative series
+      for (let c = 0; c < 2; c++) {
+        ctx.beginPath();
+        const baseY = height * (c === 0 ? 0.72 : 0.58);
+        const amp = c === 0 ? 28 : 18;
+        ctx.strokeStyle = c === 0 ? 'rgba(56, 189, 248, 0.14)' : 'rgba(163, 230, 53, 0.08)';
+        ctx.lineWidth = c === 0 ? 1.5 : 1;
+        for (let x = 0; x <= width; x += 20) {
+          const phase = t * 0.00025 + c * 1.9;
+          const drift = (x / Math.max(width, 1)) * -60;
+          const y = baseY + drift + Math.sin(x * 0.006 + phase) * amp + Math.cos(x * 0.015 - phase * 0.7) * (amp * 0.35);
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+      }
+
+      // Update & draw constellation nodes
+      const maxDist = width < 640 ? 115 : 145;
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        if (!prefersReduced) {
+          n.x += n.vx;
+          n.y += n.vy;
+          if (n.x < -10) n.x = width + 10;
+          if (n.x > width + 10) n.x = -10;
+          if (n.y < -10) n.y = height + 10;
+          if (n.y > height + 10) n.y = -10;
+        }
+
+        // Subtle pointer pull
+        const pdx = pointer.x - n.x;
+        const pdy = pointer.y - n.y;
+        const pdist = Math.hypot(pdx, pdy);
+        const ox = pdist < 160 && pdist > 0 ? (pdx / pdist) * (1 - pdist / 160) * 10 : 0;
+        const oy = pdist < 160 && pdist > 0 ? (pdy / pdist) * (1 - pdist / 160) * 10 : 0;
+
+        for (let j = i + 1; j < nodes.length; j++) {
+          const m = nodes[j];
+          const d = Math.hypot(n.x - m.x, n.y - m.y);
+          if (d < maxDist) {
+            const alpha = (1 - d / maxDist) * 0.14;
+            ctx.strokeStyle = `rgba(56, 189, 248, ${alpha.toFixed(3)})`;
+            ctx.lineWidth = 0.8;
+            ctx.beginPath();
+            ctx.moveTo(n.x + ox, n.y + oy);
+            ctx.lineTo(m.x, m.y);
+            ctx.stroke();
+          }
+        }
+
+        ctx.beginPath();
+        ctx.arc(n.x + ox, n.y + oy, n.r, 0, Math.PI * 2);
+        ctx.fillStyle = n.accent ? 'rgba(163, 230, 53, 0.72)' : 'rgba(56, 189, 248, 0.55)';
+        ctx.fill();
+      }
+    };
+
+    const loop = (t) => {
+      drawFrame(t);
+      if (!prefersReduced) animId = requestAnimationFrame(loop);
+    };
+
+    resize();
+    if (prefersReduced) {
+      drawFrame(0);
+    } else {
+      animId = requestAnimationFrame(loop);
+    }
+
+    window.addEventListener('resize', () => {
+      resize();
+      if (prefersReduced) drawFrame(0);
+    }, { passive: true });
+
+    const hero = canvas.parentElement;
+    if (hero && !prefersReduced) {
+      hero.addEventListener('mousemove', (e) => {
+        const rect = hero.getBoundingClientRect();
+        pointer.x = e.clientX - rect.left;
+        pointer.y = e.clientY - rect.top;
+      }, { passive: true });
+      hero.addEventListener('mouseleave', () => {
+        pointer.x = -9999;
+        pointer.y = -9999;
+      }, { passive: true });
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden && animId) {
+        cancelAnimationFrame(animId);
+        animId = null;
+      } else if (!document.hidden && !prefersReduced && !animId) {
+        animId = requestAnimationFrame(loop);
+      }
+    });
+  }
+})();
+</script>

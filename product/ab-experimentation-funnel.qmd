@@ -4,23 +4,44 @@ date: "2026-06-01"
 date-format: "MMM YYYY"
 description: "Purchase-frequency & cohort analysis identifying 12+ month inactive buyers to power targeted retention campaigns (20% dormant re-engagement)."
 categories: [Product Analytics, Retention, Cohort Analysis, SQL, Python]
+toc: true
 ---
 
-::: {.stub-banner}
-**Case Study Stub — Full notebook & visuals coming soon:** Add sanitized cohort charts, SQL queries, and A/B test readouts here when ready.
-:::
+```{=html}
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">20%</div>
+    <div class="rr-case-kpi-lbl">Dormant Accounts Re-engaged</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">12+ mo</div>
+    <div class="rr-case-kpi-lbl">Inactivity Window Modeled</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">Cohort-Led</div>
+    <div class="rr-case-kpi-lbl">Targeted Win-Back Prioritization</div>
+  </div>
+</div>
+```
 
-## Product Context
+## Problem & Business Context
 
-Retaining existing buyers costs far less than net-new acquisition. This case study builds on transaction and purchase-frequency analysis across dormant accounts (**inactive 12+ months**) that supported targeted re-engagement campaigns and **re-engaged 20% of dormant accounts**.
+Retaining existing buyers costs far less than net-new acquisition. Active accounts were quietly drifting past their natural reorder window without structured dormancy triggers or win-back segmentation.
 
 ## Analytical Approach
 
-- **Inactivity & Cohort Segmentation**: Define churn/dormancy thresholds from inter-purchase time distributions rather than arbitrary calendar cutoffs.
-- **Opportunity Sizing**: Segment dormant buyers by historical AOV, purchase frequency, and product-line affinity to prioritize outreach.
-- **Experimentation & Funnel Diagnostics**: Measure campaign open/click → first repeat order → 90-day sustained retention alongside guardrail metrics (discount margin dilution, unsubscribe rate).
+- **Inactivity & Cohort Segmentation:** Defined dormancy thresholds from historical transaction and purchase-frequency distributions (**12+ months inactive**) rather than arbitrary calendar cutoffs.
+- **Opportunity Sizing:** Ranked dormant accounts by historical value, purchase cadence, and category affinity to focus outreach where recovery probability was highest.
+- **Experimentation & Guardrails:** Tracked win-back conversion -> first repeat order -> sustained retention alongside discount/margin guardrails.
 
-## Planned Outputs
+## Tools
 
-- Inter-purchase interval curve & retention cohort heatmap.
-- Funnel breakdown and A/B lift table comparing control vs. targeted re-engagement waves.
+`SQL` · `Python (Pandas)` · `Cohort Analysis` · `Retention Analytics` · `Power BI`
+
+## Measured Impact
+
+Supported targeted retention campaigns that **re-engaged 20% of dormant accounts**.
+
+::: {.stub-banner}
+**Notebook Coming Soon:** Sanitized inter-purchase interval curve, cohort retention heatmap, and A/B readout will be added here as an executable `.ipynb` notebook.
+:::

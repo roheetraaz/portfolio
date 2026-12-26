@@ -1,396 +1,843 @@
 ---
-pagetitle: "Rohit Raj — Product Analytics, Business Analytics & Quant Finance"
+pagetitle: "Rohit Raj - Turning Data Into Decisions."
+body-classes: rr-home
 toc: false
 ---
 
 ```{=html}
-<section class="hero-section">
-  <h1 class="hero-name">Rohit Raj</h1>
-  <p class="hero-tagline">Product Analytics, Business Analytics &amp; Quantitative Finance</p>
-  <p class="hero-summary">
-    IIT Bhubaneswar graduate specializing in <strong>product &amp; customer analytics</strong> (retention, launch cannibalization, KPI design, enterprise BI governance), <strong>business &amp; commercial analytics</strong> (pricing elasticity, working capital, automated Snowflake/Airflow pipelines, macro forecasting), and <strong>quantitative finance</strong> (WorldQuant Brain Top 1%, stochastic modeling, derivatives pricing, and systematic backtesting).
-  </p>
-  <div class="hero-actions">
-    <a class="hero-btn hero-btn-primary" href="assets/Rohit_Raj_Resume.pdf" target="_blank" rel="noopener">
-      <i class="bi bi-file-earmark-pdf"></i> Resume (Analytics)
-    </a>
-    <a class="hero-btn" href="assets/Rohit_Raj_Quant_Resume.pdf" target="_blank" rel="noopener">
-      <i class="bi bi-file-earmark-pdf"></i> Resume (Quant)
-    </a>
-    <a class="hero-btn" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener">
-      <i class="bi bi-envelope"></i> Email
-    </a>
-    <a class="hero-btn" href="https://wa.me/919060503337" target="_blank" rel="noopener">
-      <i class="bi bi-whatsapp"></i> WhatsApp
-    </a>
-    <a class="hero-btn" href="https://linkedin.com/in/roheetraaz" target="_blank" rel="noopener">
-      <i class="bi bi-linkedin"></i> LinkedIn
-    </a>
-    <a class="hero-btn" href="https://github.com/roheetraaz" target="_blank" rel="noopener">
-      <i class="bi bi-github"></i> GitHub
-    </a>
-    <a class="hero-btn" href="https://instagram.com/roheetraaz" target="_blank" rel="noopener">
-      <i class="bi bi-instagram"></i> Instagram
-    </a>
-    <a class="hero-btn" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">
-      <i class="bi bi-code-slash"></i> LeetCode
-    </a>
+<!-- ============================================================
+     SECTION 1: HERO
+     ============================================================ -->
+<section id="home" class="rr-hero">
+  <canvas id="rr-hero-canvas" aria-hidden="true"></canvas>
+  <div class="rr-hero-grid-overlay" aria-hidden="true"></div>
+  <div class="rr-container">
+    <div class="rr-hero-inner">
+      <div>
+        <div class="rr-status-pill">
+          <span class="rr-status-dot" aria-hidden="true"></span>
+          Open to immediate roles &middot; India &amp; Remote
+        </div>
+        <h1 class="rr-hero-name">Rohit Raj</h1>
+        <h2 class="rr-hero-headline">Turning Data Into <span>Decisions.</span></h2>
+        <p class="rr-hero-lead">
+          Working across <strong>Product Analytics</strong>, <strong>Business Analytics</strong>, and <strong>Quantitative Finance</strong>. IIT Bhubaneswar graduate helping teams unlock retention, margin, forecasting accuracy, and systematic insight from complex data.
+        </p>
+        <div class="rr-hero-ctas">
+          <a class="rr-btn rr-btn-primary" href="#projects">
+            Explore My Work <i class="bi bi-arrow-down-right"></i>
+          </a>
+          <a class="rr-btn rr-btn-ghost" href="assets/Rohit_Raj_Resume.pdf" target="_blank" rel="noopener">
+            <i class="bi bi-download"></i> Download Resume
+          </a>
+        </div>
+        <div class="rr-hero-socials" aria-label="Primary links">
+          <a href="https://linkedin.com/in/roheetraaz" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/roheetraaz" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+          <a href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener"><i class="bi bi-envelope"></i> Email</a>
+          <a href="https://wa.me/919060503337" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+          <a href="https://instagram.com/roheetraaz" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> Instagram</a>
+          <a href="assets/Rohit_Raj_Quant_Resume.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i> Quant CV</a>
+        </div>
+      </div>
+
+      <aside class="rr-hero-panel rr-spotlight" aria-label="Impact Snapshot">
+        <div class="rr-panel-head">
+          <span>Verified Snapshot</span>
+          <span class="rr-panel-live">rohitraj.site</span>
+        </div>
+        <div class="rr-panel-rows">
+          <div class="rr-panel-row">
+            <span class="rr-panel-k">Monthly Return Reduction</span>
+            <span class="rr-panel-v accent-lime">$1M / mo</span>
+          </div>
+          <div class="rr-panel-row">
+            <span class="rr-panel-k">Collection Effectiveness (CEI)</span>
+            <span class="rr-panel-v accent-blue">+30%</span>
+          </div>
+          <div class="rr-panel-row">
+            <span class="rr-panel-k">Dormant Accounts Re-engaged</span>
+            <span class="rr-panel-v accent-lime">20%</span>
+          </div>
+          <div class="rr-panel-row">
+            <span class="rr-panel-k">WorldQuant Alpha Challenge</span>
+            <span class="rr-panel-v accent-blue">Top 1%</span>
+          </div>
+          <div class="rr-panel-row">
+            <span class="rr-panel-k">Career Progression</span>
+            <span class="rr-panel-v">Promoted in 1 Yr</span>
+          </div>
+        </div>
+        <svg class="rr-panel-svg" viewBox="0 0 320 74" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="rrSigFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+              <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M0 58 C40 54, 58 62, 92 46 C126 30, 152 44, 186 28 C218 14, 248 24, 280 12 L320 6 L320 74 L0 74 Z" fill="url(#rrSigFill)"/>
+          <path d="M0 58 C40 54, 58 62, 92 46 C126 30, 152 44, 186 28 C218 14, 248 24, 280 12 L320 6" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="92" cy="46" r="3" fill="#08090c" stroke="#38bdf8" stroke-width="1.8"/>
+          <circle cx="186" cy="28" r="3" fill="#08090c" stroke="#38bdf8" stroke-width="1.8"/>
+          <circle cx="280" cy="12" r="3.5" fill="#a3e635"/>
+          <text x="0" y="14" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="9">IMPACT TRAJECTORY &middot; ILLUSTRATIVE</text>
+        </svg>
+      </aside>
+    </div>
   </div>
 </section>
 
-<section class="impact-strip" aria-label="Key Impact Metrics">
-  <div class="impact-card">
-    <div class="impact-metric">20%</div>
-    <div class="impact-label">Dormant Accounts Re-engaged</div>
-    <div class="impact-sub">Identified 12+ month inactive buyers via purchase-frequency analytics to drive targeted retention campaigns.</div>
-  </div>
-  <div class="impact-card">
-    <div class="impact-metric">$1M / mo</div>
-    <div class="impact-label">Return Loss Reduction</div>
-    <div class="impact-sub">Analyzed 100K+ returned &amp; discounted orders to drive targeted SKU discontinuations and margin recovery.</div>
-  </div>
-  <div class="impact-card">
-    <div class="impact-metric">+30% CEI</div>
-    <div class="impact-label">Working Capital Lift</div>
-    <div class="impact-sub">Integrated Salesforce CRM &amp; financial AR KPIs (DSO, CEI) to prioritize overdue follow-ups and cash flow.</div>
-  </div>
-  <div class="impact-card">
-    <div class="impact-metric">Top 1%</div>
-    <div class="impact-label">WorldQuant Alpha Challenge</div>
-    <div class="impact-sub">Top 300 of 33,000 participants globally; 10+ alphas built alongside LeetCode Knight (1900+).</div>
+<!-- ============================================================
+     SECTION 2: KEY ACHIEVEMENTS
+     ============================================================ -->
+<section id="achievements" class="rr-section">
+  <div class="rr-container">
+    <div class="rr-section-head rr-reveal">
+      <div>
+        <div class="rr-eyebrow">01 &middot; Proof of Impact</div>
+        <h2 class="rr-section-title">Outcomes Measured in Revenue, Retention &amp; Rank.</h2>
+      </div>
+      <p class="rr-section-sub">Every number below comes directly from delivered consulting work at Accordion and global quantitative competition results.</p>
+    </div>
+
+    <div class="rr-metrics-grid">
+      <div class="rr-metric-card rr-spotlight rr-reveal">
+        <div class="rr-metric-idx"><span>01</span><span class="rr-metric-tag">Product</span></div>
+        <div class="rr-metric-num is-lime" data-count-to="20" data-suffix="%">20%</div>
+        <div class="rr-metric-title">Dormant Accounts Re-engaged</div>
+        <p class="rr-metric-desc">Identified 12+ month inactive buyers via purchase-frequency analysis to power targeted win-back campaigns.</p>
+      </div>
+
+      <div class="rr-metric-card rr-spotlight rr-reveal rr-delay-1">
+        <div class="rr-metric-idx"><span>02</span><span class="rr-metric-tag">Operations</span></div>
+        <div class="rr-metric-num is-blue" data-count-to="1" data-prefix="$" data-suffix="M/mo">$1M/mo</div>
+        <div class="rr-metric-title">Return-Loss Reduction</div>
+        <p class="rr-metric-desc">Audited 100K+ returned and discounted orders to guide targeted SKU discontinuations and protect margins.</p>
+      </div>
+
+      <div class="rr-metric-card rr-spotlight rr-reveal rr-delay-2">
+        <div class="rr-metric-idx"><span>03</span><span class="rr-metric-tag">Working Capital</span></div>
+        <div class="rr-metric-num is-lime" data-count-to="30" data-prefix="+" data-suffix="%">+30%</div>
+        <div class="rr-metric-title">Collection Effectiveness Index</div>
+        <p class="rr-metric-desc">Integrated Salesforce CRM and AR data (DSO, CEI) to sharpen overdue follow-up prioritization.</p>
+      </div>
+
+      <div class="rr-metric-card rr-spotlight rr-reveal rr-delay-3">
+        <div class="rr-metric-idx"><span>04</span><span class="rr-metric-tag">Quant Research</span></div>
+        <div class="rr-metric-num is-blue" data-count-to="1" data-prefix="Top " data-suffix="%">Top 1%</div>
+        <div class="rr-metric-title">WorldQuant Alpha Challenge</div>
+        <p class="rr-metric-desc">Ranked Top 300 of 33,000 participants globally while building 10+ systematic statistical alphas.</p>
+      </div>
+    </div>
   </div>
 </section>
-```
 
-## Focus Areas {.section-heading}
+<!-- ============================================================
+     ABOUT SNAPSHOT
+     ============================================================ -->
+<section id="about" class="rr-section rr-section-alt">
+  <div class="rr-container">
+    <div class="rr-about-grid">
+      <div class="rr-reveal">
+        <div class="rr-eyebrow">02 &middot; About</div>
+        <h2 class="rr-section-title" style="margin-bottom: 1.35rem;">Analytical rigor meets commercial execution.</h2>
+        <p class="rr-about-text">
+          I am an <strong>IIT Bhubaneswar</strong> graduate with 2.3 years at <strong>Accordion</strong>, promoted from Data Analyst II to Associate I within my first year (top 10% of cohort). I specialize in translating messy product, financial, and operational data into clear decisions leaders can ship.
+        </p>
+        <p class="rr-about-text">
+          Alongside commercial analytics, I research <strong>stochastic volatility, regime models, and ML for finance</strong> (WorldQuant Brain Top 1% &amp; WorldQuant University), and build fast <strong>AI-assisted digital products</strong> end-to-end.
+        </p>
+      </div>
 
-```{=html}
-<div class="focus-grid">
-  <a class="focus-card" href="product/index.html">
-    <div>
-      <div class="focus-order">01 · Primary Focus</div>
-      <div class="focus-title">Product Analytics</div>
-      <div class="focus-desc">Retention &amp; cohort analysis, new-SKU launch &amp; cannibalization risk (50+ SKUs), KPI metric trees, experimentation, and self-serve BI adoption (250+ enterprise users).</div>
+      <div class="rr-pillars-mini rr-reveal rr-delay-1">
+        <div class="rr-pillar-row">
+          <span class="rr-pillar-icon"><i class="bi bi-speedometer2"></i></span>
+          <div>
+            <div class="rr-pillar-title">Decision Velocity</div>
+            <p class="rr-pillar-sub">50% faster pricing decisions &middot; 80% less manual reporting via automated SQL, Snowflake &amp; Airflow pipelines.</p>
+          </div>
+        </div>
+        <div class="rr-pillar-row">
+          <span class="rr-pillar-icon"><i class="bi bi-shield-check"></i></span>
+          <div>
+            <div class="rr-pillar-title">Enterprise Scale &amp; Governance</div>
+            <p class="rr-pillar-sub">3&times; faster Power BI composite models with RLS/OLS protecting 15+ metrics for 250+ enterprise users.</p>
+          </div>
+        </div>
+        <div class="rr-pillar-row">
+          <span class="rr-pillar-icon"><i class="bi bi-cpu"></i></span>
+          <div>
+            <div class="rr-pillar-title">Modern AI &amp; Quantitative Edge</div>
+            <p class="rr-pillar-sub">GenAI workflows, RAG, prompt engineering, stochastic calculus, Monte Carlo simulation &amp; ML for finance.</p>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="focus-cta">Explore Product Analytics &rarr;</div>
-  </a>
+  </div>
+</section>
 
-  <a class="focus-card" href="analytics/index.html">
-    <div>
-      <div class="focus-order">02 · Core Strength</div>
-      <div class="focus-title">Business Analytics</div>
-      <div class="focus-desc">Price elasticity across 1,000+ SKUs, working capital diagnostics (DSO/CEI), return-rate audits, macro forecasting (CPI, GDP, US Labor), and SQL/Snowflake/Airflow pipelines.</div>
+<!-- ============================================================
+     SECTION 3: AREAS OF EXPERTISE
+     ============================================================ -->
+<section id="expertise" class="rr-section">
+  <div class="rr-container">
+    <div class="rr-section-head rr-reveal">
+      <div>
+        <div class="rr-eyebrow">03 &middot; Areas of Expertise</div>
+        <h2 class="rr-section-title">Three Disciplines. One Decision Engine.</h2>
+      </div>
+      <p class="rr-section-sub">Prioritized from product growth to commercial P&amp;L optimization to quantitative research.</p>
     </div>
-    <div class="focus-cta">Explore Business Analytics &rarr;</div>
-  </a>
 
-  <a class="focus-card" href="quant/index.html">
-    <div>
-      <div class="focus-order">03 · Research &amp; Markets</div>
-      <div class="focus-title">Quantitative Finance</div>
-      <div class="focus-desc">HMM volatility regime rotation, Heston/Bates/Merton stochastic pricing, CIR interest-rate simulation, lattice delta hedging, and systematic alpha generation.</div>
-    </div>
-    <div class="focus-cta">Explore Quant Projects &rarr;</div>
-  </a>
-</div>
-```
-
-## Professional Experience {.section-heading}
-
-```{=html}
-<div class="resume-card">
-  <div class="resume-card-header">
-    <span class="resume-org">Accordion</span>
-    <span class="resume-date">May 2024 – Aug 2026</span>
-  </div>
-  <div class="resume-role">
-    <span>Associate I – Analytics &amp; Business Intelligence (Promoted from Data Analyst II · Top 10% of cohort)</span>
-    <span>Hyderabad, India</span>
-  </div>
-  <ul class="resume-bullets">
-    <li><strong>Retention &amp; Customer Analytics:</strong> Analyzed customer transaction and purchase-frequency patterns to identify buyers inactive for 12+ months, supporting targeted retention campaigns that re-engaged <strong>20% of dormant accounts</strong>.</li>
-    <li><strong>Launch Planning &amp; Cannibalization:</strong> Developed demand and launch-planning analytics across <strong>50+ new SKUs</strong>, evaluating projected <strong>12% cannibalization risk</strong> and improving inventory planning by <strong>20%</strong>.</li>
-    <li><strong>Returns &amp; SKU Rationalization:</strong> Analyzed <strong>100K+ returned and discounted orders</strong> to identify high-return product categories and support targeted SKU discontinuations, contributing to a <strong>$1M monthly reduction in returns</strong>.</li>
-    <li><strong>Pricing &amp; Margin Optimization:</strong> Built a price sensitivity model covering <strong>1,000+ SKUs</strong> to quantify the revenue impact of YoY price changes across regions, reducing decision turnaround time by <strong>50%</strong> while safeguarding gross margins.</li>
-    <li><strong>Working Capital &amp; CRM Analytics:</strong> Integrated Salesforce CRM and financial data into an Accounts Receivable dashboard tracking working capital KPIs (<strong>DSO, CEI</strong>), improving overdue follow-up prioritization and increasing Collection Effectiveness Index by <strong>30%</strong>.</li>
-    <li><strong>BI Performance &amp; Governance:</strong> Built and optimized Power BI composite models using Import Aggregations, DirectQuery, and semantic models, improving dashboard refresh performance and load time by <strong>3x</strong>; implemented <strong>RLS &amp; OLS</strong> across 4+ organizational tiers, protecting 15+ sensitive metrics for <strong>250+ enterprise users</strong>.</li>
-    <li><strong>Automated Data Pipelines:</strong> Built automated SQL and Snowflake data pipelines, integrating <strong>NetSuite</strong> data and orchestrating workflows using <strong>Airflow</strong> to support recurring reporting and reduce manual analysis effort by <strong>80%</strong>.</li>
-    <li><strong>Financial &amp; Macro Forecasting:</strong> Performed financial analysis and forecasting using historical trends, business drivers, and macroeconomic indicators (<strong>US Labor Data, CPI, GDP</strong>), improving revenue projection accuracy by <strong>10 percentage points</strong>.</li>
-  </ul>
-</div>
-
-<div class="resume-card">
-  <div class="resume-card-header">
-    <span class="resume-org">WorldQuant Brain</span>
-    <span class="resume-date">Dec 2023 – Jun 2024</span>
-  </div>
-  <div class="resume-role">
-    <span>Quant Research Consultant</span>
-    <span>Remote</span>
-  </div>
-  <ul class="resume-bullets">
-    <li>Developed <strong>10+ alphas</strong>, leveraging statistical analysis and quantitative research techniques.</li>
-    <li>Achieved a <strong>Top 1% global ranking (Top 300)</strong> among 33,000 participants in the WorldQuant World Alpha Challenge.</li>
-  </ul>
-</div>
-```
-
-## Education {.section-heading}
-
-```{=html}
-<div class="resume-card">
-  <div class="resume-card-header">
-    <span class="resume-org">Indian Institute of Technology (IIT), Bhubaneswar</span>
-    <span class="resume-date">Sep 2020 – May 2024</span>
-  </div>
-  <div class="resume-role">
-    <span>
-      Bachelor of Technology in Mechanical Engineering &nbsp;
-      <a class="cred-link" href="https://drive.google.com/file/d/1pRZtEDtsmB-AyGzh258V8dD2i6kf2aa5/view?usp=sharing" target="_blank" rel="noopener">
-        Verify Degree <i class="bi bi-box-arrow-up-right"></i>
+    <div class="rr-expertise-grid">
+      <!-- Product Analytics -->
+      <a href="product/index.html" class="rr-exp-card rr-spotlight rr-reveal">
+        <div>
+          <div class="rr-exp-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 96" fill="none">
+              <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">COHORT &amp; LAUNCH FLOW</text>
+              <rect x="6" y="28" width="26" height="58" rx="4" fill="rgba(56,189,248,0.85)"/>
+              <rect x="44" y="38" width="26" height="48" rx="4" fill="rgba(56,189,248,0.68)"/>
+              <rect x="82" y="47" width="26" height="39" rx="4" fill="rgba(56,189,248,0.52)"/>
+              <rect x="120" y="54" width="26" height="32" rx="4" fill="rgba(56,189,248,0.4)"/>
+              <rect x="158" y="44" width="26" height="42" rx="4" fill="rgba(163,230,53,0.72)"/>
+              <rect x="196" y="36" width="26" height="50" rx="4" fill="rgba(163,230,53,0.86)"/>
+              <rect x="234" y="30" width="26" height="56" rx="4" fill="#a3e635"/>
+              <path d="M19 28 Q95 62, 171 42 T247 26" stroke="#f4f6fb" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7"/>
+            </svg>
+          </div>
+          <div class="rr-exp-num">01 &middot; Primary Focus</div>
+          <h3 class="rr-exp-title">Product Analytics</h3>
+          <p class="rr-exp-desc">Turning user and buyer behavior into retention gains, cleaner launches, metric trees, and self-serve decision systems adopted by 250+ users.</p>
+          <div class="rr-exp-tags">
+            <span>Retention</span>
+            <span>Cohort Analysis</span>
+            <span>Cannibalization</span>
+            <span>Metric Trees</span>
+            <span>A/B Testing</span>
+          </div>
+        </div>
+        <span class="rr-exp-link">Explore Product Projects <i class="bi bi-arrow-right"></i></span>
       </a>
-    </span>
-    <span>CGPA: 8.21 / 10.0</span>
-  </div>
-  <ul class="resume-bullets">
-    <li><strong>Coursework:</strong> Probability &amp; Statistics, Operations Research, Financial Management, Quality Control</li>
-  </ul>
-</div>
-```
 
-## Certifications & Achievements {.section-heading}
+      <!-- Business Analytics -->
+      <a href="analytics/index.html" class="rr-exp-card rr-spotlight rr-reveal rr-delay-1">
+        <div>
+          <div class="rr-exp-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 96" fill="none">
+              <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">PRICE-MARGIN CORRIDOR</text>
+              <line x1="10" y1="82" x2="270" y2="82" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+              <line x1="10" y1="54" x2="270" y2="54" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4"/>
+              <path d="M14 26 L264 76" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 72 C75 68, 120 32, 162 28 C205 24, 232 48, 264 62" stroke="#a3e635" stroke-width="2.2" fill="none"/>
+              <line x1="158" y1="22" x2="158" y2="82" stroke="rgba(163,230,53,0.4)" stroke-dasharray="3 3"/>
+              <circle cx="158" cy="28" r="5" fill="#08090c" stroke="#a3e635" stroke-width="2.2"/>
+              <circle cx="158" cy="55" r="3.5" fill="#38bdf8"/>
+            </svg>
+          </div>
+          <div class="rr-exp-num">02 &middot; Core Strength</div>
+          <h3 class="rr-exp-title">Business Analytics</h3>
+          <p class="rr-exp-desc">Pricing elasticity across 1,000+ SKUs, working capital KPIs (DSO/CEI), returns audits, macro forecasting, and automated Snowflake/Airflow pipelines.</p>
+          <div class="rr-exp-tags">
+            <span>Pricing</span>
+            <span>DSO / CEI</span>
+            <span>Forecasting</span>
+            <span>Power BI</span>
+            <span>Snowflake</span>
+          </div>
+        </div>
+        <span class="rr-exp-link">Explore Analytics Projects <i class="bi bi-arrow-right"></i></span>
+      </a>
 
-```{=html}
-<div class="two-col-grid">
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">Fast-Track Promotion (Analyst II &rarr; Associate I)</div>
-      <div class="cred-meta">Accordion &middot; Within 1 Year (Top 10% of cohort) &middot; 2025</div>
+      <!-- Quantitative Finance -->
+      <a href="quant/index.html" class="rr-exp-card is-lime rr-spotlight rr-reveal rr-delay-2">
+        <div>
+          <div class="rr-exp-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 96" fill="none">
+              <text x="4" y="13" fill="#6c778c" font-family="JetBrains Mono, monospace" font-size="8.5">REGIME &amp; MONTE CARLO PATHS</text>
+              <rect x="82" y="20" width="76" height="66" rx="4" fill="rgba(56,189,248,0.08)"/>
+              <path d="M8 68 L36 60 L60 65 L82 42 L106 54 L132 28 L158 46 L184 36 L210 42 L238 24 L270 30" stroke="#a3e635" stroke-width="2" fill="none"/>
+              <path d="M8 68 L42 62 L76 58 L112 52 L148 48 L184 44 L224 40 L270 36" stroke="#38bdf8" stroke-width="1.3" opacity="0.65" fill="none"/>
+              <path d="M8 68 L48 70 L84 62 L120 66 L158 58 L198 62 L238 56 L270 52" stroke="#38bdf8" stroke-width="1.1" opacity="0.4" fill="none"/>
+              <circle cx="132" cy="28" r="3.5" fill="#a3e635"/>
+            </svg>
+          </div>
+          <div class="rr-exp-num">03 &middot; Research &amp; Markets</div>
+          <h3 class="rr-exp-title">Quantitative Finance</h3>
+          <p class="rr-exp-desc">Volatility regime models (HMM), stochastic pricing (Heston, Bates, Merton), CIR interest-rate simulation, delta hedging, and alpha research.</p>
+          <div class="rr-exp-tags">
+            <span>HMM</span>
+            <span>Heston / Bates</span>
+            <span>Monte Carlo</span>
+            <span>CIR</span>
+            <span>Alphas</span>
+          </div>
+        </div>
+        <span class="rr-exp-link">Explore Quant Projects <i class="bi bi-arrow-right"></i></span>
+      </a>
     </div>
   </div>
+</section>
 
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">Foundation of Financial Engineering</div>
-      <div class="cred-meta">WorldQuant University &middot; Apr 2025 – Aug 2025</div>
-      <div class="cred-meta">Credit Risk, Interest Rates, Portfolio Returns, Financial Econometrics (ARMA, GARCH, Cointegration)</div>
+<!-- ============================================================
+     SECTION 4: SELECTED PROJECTS (INTERACTIVE CASE STUDIES)
+     ============================================================ -->
+<section id="projects" class="rr-section rr-section-alt">
+  <div class="rr-container">
+    <div class="rr-section-head rr-reveal">
+      <div>
+        <div class="rr-eyebrow">04 &middot; Selected Work</div>
+        <h2 class="rr-section-title">Case Studies &amp; Applied Builds.</h2>
+      </div>
+      <p class="rr-section-sub">Structured around problem, business context, approach, tools, and verified impact. Full notebooks live inside each section.</p>
     </div>
-    <a class="cred-link" href="https://www.credly.com/badges/6dc63580-7b68-4de7-a74b-e89e879a9244" target="_blank" rel="noopener">
-      Credly <i class="bi bi-box-arrow-up-right"></i>
-    </a>
+
+    <div class="rr-filter-bar rr-reveal" role="group" aria-label="Filter projects by category">
+      <button type="button" class="rr-filter-btn is-active" data-filter="all" aria-pressed="true">All (6)</button>
+      <button type="button" class="rr-filter-btn" data-filter="product" aria-pressed="false">Product</button>
+      <button type="button" class="rr-filter-btn" data-filter="business" aria-pressed="false">Business</button>
+      <button type="button" class="rr-filter-btn" data-filter="quant" aria-pressed="false">Quant</button>
+      <button type="button" class="rr-filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Launch</button>
+    </div>
+
+    <div class="rr-projects-grid">
+      <!-- Project 1: Dormant Account Retention -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="product">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge">Product Analytics</span>
+            <span class="rr-proj-impact">20% Re-engaged</span>
+          </div>
+          <h3 class="rr-proj-title">Customer Retention &amp; Dormant Account Re-engagement</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> Active buyers were slipping into inactivity without proactive win-back targeting.</div>
+            <div><strong>Approach:</strong> Modeled inter-purchase frequency distributions to isolate 12+ month dormant accounts and prioritize outreach cohorts.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">20%</div>
+              <div class="rr-proj-kpi-lbl">Dormant Accounts Re-engaged</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">12+ mo</div>
+              <div class="rr-proj-kpi-lbl">Inactivity Window Modeled</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>SQL</span><span>Python</span><span>Cohorts</span><span>Retention</span></div>
+          <a class="rr-proj-cta" href="product/ab-experimentation-funnel.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 2: New-SKU Launch & Cannibalization -->
+      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="product">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge">Product Strategy</span>
+            <span class="rr-proj-impact">+20% Planning</span>
+          </div>
+          <h3 class="rr-proj-title">New-SKU Launch Planning &amp; Cannibalization Model</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> New product launches risked pulling demand from hero SKUs and misallocating inventory.</div>
+            <div><strong>Approach:</strong> Built demand &amp; launch analytics with driver-tree tracking across incremental margin, trial, and substitution risk.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">50+ SKUs</div>
+              <div class="rr-proj-kpi-lbl">Launches Evaluated</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">12%</div>
+              <div class="rr-proj-kpi-lbl">Projected Cannibalization Risk</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>Metric Trees</span><span>Forecasting</span><span>SQL</span><span>Power BI</span></div>
+          <a class="rr-proj-cta" href="product/product-teardown-metric-tree.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 3: Pricing Elasticity -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="business">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge">Business Analytics</span>
+            <span class="rr-proj-impact">50% Faster</span>
+          </div>
+          <h3 class="rr-proj-title">Pricing Elasticity &amp; Margin Optimization</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> Regional YoY price adjustments lacked a fast way to quantify revenue and gross-margin trade-offs.</div>
+            <div><strong>Approach:</strong> Engineered a dynamic price-sensitivity model across regions to simulate price corridors before rollout.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">1,000+</div>
+              <div class="rr-proj-kpi-lbl">SKUs Covered</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">50%</div>
+              <div class="rr-proj-kpi-lbl">Decision Turnaround Cut</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>Python</span><span>SQL</span><span>DAX</span><span>Power BI</span></div>
+          <a class="rr-proj-cta" href="analytics/pricing-elasticity-margin.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 4: Working Capital & Returns Audit -->
+      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="business">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge">BI &amp; Operations</span>
+            <span class="rr-proj-impact">$1M/mo Saved</span>
+          </div>
+          <h3 class="rr-proj-title">Working Capital, Returns Audit &amp; BI Scale</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> High return losses, slow overdue collections, and manual ERP/CRM reporting bottlenecked leadership decisions.</div>
+            <div><strong>Approach:</strong> Integrated Salesforce, NetSuite, and Snowflake/Airflow pipelines into RLS/OLS-governed Power BI composite models.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">+30% CEI</div>
+              <div class="rr-proj-kpi-lbl">Collections Effectiveness</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">80%</div>
+              <div class="rr-proj-kpi-lbl">Manual Effort Reduced</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>Snowflake</span><span>Airflow</span><span>NetSuite</span><span>RLS/OLS</span></div>
+          <a class="rr-proj-cta" href="analytics/working-capital-revenue-leakage.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 5: Regime-Based Multi-Asset Allocation -->
+      <article class="rr-project-card rr-spotlight rr-reveal" data-category="quant">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge is-lime">Quantitative Finance</span>
+            <span class="rr-proj-impact">Nov 2026</span>
+          </div>
+          <h3 class="rr-proj-title">Regime-Based Multi-Asset Portfolio Allocation</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> Static equity/bond weights struggle across abrupt volatility regime shifts.</div>
+            <div><strong>Approach:</strong> Fit Markov Chains &amp; HMMs on VIX (selected via log-likelihood, AIC, BIC) to drive a 1-day lagged TLT/GLD/SPY rotation strategy.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">TLT/GLD/SPY</div>
+              <div class="rr-proj-kpi-lbl">Multi-Asset Rotation Universe</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">1-Day Lag</div>
+              <div class="rr-proj-kpi-lbl">Zero Look-Ahead Backtest</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>Python</span><span>HMM</span><span>Markov Chains</span><span>Backtesting</span></div>
+          <a class="rr-proj-cta" href="quant/regime-multi-asset-allocation.html">Read Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+
+      <!-- Project 6: Karla Jewels -->
+      <article class="rr-project-card rr-spotlight rr-reveal rr-delay-1" data-category="ai product">
+        <div>
+          <div class="rr-proj-top">
+            <span class="rr-proj-badge is-lime">AI &amp; Launch</span>
+            <span class="rr-proj-impact">5-Day Launch</span>
+          </div>
+          <h3 class="rr-proj-title">AI-Powered E-commerce Brand Launch | Karla Jewels</h3>
+          <div class="rr-proj-structured">
+            <div><strong>Problem:</strong> Taking a jewellery brand from concept to a live, quality-checked storefront typically takes weeks.</div>
+            <div><strong>Approach:</strong> Built a full Shopify store, organized 70 SKUs, generated AI promo videos, and manually QA-verified every asset using Google Antigravity.</div>
+          </div>
+          <div class="rr-proj-kpis">
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">5 Days</div>
+              <div class="rr-proj-kpi-lbl">Concept to Live Storefront</div>
+            </div>
+            <div class="rr-proj-kpi">
+              <div class="rr-proj-kpi-val">70 SKUs</div>
+              <div class="rr-proj-kpi-lbl">Catalog Structured &amp; Launched</div>
+            </div>
+          </div>
+        </div>
+        <div class="rr-proj-foot">
+          <div class="rr-proj-tools"><span>Shopify</span><span>Antigravity</span><span>GenAI</span><span>AI Video</span></div>
+          <a class="rr-proj-cta" href="product/karla-jewels-ai-launch.html">View Case Study <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center; margin-top: 2rem;" class="rr-reveal">
+      <a class="rr-btn rr-btn-ghost" href="quant/index.html">
+        Also view Stochastic Derivatives (Heston/Bates/CIR) &amp; Lattice Hedging <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
   </div>
+</section>
 
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">Derivatives Pricing &amp; Stochastic Modeling</div>
-      <div class="cred-meta">WorldQuant University</div>
-      <div class="cred-meta">Stochastic Calculus, Black-Scholes, Binomial Trees, Greeks, Heston, Jump-Diffusion, Interest Rates</div>
+<!-- ============================================================
+     SECTION 5: INTERACTIVE EXPERIENCE TIMELINE
+     ============================================================ -->
+<section id="experience" class="rr-section">
+  <div class="rr-container">
+    <div class="rr-section-head rr-reveal">
+      <div>
+        <div class="rr-eyebrow">05 &middot; Career Journey</div>
+        <h2 class="rr-section-title">Fast-Track Progression &amp; Research.</h2>
+      </div>
+      <p class="rr-section-sub">Click any role below to expand detailed deliverables and impact metrics.</p>
+    </div>
+
+    <div class="rr-timeline">
+      <!-- Role 1 -->
+      <article class="rr-tl-item is-featured is-open rr-reveal">
+        <span class="rr-tl-dot" aria-hidden="true"></span>
+        <div class="rr-tl-head">
+          <div>
+            <h3 class="rr-tl-role">Associate I - Analytics &amp; Business Intelligence</h3>
+            <div class="rr-tl-org">
+              <strong>Accordion</strong> &middot; Hyderabad, India
+              <span class="rr-tl-promo">Promoted in 1 Yr &middot; Top 10%</span>
+            </div>
+          </div>
+          <span class="rr-tl-date">Jul 2025 - Aug 2026</span>
+        </div>
+        <p class="rr-tl-summary">Led commercial pricing, customer retention, SKU launch planning, and enterprise BI governance engagements.</p>
+        <div class="rr-tl-badges">
+          <span>$1M/mo Return Cut</span>
+          <span>20% Re-engaged</span>
+          <span>50% Faster Pricing</span>
+          <span>3&times; BI Speed</span>
+          <span>250+ Users</span>
+        </div>
+        <button type="button" class="rr-tl-toggle" aria-expanded="true">
+          <span class="rr-tl-toggle-label">Hide impact details</span> <i class="bi bi-chevron-down"></i>
+        </button>
+        <div class="rr-tl-body">
+          <ul>
+            <li><strong>Retention Analytics:</strong> Flagged 12+ month inactive buyers via purchase-frequency analysis, supporting campaigns that re-engaged <strong>20% of dormant accounts</strong>.</li>
+            <li><strong>Launch &amp; Cannibalization:</strong> Built demand analytics across <strong>50+ new SKUs</strong>, estimating <strong>12% cannibalization risk</strong> and lifting inventory planning by <strong>20%</strong>.</li>
+            <li><strong>Returns &amp; SKU Rationalization:</strong> Audited <strong>100K+ returned and discounted orders</strong>, driving discontinuations tied to a <strong>$1M monthly reduction in returns</strong>.</li>
+            <li><strong>Pricing Sensitivity:</strong> Engineered a dynamic model across <strong>1,000+ SKUs</strong> to evaluate regional YoY price changes, cutting turnaround time by <strong>50%</strong>.</li>
+            <li><strong>BI Performance &amp; Governance:</strong> Built Power BI composite models (<strong>3&times; faster refresh/load</strong>) with <strong>RLS &amp; OLS</strong> across 4+ tiers for <strong>250+ enterprise users</strong>.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Role 2 -->
+      <article class="rr-tl-item rr-reveal rr-delay-1">
+        <span class="rr-tl-dot" aria-hidden="true"></span>
+        <div class="rr-tl-head">
+          <div>
+            <h3 class="rr-tl-role">Data Analyst II</h3>
+            <div class="rr-tl-org"><strong>Accordion</strong> &middot; Hyderabad, India</div>
+          </div>
+          <span class="rr-tl-date">May 2024 - Jun 2025</span>
+        </div>
+        <p class="rr-tl-summary">Owned working-capital analytics, automated Snowflake/Airflow pipelines, and macroeconomic revenue forecasting.</p>
+        <div class="rr-tl-badges">
+          <span>+30% CEI</span>
+          <span>80% Less Manual Effort</span>
+          <span>+10pp Forecast Accuracy</span>
+        </div>
+        <button type="button" class="rr-tl-toggle" aria-expanded="false">
+          <span class="rr-tl-toggle-label">View impact details</span> <i class="bi bi-chevron-down"></i>
+        </button>
+        <div class="rr-tl-body">
+          <ul>
+            <li><strong>Working Capital (DSO, CEI):</strong> Integrated Salesforce CRM and financial data into an AR dashboard prioritizing overdue accounts, raising <strong>CEI by 30%</strong>.</li>
+            <li><strong>Data Pipeline Automation:</strong> Built automated SQL, Snowflake, and Airflow pipelines integrating <strong>NetSuite</strong>, reducing recurring manual analysis effort by <strong>80%</strong>.</li>
+            <li><strong>Macro Forecasting:</strong> Incorporated US Labor Data, CPI, and GDP with historical business drivers to improve revenue projection accuracy by <strong>10 percentage points</strong>.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Role 3 -->
+      <article class="rr-tl-item rr-reveal rr-delay-2">
+        <span class="rr-tl-dot" aria-hidden="true"></span>
+        <div class="rr-tl-head">
+          <div>
+            <h3 class="rr-tl-role">Quant Research Consultant</h3>
+            <div class="rr-tl-org"><strong>WorldQuant Brain</strong> &middot; Remote</div>
+          </div>
+          <span class="rr-tl-date">Dec 2023 - Jun 2024</span>
+        </div>
+        <p class="rr-tl-summary">Built statistical alpha expressions and competed globally in the WorldQuant World Alpha Challenge.</p>
+        <div class="rr-tl-badges">
+          <span>Top 1% Global</span>
+          <span>Top 300 / 33,000</span>
+          <span>10+ Alphas</span>
+        </div>
+        <button type="button" class="rr-tl-toggle" aria-expanded="false">
+          <span class="rr-tl-toggle-label">View impact details</span> <i class="bi bi-chevron-down"></i>
+        </button>
+        <div class="rr-tl-body">
+          <ul>
+            <li>Developed <strong>10+ quantitative alphas</strong> applying statistical analysis, signal research, and systematic backtesting.</li>
+            <li>Achieved a <strong>Top 1% global ranking (Top 300)</strong> among 33,000 participants in the WorldQuant World Alpha Challenge.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Role 4 -->
+      <article class="rr-tl-item rr-reveal rr-delay-3">
+        <span class="rr-tl-dot" aria-hidden="true"></span>
+        <div class="rr-tl-head">
+          <div>
+            <h3 class="rr-tl-role">Business Analyst Intern</h3>
+            <div class="rr-tl-org"><strong>Finlatics</strong> &middot; Remote</div>
+          </div>
+          <span class="rr-tl-date">Jun 2023 - Aug 2023</span>
+        </div>
+        <p class="rr-tl-summary" style="margin-bottom: 0;">Completed applied business analysis and executive dashboarding projects using Microsoft Excel and structured analytics workflows.</p>
+      </article>
     </div>
   </div>
+</section>
 
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">NISM Series VIII – Equity Derivatives</div>
-      <div class="cred-meta">National Institute of Securities Markets &middot; Oct 2026</div>
+<!-- ============================================================
+     SECTION 6: TECHNICAL SKILLS
+     ============================================================ -->
+<section id="skills" class="rr-section rr-section-alt">
+  <div class="rr-container">
+    <div class="rr-section-head rr-reveal">
+      <div>
+        <div class="rr-eyebrow">06 &middot; Technical Stack</div>
+        <h2 class="rr-section-title">Tools Engineered for Impact.</h2>
+      </div>
+      <p class="rr-section-sub">Six focused capability groups across analytics, engineering, BI, AI automation, and quantitative modeling.</p>
     </div>
-    <a class="cred-link" href="https://drive.google.com/file/d/1tJWxtocEHCn4R8_GAM7dGM93x63o0b6r/view?usp=sharing" target="_blank" rel="noopener">
-      Certificate <i class="bi bi-box-arrow-up-right"></i>
-    </a>
-  </div>
 
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">NISM Series – Commodity Derivatives</div>
-      <div class="cred-meta">National Institute of Securities Markets &middot; Oct 2026</div>
-    </div>
-    <a class="cred-link" href="https://drive.google.com/file/d/1Gx66QWw8wZsuKLz1P0TUPnm3QHYpor5R/view?usp=sharing" target="_blank" rel="noopener">
-      Certificate <i class="bi bi-box-arrow-up-right"></i>
-    </a>
-  </div>
+    <div class="rr-skills-grid">
+      <div class="rr-skill-card rr-spotlight rr-reveal">
+        <div class="rr-skill-head">
+          <span class="rr-skill-icon"><i class="bi bi-compass"></i></span>
+          <h3 class="rr-skill-name">Product &amp; Business Analytics</h3>
+        </div>
+        <div class="rr-skill-pills">
+          <span class="rr-pill is-core">Product Analytics</span>
+          <span class="rr-pill is-core">KPI Monitoring</span>
+          <span class="rr-pill">Retention &amp; Cohorts</span>
+          <span class="rr-pill">Forecasting</span>
+          <span class="rr-pill">Root-Cause Analysis</span>
+          <span class="rr-pill">Anomaly Analysis</span>
+          <span class="rr-pill">BRD / FRD / UAT</span>
+          <span class="rr-pill">Stakeholder Mgmt</span>
+          <span class="rr-pill">Agile / JIRA</span>
+        </div>
+      </div>
 
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">LeetCode Knight</div>
-      <div class="cred-meta">1900+ Rating &middot; 500+ Problems Solved &middot; 2024 – Present</div>
-    </div>
-    <a class="cred-link" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">
-      Profile <i class="bi bi-box-arrow-up-right"></i>
-    </a>
-  </div>
+      <div class="rr-skill-card rr-spotlight rr-reveal rr-delay-1">
+        <div class="rr-skill-head">
+          <span class="rr-skill-icon"><i class="bi bi-terminal"></i></span>
+          <h3 class="rr-skill-name">SQL &amp; Programming</h3>
+        </div>
+        <div class="rr-skill-pills">
+          <span class="rr-pill is-core">SQL (CTEs, Window Fns)</span>
+          <span class="rr-pill is-core">Python</span>
+          <span class="rr-pill">Pandas &amp; NumPy</span>
+          <span class="rr-pill">Scikit-learn</span>
+          <span class="rr-pill">Matplotlib / Seaborn</span>
+          <span class="rr-pill">QuantLib</span>
+          <span class="rr-pill">C++</span>
+          <span class="rr-pill">DAX</span>
+          <span class="rr-pill">Power Query M</span>
+        </div>
+      </div>
 
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">Joint Entrance Examination (JEE) Advanced</div>
-      <div class="cred-meta">AIR 9887 (Top 1%) &middot; 2020</div>
-    </div>
-    <a class="cred-link" href="https://drive.google.com/file/d/1QD0SUlksGtKqHfb-ZLNb5pu1exZOp-SR/view?usp=sharing" target="_blank" rel="noopener">
-      Scorecard <i class="bi bi-box-arrow-up-right"></i>
-    </a>
-  </div>
+      <div class="rr-skill-card rr-spotlight rr-reveal rr-delay-2">
+        <div class="rr-skill-head">
+          <span class="rr-skill-icon"><i class="bi bi-bar-chart-line"></i></span>
+          <h3 class="rr-skill-name">Data Visualization &amp; BI</h3>
+        </div>
+        <div class="rr-skill-pills">
+          <span class="rr-pill is-core">Power BI</span>
+          <span class="rr-pill">RLS / OLS Governance</span>
+          <span class="rr-pill">Semantic Models</span>
+          <span class="rr-pill">DirectQuery</span>
+          <span class="rr-pill">Tableau</span>
+          <span class="rr-pill">Looker</span>
+          <span class="rr-pill">Excel (VBA / Macros)</span>
+          <span class="rr-pill">DAX Studio</span>
+          <span class="rr-pill">QlikView</span>
+        </div>
+      </div>
 
-  <div class="cred-item">
-    <div>
-      <div class="cred-title">Regional Mathematics Olympiad (RMO)</div>
-      <div class="cred-meta">6th State Rank &middot; 2017</div>
-    </div>
-  </div>
-</div>
-```
+      <div class="rr-skill-card rr-spotlight rr-reveal">
+        <div class="rr-skill-head">
+          <span class="rr-skill-icon"><i class="bi bi-database"></i></span>
+          <h3 class="rr-skill-name">Data Engineering</h3>
+        </div>
+        <div class="rr-skill-pills">
+          <span class="rr-pill is-core">Snowflake</span>
+          <span class="rr-pill">MS SQL Server</span>
+          <span class="rr-pill">Microsoft Fabric</span>
+          <span class="rr-pill">Airflow</span>
+          <span class="rr-pill">ETL / ELT Pipelines</span>
+          <span class="rr-pill">Data Modeling</span>
+          <span class="rr-pill">NetSuite</span>
+          <span class="rr-pill">SAP</span>
+        </div>
+      </div>
 
-## Technical Skills {.section-heading}
+      <div class="rr-skill-card is-lime rr-spotlight rr-reveal rr-delay-1">
+        <div class="rr-skill-head">
+          <span class="rr-skill-icon"><i class="bi bi-stars"></i></span>
+          <h3 class="rr-skill-name">AI &amp; Automation</h3>
+        </div>
+        <div class="rr-skill-pills">
+          <span class="rr-pill is-core">Generative AI</span>
+          <span class="rr-pill">RAG</span>
+          <span class="rr-pill">MCP</span>
+          <span class="rr-pill">Prompt Engineering</span>
+          <span class="rr-pill">Power Automate</span>
+          <span class="rr-pill">Google Antigravity</span>
+          <span class="rr-pill">Workflow Automation</span>
+        </div>
+      </div>
 
-```{=html}
-<div class="skills-grid">
-  <div class="skill-box">
-    <div class="skill-box-title">Business &amp; Product Analysis</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Stakeholder Communication</span>
-      <span class="skill-pill">Requirement Gathering</span>
-      <span class="skill-pill">BRD</span>
-      <span class="skill-pill">FRD</span>
-      <span class="skill-pill">UAT</span>
-      <span class="skill-pill">Flow Diagrams</span>
-      <span class="skill-pill">Agile</span>
-      <span class="skill-pill">JIRA</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">Data Quality &amp; Analytics</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Data Validation</span>
-      <span class="skill-pill">Data Reconciliation</span>
-      <span class="skill-pill">Data Profiling</span>
-      <span class="skill-pill">Root-Cause Analysis (RCA)</span>
-      <span class="skill-pill">Anomaly Analysis</span>
-      <span class="skill-pill">KPI Monitoring</span>
-      <span class="skill-pill">Statistical Analysis</span>
-      <span class="skill-pill">Forecasting</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">Data Visualization &amp; BI</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Power BI (RLS, OLS, Semantic Models, Power BI Service, DirectQuery)</span>
-      <span class="skill-pill">Power Query</span>
-      <span class="skill-pill">DAX Studio</span>
-      <span class="skill-pill">Excel (Advanced Macros/VBA)</span>
-      <span class="skill-pill">Tableau</span>
-      <span class="skill-pill">Looker</span>
-      <span class="skill-pill">Paginated Reports</span>
-      <span class="skill-pill">NetSuite</span>
-      <span class="skill-pill">SAP</span>
-      <span class="skill-pill">QlikView</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">Programming &amp; Data Processing</div>
-    <div class="skill-pills">
-      <span class="skill-pill">SQL (CTEs, Window Functions)</span>
-      <span class="skill-pill">Python (Pandas, NumPy, Matplotlib, Seaborn, QuantLib)</span>
-      <span class="skill-pill">C++</span>
-      <span class="skill-pill">DAX</span>
-      <span class="skill-pill">Power Query M</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">Data Engineering</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Snowflake</span>
-      <span class="skill-pill">MS SQL Server</span>
-      <span class="skill-pill">Microsoft Fabric</span>
-      <span class="skill-pill">ETL / ELT</span>
-      <span class="skill-pill">Data Pipelines</span>
-      <span class="skill-pill">Airflow</span>
-      <span class="skill-pill">Data Integration</span>
-      <span class="skill-pill">Data Modeling</span>
-    </div>
-  </div>
-
-  <div class="skill-box">
-    <div class="skill-box-title">AI &amp; Automation</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Generative AI</span>
-      <span class="skill-pill">RAG</span>
-      <span class="skill-pill">MCP</span>
-      <span class="skill-pill">Power Automate</span>
-      <span class="skill-pill">AI-assisted Analytics</span>
-      <span class="skill-pill">Workflow Automation</span>
+      <div class="rr-skill-card is-lime rr-spotlight rr-reveal rr-delay-2">
+        <div class="rr-skill-head">
+          <span class="rr-skill-icon"><i class="bi bi-graph-up-arrow"></i></span>
+          <h3 class="rr-skill-name">Quantitative Finance</h3>
+        </div>
+        <div class="rr-skill-pills">
+          <span class="rr-pill is-core">Stochastic Calculus</span>
+          <span class="rr-pill">Derivative Pricing</span>
+          <span class="rr-pill">Monte Carlo</span>
+          <span class="rr-pill">Heston &amp; Merton</span>
+          <span class="rr-pill">Binomial / Trinomial Trees</span>
+          <span class="rr-pill">Credit Risk</span>
+          <span class="rr-pill">Alpha Generation</span>
+          <span class="rr-pill">ARMA / GARCH</span>
+        </div>
+      </div>
     </div>
   </div>
+</section>
 
-  <div class="skill-box skill-box-wide">
-    <div class="skill-box-title">Quantitative Finance &amp; Relevant Coursework</div>
-    <div class="skill-pills">
-      <span class="skill-pill">Stochastic Calculus</span>
-      <span class="skill-pill">Derivative Pricing</span>
-      <span class="skill-pill">Monte Carlo Simulations</span>
-      <span class="skill-pill">Heston Model</span>
-      <span class="skill-pill">Merton Jump-Diffusion</span>
-      <span class="skill-pill">Binomial / Trinomial Trees</span>
-      <span class="skill-pill">Credit Risk Analysis</span>
-      <span class="skill-pill">Systematic Trading</span>
-      <span class="skill-pill">Alpha Generation</span>
-      <span class="skill-pill">Portfolio Returns</span>
-      <span class="skill-pill">Financial Econometrics (ARMA, GARCH, Cointegration)</span>
+<!-- ============================================================
+     SECTION 7: EDUCATION & ACHIEVEMENTS
+     ============================================================ -->
+<section id="education" class="rr-section">
+  <div class="rr-container">
+    <div class="rr-section-head rr-reveal">
+      <div>
+        <div class="rr-eyebrow">07 &middot; Credentials &amp; Honors</div>
+        <h2 class="rr-section-title">Foundations &amp; Verified Milestones.</h2>
+      </div>
+    </div>
+
+    <div class="rr-edu-grid">
+      <div class="rr-edu-card is-hero-edu rr-spotlight rr-reveal">
+        <div>
+          <div class="rr-edu-type">Education &middot; Undergraduate</div>
+          <h3 class="rr-edu-title">IIT Bhubaneswar</h3>
+          <p class="rr-edu-meta">B.Tech, Mechanical Engineering &middot; CGPA 8.21/10.0<br/>Probability &amp; Statistics, Operations Research, Financial Management, Quality Control.</p>
+        </div>
+        <div class="rr-edu-foot">
+          <span>2020 - 2024</span>
+          <a class="rr-edu-link" href="https://drive.google.com/file/d/1pRZtEDtsmB-AyGzh258V8dD2i6kf2aa5/view?usp=sharing" target="_blank" rel="noopener">Verify Degree <i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
+
+      <div class="rr-edu-card rr-spotlight rr-reveal rr-delay-1">
+        <div>
+          <div class="rr-edu-type">Certification &middot; Quant</div>
+          <h3 class="rr-edu-title">WorldQuant University</h3>
+          <p class="rr-edu-meta">Foundation of Financial Engineering (91%) &middot; Machine Learning for Finance &middot; Derivatives Pricing &amp; Stochastic Modeling.</p>
+        </div>
+        <div class="rr-edu-foot">
+          <span>2025 - 2026</span>
+          <a class="rr-edu-link" href="https://www.credly.com/badges/6dc63580-7b68-4de7-a74b-e89e879a9244" target="_blank" rel="noopener">Credly Badge <i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
+
+      <div class="rr-edu-card rr-spotlight rr-reveal rr-delay-2">
+        <div>
+          <div class="rr-edu-type">Algorithmic Problem Solving</div>
+          <h3 class="rr-edu-title">LeetCode Knight</h3>
+          <p class="rr-edu-meta">1900+ contest rating with 500+ algorithmic problems solved across dynamic programming, graphs, and data structures.</p>
+        </div>
+        <div class="rr-edu-foot">
+          <span>2024 - Present</span>
+          <a class="rr-edu-link" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">View Profile <i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
+
+      <div class="rr-edu-card rr-spotlight rr-reveal">
+        <div>
+          <div class="rr-edu-type">National Exam</div>
+          <h3 class="rr-edu-title">JEE Advanced</h3>
+          <p class="rr-edu-meta">All India Rank 9887 (Top 1%) among engineering aspirants nationwide.</p>
+        </div>
+        <div class="rr-edu-foot">
+          <span>2020</span>
+          <a class="rr-edu-link" href="https://drive.google.com/file/d/1QD0SUlksGtKqHfb-ZLNb5pu1exZOp-SR/view?usp=sharing" target="_blank" rel="noopener">Scorecard <i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
+
+      <div class="rr-edu-card rr-spotlight rr-reveal rr-delay-1">
+        <div>
+          <div class="rr-edu-type">Mathematics Honor</div>
+          <h3 class="rr-edu-title">RMO State Rank 6</h3>
+          <p class="rr-edu-meta">Regional Mathematics Olympiad Scholar (HBCSE / NBHM, Dept. of Atomic Energy, Govt. of India).</p>
+        </div>
+        <div class="rr-edu-foot">
+          <span>2017</span>
+          <span>6th State Rank</span>
+        </div>
+      </div>
+
+      <div class="rr-edu-card rr-spotlight rr-reveal rr-delay-2">
+        <div>
+          <div class="rr-edu-type">Market Certifications</div>
+          <h3 class="rr-edu-title">NISM Series VIII &amp; XVI</h3>
+          <p class="rr-edu-meta">Equity Derivatives &amp; Commodity Derivatives certifications issued by NISM (Oct 2026).</p>
+        </div>
+        <div class="rr-edu-foot">
+          <a class="rr-edu-link" href="https://drive.google.com/file/d/1tJWxtocEHCn4R8_GAM7dGM93x63o0b6r/view?usp=sharing" target="_blank" rel="noopener">Equity <i class="bi bi-box-arrow-up-right"></i></a>
+          <a class="rr-edu-link" href="https://drive.google.com/file/d/1Gx66QWw8wZsuKLz1P0TUPnm3QHYpor5R/view?usp=sharing" target="_blank" rel="noopener">Commodity <i class="bi bi-box-arrow-up-right"></i></a>
+        </div>
+      </div>
     </div>
   </div>
-</div>
-```
+</section>
 
-## Connect & Socials {.section-heading}
-
-```{=html}
-<div class="socials-grid">
-  <a class="social-card" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener">
-    <span class="social-icon"><i class="bi bi-envelope"></i></span>
-    <div>
-      <div class="social-name">Email</div>
-      <div class="social-handle">roheetraaz@gmail.com</div>
+<!-- ============================================================
+     SECTION 8: CONTACT
+     ============================================================ -->
+<section id="contact" class="rr-section" style="padding-top: 2rem;">
+  <div class="rr-container">
+    <div class="rr-contact-box rr-reveal">
+      <div class="rr-eyebrow" style="justify-content: center;">08 &middot; Get in Touch</div>
+      <h2 class="rr-contact-title">Have an interesting problem? <span>Let's solve it.</span></h2>
+      <p class="rr-contact-sub">Available immediately for Product Analytics, Business Analytics, BI, Quantitative/Risk, and AI-assisted Analytics roles - India or Worldwide Remote.</p>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.85rem;">
+        <a class="rr-btn rr-btn-primary" href="mailto:roheetraaz@gmail.com" target="_blank" rel="noopener">
+          <i class="bi bi-envelope"></i> roheetraaz@gmail.com
+        </a>
+        <a class="rr-btn rr-btn-ghost" href="assets/Rohit_Raj_Resume.pdf" target="_blank" rel="noopener">
+          <i class="bi bi-file-earmark-pdf"></i> Download Resume
+        </a>
+      </div>
+      <div class="rr-contact-links">
+        <a class="rr-chip-link" href="https://linkedin.com/in/roheetraaz" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+        <a class="rr-chip-link" href="https://github.com/roheetraaz" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+        <a class="rr-chip-link" href="https://wa.me/919060503337" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> +91-9060503337</a>
+        <a class="rr-chip-link" href="https://instagram.com/roheetraaz" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> @roheetraaz</a>
+        <a class="rr-chip-link" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener"><i class="bi bi-code-slash"></i> LeetCode</a>
+      </div>
     </div>
-  </a>
-
-  <a class="social-card" href="https://wa.me/919060503337" target="_blank" rel="noopener">
-    <span class="social-icon social-icon-whatsapp"><i class="bi bi-whatsapp"></i></span>
-    <div>
-      <div class="social-name">WhatsApp</div>
-      <div class="social-handle">+91-9060503337</div>
-    </div>
-  </a>
-
-  <a class="social-card" href="https://instagram.com/roheetraaz" target="_blank" rel="noopener">
-    <span class="social-icon social-icon-insta"><i class="bi bi-instagram"></i></span>
-    <div>
-      <div class="social-name">Instagram</div>
-      <div class="social-handle">@roheetraaz</div>
-    </div>
-  </a>
-
-  <a class="social-card" href="https://linkedin.com/in/roheetraaz" target="_blank" rel="noopener">
-    <span class="social-icon"><i class="bi bi-linkedin"></i></span>
-    <div>
-      <div class="social-name">LinkedIn</div>
-      <div class="social-handle">in/roheetraaz</div>
-    </div>
-  </a>
-
-  <a class="social-card" href="https://github.com/roheetraaz" target="_blank" rel="noopener">
-    <span class="social-icon"><i class="bi bi-github"></i></span>
-    <div>
-      <div class="social-name">GitHub</div>
-      <div class="social-handle">@roheetraaz</div>
-    </div>
-  </a>
-
-  <a class="social-card" href="https://leetcode.com/u/roheetraaz/" target="_blank" rel="noopener">
-    <span class="social-icon"><i class="bi bi-code-slash"></i></span>
-    <div>
-      <div class="social-name">LeetCode</div>
-      <div class="social-handle">Knight · 1900+ Rating</div>
-    </div>
-  </a>
-</div>
+  </div>
+</section>
 ```

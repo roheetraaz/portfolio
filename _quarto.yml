@@ -4,6 +4,7 @@ project:
   resources:
     - ".nojekyll"
     - "CNAME"
+    - "assets/og-preview.png"
   render:
     - "*.qmd"
     - "product/*.qmd"
@@ -16,51 +17,34 @@ project:
 website:
   title: "Rohit Raj"
   site-url: https://rohitraj.site
-  description: "Rohit Raj — Product Analytics, Business Analytics & Quantitative Finance Portfolio"
+  description: "Rohit Raj — Turning Data Into Decisions. Product Analytics, Business Analytics & Quantitative Finance."
   navbar:
-    background: primary
+    pinned: true
     search: false
     left:
       - text: "Home"
-        href: index.qmd
-      - text: "Product"
-        href: product/index.qmd
-      - text: "Business Analytics"
-        href: analytics/index.qmd
-      - text: "Quant"
-        href: quant/index.qmd
+        href: index.qmd#home
+      - text: "About"
+        href: index.qmd#about
+      - text: "Expertise"
+        href: index.qmd#expertise
+      - text: "Projects"
+        href: index.qmd#projects
+      - text: "Experience"
+        href: index.qmd#experience
+      - text: "Skills"
+        href: index.qmd#skills
+      - text: "Contact"
+        href: index.qmd#contact
     right:
-      - icon: github
-        href: https://github.com/roheetraaz
+      - text: "Resume"
+        href: assets/Rohit_Raj_Resume.pdf
         target: _blank
-        aria-label: GitHub
-      - icon: linkedin
-        href: https://linkedin.com/in/roheetraaz
-        target: _blank
-        aria-label: LinkedIn
-      - icon: instagram
-        href: https://instagram.com/roheetraaz
-        target: _blank
-        aria-label: Instagram
-      - icon: whatsapp
-        href: https://wa.me/919060503337
-        target: _blank
-        aria-label: WhatsApp
-      - icon: envelope
-        href: mailto:roheetraaz@gmail.com
-        target: _blank
-        aria-label: Email
   page-footer:
     left: "© 2026 Rohit Raj · rohitraj.site"
     right:
       - text: "Email"
         href: mailto:roheetraaz@gmail.com
-        target: _blank
-      - text: "WhatsApp"
-        href: https://wa.me/919060503337
-        target: _blank
-      - text: "Instagram"
-        href: https://instagram.com/roheetraaz
         target: _blank
       - text: "LinkedIn"
         href: https://linkedin.com/in/roheetraaz
@@ -68,22 +52,28 @@ website:
       - text: "GitHub"
         href: https://github.com/roheetraaz
         target: _blank
+      - text: "WhatsApp"
+        href: https://wa.me/919060503337
+        target: _blank
+      - text: "Instagram"
+        href: https://instagram.com/roheetraaz
+        target: _blank
       - text: "LeetCode"
         href: https://leetcode.com/u/roheetraaz/
         target: _blank
-      - text: "Resume PDF"
-        href: assets/Rohit_Raj_Resume.pdf
+      - text: "Quant CV"
+        href: assets/Rohit_Raj_Quant_Resume.pdf
         target: _blank
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: darkly
+    theme: darkly
     css: styles.css
     page-layout: full
     code-fold: true
-    toc: true
+    toc: false
     smooth-scroll: true
     link-external-newwindow: true
     link-external-icon: false
+    include-in-header: includes/head.html
+    include-after-body: includes/scripts.html

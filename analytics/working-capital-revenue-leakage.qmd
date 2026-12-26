@@ -4,21 +4,53 @@ date: "2026-03-01"
 date-format: "MMM YYYY"
 description: "Salesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated Snowflake/Airflow pipelines (80% effort cut)."
 categories: [Working Capital, DSO & CEI, Snowflake, Airflow, Power BI, Forecasting]
+toc: true
 ---
 
+```{=html}
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">$1M / mo</div>
+    <div class="rr-case-kpi-lbl">Return-Loss Reduction</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">+30% CEI</div>
+    <div class="rr-case-kpi-lbl">Collection Effectiveness Lift</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">3&times; / 80%</div>
+    <div class="rr-case-kpi-lbl">Faster BI / Less Manual Work</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">+10pp</div>
+    <div class="rr-case-kpi-lbl">Forecast Accuracy Lift</div>
+  </div>
+</div>
+```
+
+## Problem & Business Context
+
+Leadership faced four intertwined bottlenecks: high return-driven operational losses, slow overdue AR follow-up, fragmented ERP/CRM reporting requiring manual effort, and forecast variance across shifting macro conditions.
+
+## Approach & Execution
+
+- **Returns & SKU Rationalization:** Audited **100K+ returned and discounted orders** to pinpoint high-return categories and inform targeted SKU discontinuations.
+- **Working Capital Analytics:** Integrated **Salesforce CRM** and financial data into an Accounts Receivable dashboard tracking **DSO** and **CEI**.
+- **BI Scale & Governance:** Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with **RLS & OLS** across 4+ tiers for **250+ enterprise users**.
+- **Pipeline Automation & Macro Forecasting:** Automated SQL/Snowflake pipelines integrating **NetSuite** via **Airflow**, and built revenue forecasts incorporating **US Labor Data, CPI, and GDP**.
+
+## Tools
+
+`Snowflake` · `Airflow` · `SQL` · `NetSuite` · `Salesforce CRM` · `Power BI (RLS/OLS, DirectQuery)`
+
+## Measured Impact
+
+- **$1M/month** reduction in returns
+- **+30%** Collection Effectiveness Index (CEI)
+- **3&times;** faster dashboard refresh/load across **250+ users**
+- **80%** reduction in recurring manual analysis effort
+- **+10 percentage points** improvement in revenue projection accuracy
+
 ::: {.stub-banner}
-**Case Study Stub — Full notebook & visuals coming soon:** Add sanitized SQL/Snowflake pipeline snippets, aging waterfalls, and Power BI optimization benchmarks.
+**Notebook Coming Soon:** Sanitized SQL pipeline architecture, aging waterfall, and BI composite-model benchmark visuals coming soon.
 :::
-
-## Business Context
-
-Synthesizes four core enterprise analytics workstreams:
-- **Working Capital (DSO, CEI)**: Integrated Salesforce CRM and financial AR data to prioritize overdue follow-ups and lift **CEI by 30%**.
-- **Returns & SKU Rationalization**: Audited **100K+ returned and discounted orders**, supporting targeted SKU discontinuations and a **$1M monthly reduction in returns**.
-- **BI Scale & Governance**: Composite Power BI models (**3x faster refresh/load**) with **RLS & OLS** across 4+ tiers for **250+ enterprise users**.
-- **Automation & Forecasting**: Automated SQL/Snowflake/Airflow/NetSuite pipelines (**80% less manual effort**) and macro-driven forecasting (US Labor Data, CPI, GDP; **+10pp accuracy**).
-
-## Planned Outputs
-
-- AR aging waterfall and CEI progression chart.
-- Pareto chart of return-driven loss by product category & pipeline architecture diagram.

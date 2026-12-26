@@ -4,23 +4,44 @@ date: "2026-05-01"
 date-format: "MMM YYYY"
 description: "Dynamic price sensitivity modeling across 1,000+ SKUs quantifying YoY revenue & gross margin trade-offs and cutting decision turnaround by 50%."
 categories: [Pricing Analytics, Elasticity, SQL, Python, Power BI]
+toc: true
 ---
 
-::: {.stub-banner}
-**Case Study Stub — Full notebook & visuals coming soon:** Add sanitized elasticity regression code, regional scenarios, and margin waterfall visuals.
-:::
+```{=html}
+<div class="rr-case-kpis">
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">1,000+</div>
+    <div class="rr-case-kpi-lbl">SKUs Modeled</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">50%</div>
+    <div class="rr-case-kpi-lbl">Decision Turnaround Reduced</div>
+  </div>
+  <div class="rr-case-kpi">
+    <div class="rr-case-kpi-val">Gross Margin</div>
+    <div class="rr-case-kpi-lbl">Protected Across Regions</div>
+  </div>
+</div>
+```
 
-## Business Context
+## Problem & Business Context
 
-Modeled on a dynamic price sensitivity framework covering **1,000+ SKUs** to evaluate year-over-year price changes across regions—**accelerating strategic pricing decisions by 50%** while safeguarding gross margins.
+Commercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices.
 
 ## Analytical Approach
 
-- **Data Preparation**: Aggregate historical SKU-level unit sales, net realized price, COGS, and promotional flags by region and channel.
-- **Elasticity Estimation**: Fit log-log / hierarchical price elasticity models controlling for seasonality and category mix.
-- **Scenario Simulation**: Quantify expected revenue, unit volume, and gross margin dollar impact across candidate price corridors.
+- **Data Preparation:** Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.
+- **Price Sensitivity Modeling:** Built a dynamic sensitivity model across **1,000+ SKUs** separating inelastic margin drivers from elastic volume-sensitive lines.
+- **Scenario Simulation:** Quantified revenue and margin impact across candidate price corridors for stakeholder review.
 
-## Planned Outputs
+## Tools
 
-- Regional elasticity heatmap & SKU quadrant segmentation (inelastic margin enhancers vs. elastic volume drivers).
-- Executive sensitivity table comparing baseline vs. recommended price adjustments.
+`SQL` · `Python (Pandas)` · `DAX` · `Power BI` · `Excel (VBA)`
+
+## Measured Impact
+
+Reduced strategic pricing decision turnaround time by **50%** while safeguarding gross margins across regions.
+
+::: {.stub-banner}
+**Notebook Coming Soon:** Sanitized elasticity regression notebook and regional price-corridor chart coming soon.
+:::

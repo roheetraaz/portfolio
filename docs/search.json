@@ -60,77 +60,84 @@
     "href": "product/product-teardown-metric-tree.html",
     "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
     "section": "",
-    "text": "Case Study Stub — Full notebook & visuals coming soon: Replace placeholders with driver-tree diagrams, SKU-level simulations, and sanitized launch readouts."
+    "text": "50+ SKUs\n    New Launches Evaluated\n  \n  \n    12%\n    Projected Cannibalization Risk\n  \n  \n    +20%\n    Inventory Planning Improvement"
   },
   {
-    "objectID": "product/product-teardown-metric-tree.html#product-context",
-    "href": "product/product-teardown-metric-tree.html#product-context",
+    "objectID": "product/product-teardown-metric-tree.html#problem-business-context",
+    "href": "product/product-teardown-metric-tree.html#problem-business-context",
     "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
-    "section": "Product Context",
-    "text": "Product Context\nNew launches drive growth only when incremental demand outweighs substitution. This framework mirrors launch-planning analytics across 50+ new SKUs evaluating a projected 12% cannibalization risk and improving inventory planning by 20%."
+    "section": "Problem & Business Context",
+    "text": "Problem & Business Context\nNew SKU launches create growth only when incremental demand outweighs substitution of existing hero products. Without cannibalization modeling, teams risk over-forecasting net demand and misallocating working capital to inventory."
   },
   {
-    "objectID": "product/product-teardown-metric-tree.html#north-star-driver-tree",
-    "href": "product/product-teardown-metric-tree.html#north-star-driver-tree",
+    "objectID": "product/product-teardown-metric-tree.html#analytical-approach-metric-tree",
+    "href": "product/product-teardown-metric-tree.html#analytical-approach-metric-tree",
     "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
-    "section": "North Star & Driver Tree",
-    "text": "North Star & Driver Tree\n\nNorth Star Metric: Incremental Net Gross Margin Dollar per Launch Window.\nKey Drivers: Reach / Distribution → Trial Conversion → Repeat Rate → Basket Expansion − Cannibalization Rate − Return Rate.\nGuardrails: Stockout rate, excess inventory holding cost, and baseline hero-SKU velocity."
+    "section": "Analytical Approach & Metric Tree",
+    "text": "Analytical Approach & Metric Tree\n\nNorth Star Metric: Incremental Net Gross Margin Dollar per Launch Window.\nDriver Tree: Distribution Reach -&gt; Trial Conversion -&gt; Repeat Rate -&gt; Basket Expansion - Cannibalization Rate - Return Rate.\nGuardrails: Hero-SKU baseline velocity, stockout risk, and excess holding cost."
   },
   {
-    "objectID": "product/product-teardown-metric-tree.html#planned-outputs",
-    "href": "product/product-teardown-metric-tree.html#planned-outputs",
+    "objectID": "product/product-teardown-metric-tree.html#tools",
+    "href": "product/product-teardown-metric-tree.html#tools",
     "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
-    "section": "Planned Outputs",
-    "text": "Planned Outputs\n\nVisual metric tree mapping leading KPIs to net incremental revenue.\nLaunch-curve comparison across analogues (high-cannibalization vs. net-new demand SKUs)."
+    "section": "Tools",
+    "text": "Tools\nSQL · Python · Metric Trees · Demand Forecasting · Power BI"
   },
   {
-    "objectID": "product/ab-experimentation-funnel.html",
-    "href": "product/ab-experimentation-funnel.html",
-    "title": "Customer Retention & Dormant Account Re-engagement",
+    "objectID": "product/product-teardown-metric-tree.html#measured-impact",
+    "href": "product/product-teardown-metric-tree.html#measured-impact",
+    "title": "New-SKU Launch Planning, Cannibalization & Metric Tree",
+    "section": "Measured Impact",
+    "text": "Measured Impact\nEvaluated projected 12% cannibalization risk across 50+ new SKUs and improved inventory planning by 20%.\n\nNotebook Coming Soon: Sanitized launch-curve analogues and interactive metric-tree diagram will be published here next."
+  },
+  {
+    "objectID": "product/index.html",
+    "href": "product/index.html",
+    "title": "Product Analytics",
     "section": "",
-    "text": "Case Study Stub — Full notebook & visuals coming soon: Add sanitized cohort charts, SQL queries, and A/B test readouts here when ready."
+    "text": "AI-Powered E-commerce Brand Launch | Karla Jewels\n\n\n\nAI & Launch\n\nShopify\n\nGoogle Antigravity\n\nGenerative AI\n\nPrompt Engineering\n\n\n\nEnd-to-end Shopify jewellery storefront, 70 structured SKUs, and AI-generated promotional videos shipped in 5 days using Google Antigravity.\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\nCustomer Retention & Dormant Account Re-engagement\n\n\n\nProduct Analytics\n\nRetention\n\nCohort Analysis\n\nSQL\n\nPython\n\n\n\nPurchase-frequency & cohort analysis identifying 12+ month inactive buyers to power targeted retention campaigns (20% dormant re-engagement).\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\nNew-SKU Launch Planning, Cannibalization & Metric Tree\n\n\n\nProduct Strategy\n\nMetric Trees\n\nLaunch Analytics\n\nCannibalization\n\nForecasting\n\n\n\nDemand & launch-planning analytics across 50+ new SKUs evaluating 12% cannibalization risk, North Star driver trees, and 20% inventory planning lift.\n\n\n\nApr 1, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "product/ab-experimentation-funnel.html#product-context",
-    "href": "product/ab-experimentation-funnel.html#product-context",
-    "title": "Customer Retention & Dormant Account Re-engagement",
-    "section": "Product Context",
-    "text": "Product Context\nRetaining existing buyers costs far less than net-new acquisition. This case study builds on transaction and purchase-frequency analysis across dormant accounts (inactive 12+ months) that supported targeted re-engagement campaigns and re-engaged 20% of dormant accounts."
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Rohit Raj",
+    "section": "",
+    "text": "Open to immediate roles · India & Remote\n        \n        Rohit Raj\n        Turning Data Into Decisions.\n        \n          Working across Product Analytics, Business Analytics, and Quantitative Finance. IIT Bhubaneswar graduate helping teams unlock retention, margin, forecasting accuracy, and systematic insight from complex data.\n        \n        \n          \n            Explore My Work \n          \n          \n             Download Resume\n          \n        \n        \n           LinkedIn\n           GitHub\n           Email\n           WhatsApp\n           Instagram\n           Quant CV\n        \n      \n\n      \n        \n          Verified Snapshot\n          rohitraj.site\n        \n        \n          \n            Monthly Return Reduction\n            $1M / mo\n          \n          \n            Collection Effectiveness (CEI)\n            +30%\n          \n          \n            Dormant Accounts Re-engaged\n            20%\n          \n          \n            WorldQuant Alpha Challenge\n            Top 1%\n          \n          \n            Career Progression\n            Promoted in 1 Yr\n          \n        \n        \n          \n            \n              \n              \n            \n          \n          \n          \n          \n          \n          \n          IMPACT TRAJECTORY · ILLUSTRATIVE\n        \n      \n    \n  \n\n\n\n\n  \n    \n      \n        01 · Proof of Impact\n        Outcomes Measured in Revenue, Retention & Rank.\n      \n      Every number below comes directly from delivered consulting work at Accordion and global quantitative competition results.\n    \n\n    \n      \n        01Product\n        20%\n        Dormant Accounts Re-engaged\n        Identified 12+ month inactive buyers via purchase-frequency analysis to power targeted win-back campaigns.\n      \n\n      \n        02Operations\n        $1M/mo\n        Return-Loss Reduction\n        Audited 100K+ returned and discounted orders to guide targeted SKU discontinuations and protect margins.\n      \n\n      \n        03Working Capital\n        +30%\n        Collection Effectiveness Index\n        Integrated Salesforce CRM and AR data (DSO, CEI) to sharpen overdue follow-up prioritization.\n      \n\n      \n        04Quant Research\n        Top 1%\n        WorldQuant Alpha Challenge\n        Ranked Top 300 of 33,000 participants globally while building 10+ systematic statistical alphas.\n      \n    \n  \n\n\n\n\n  \n    \n      \n        02 · About\n        Analytical rigor meets commercial execution.\n        \n          I am an IIT Bhubaneswar graduate with 2.3 years at Accordion, promoted from Data Analyst II to Associate I within my first year (top 10% of cohort). I specialize in translating messy product, financial, and operational data into clear decisions leaders can ship.\n        \n        \n          Alongside commercial analytics, I research stochastic volatility, regime models, and ML for finance (WorldQuant Brain Top 1% & WorldQuant University), and build fast AI-assisted digital products end-to-end.\n        \n      \n\n      \n        \n          \n          \n            Decision Velocity\n            50% faster pricing decisions · 80% less manual reporting via automated SQL, Snowflake & Airflow pipelines.\n          \n        \n        \n          \n          \n            Enterprise Scale & Governance\n            3× faster Power BI composite models with RLS/OLS protecting 15+ metrics for 250+ enterprise users.\n          \n        \n        \n          \n          \n            Modern AI & Quantitative Edge\n            GenAI workflows, RAG, prompt engineering, stochastic calculus, Monte Carlo simulation & ML for finance.\n          \n        \n      \n    \n  \n\n\n\n\n  \n    \n      \n        03 · Areas of Expertise\n        Three Disciplines. One Decision Engine.\n      \n      Prioritized from product growth to commercial P&L optimization to quantitative research.\n    \n\n    \n      \n      \n        \n          \n            \n              COHORT & LAUNCH FLOW\n              \n              \n              \n              \n              \n              \n              \n              \n            \n          \n          01 · Primary Focus\n          Product Analytics\n          Turning user and buyer behavior into retention gains, cleaner launches, metric trees, and self-serve decision systems adopted by 250+ users.\n          \n            Retention\n            Cohort Analysis\n            Cannibalization\n            Metric Trees\n            A/B Testing\n          \n        \n        Explore Product Projects \n      \n\n      \n      \n        \n          \n            \n              PRICE-MARGIN CORRIDOR\n              \n              \n              \n              \n              \n              \n              \n            \n          \n          02 · Core Strength\n          Business Analytics\n          Pricing elasticity across 1,000+ SKUs, working capital KPIs (DSO/CEI), returns audits, macro forecasting, and automated Snowflake/Airflow pipelines.\n          \n            Pricing\n            DSO / CEI\n            Forecasting\n            Power BI\n            Snowflake\n          \n        \n        Explore Analytics Projects \n      \n\n      \n      \n        \n          \n            \n              REGIME & MONTE CARLO PATHS\n              \n              \n              \n              \n              \n            \n          \n          03 · Research & Markets\n          Quantitative Finance\n          Volatility regime models (HMM), stochastic pricing (Heston, Bates, Merton), CIR interest-rate simulation, delta hedging, and alpha research.\n          \n            HMM\n            Heston / Bates\n            Monte Carlo\n            CIR\n            Alphas\n          \n        \n        Explore Quant Projects \n      \n    \n  \n\n\n\n\n  \n    \n      \n        04 · Selected Work\n        Case Studies & Applied Builds.\n      \n      Structured around problem, business context, approach, tools, and verified impact. Full notebooks live inside each section.\n    \n\n    \n      All (6)\n      Product\n      Business\n      Quant\n      AI & Launch\n    \n\n    \n      \n      \n        \n          \n            Product Analytics\n            20% Re-engaged\n          \n          Customer Retention & Dormant Account Re-engagement\n          \n            Problem: Active buyers were slipping into inactivity without proactive win-back targeting.\n            Approach: Modeled inter-purchase frequency distributions to isolate 12+ month dormant accounts and prioritize outreach cohorts.\n          \n          \n            \n              20%\n              Dormant Accounts Re-engaged\n            \n            \n              12+ mo\n              Inactivity Window Modeled\n            \n          \n        \n        \n          SQLPythonCohortsRetention\n          Read Case Study \n        \n      \n\n      \n      \n        \n          \n            Product Strategy\n            +20% Planning\n          \n          New-SKU Launch Planning & Cannibalization Model\n          \n            Problem: New product launches risked pulling demand from hero SKUs and misallocating inventory.\n            Approach: Built demand & launch analytics with driver-tree tracking across incremental margin, trial, and substitution risk.\n          \n          \n            \n              50+ SKUs\n              Launches Evaluated\n            \n            \n              12%\n              Projected Cannibalization Risk\n            \n          \n        \n        \n          Metric TreesForecastingSQLPower BI\n          Read Case Study \n        \n      \n\n      \n      \n        \n          \n            Business Analytics\n            50% Faster\n          \n          Pricing Elasticity & Margin Optimization\n          \n            Problem: Regional YoY price adjustments lacked a fast way to quantify revenue and gross-margin trade-offs.\n            Approach: Engineered a dynamic price-sensitivity model across regions to simulate price corridors before rollout.\n          \n          \n            \n              1,000+\n              SKUs Covered\n            \n            \n              50%\n              Decision Turnaround Cut\n            \n          \n        \n        \n          PythonSQLDAXPower BI\n          Read Case Study \n        \n      \n\n      \n      \n        \n          \n            BI & Operations\n            $1M/mo Saved\n          \n          Working Capital, Returns Audit & BI Scale\n          \n            Problem: High return losses, slow overdue collections, and manual ERP/CRM reporting bottlenecked leadership decisions.\n            Approach: Integrated Salesforce, NetSuite, and Snowflake/Airflow pipelines into RLS/OLS-governed Power BI composite models.\n          \n          \n            \n              +30% CEI\n              Collections Effectiveness\n            \n            \n              80%\n              Manual Effort Reduced\n            \n          \n        \n        \n          SnowflakeAirflowNetSuiteRLS/OLS\n          Read Case Study \n        \n      \n\n      \n      \n        \n          \n            Quantitative Finance\n            Nov 2026\n          \n          Regime-Based Multi-Asset Portfolio Allocation\n          \n            Problem: Static equity/bond weights struggle across abrupt volatility regime shifts.\n            Approach: Fit Markov Chains & HMMs on VIX (selected via log-likelihood, AIC, BIC) to drive a 1-day lagged TLT/GLD/SPY rotation strategy.\n          \n          \n            \n              TLT/GLD/SPY\n              Multi-Asset Rotation Universe\n            \n            \n              1-Day Lag\n              Zero Look-Ahead Backtest\n            \n          \n        \n        \n          PythonHMMMarkov ChainsBacktesting\n          Read Case Study \n        \n      \n\n      \n      \n        \n          \n            AI & Launch\n            5-Day Launch\n          \n          AI-Powered E-commerce Brand Launch | Karla Jewels\n          \n            Problem: Taking a jewellery brand from concept to a live, quality-checked storefront typically takes weeks.\n            Approach: Built a full Shopify store, organized 70 SKUs, generated AI promo videos, and manually QA-verified every asset using Google Antigravity.\n          \n          \n            \n              5 Days\n              Concept to Live Storefront\n            \n            \n              70 SKUs\n              Catalog Structured & Launched\n            \n          \n        \n        \n          ShopifyAntigravityGenAIAI Video\n          View Case Study \n        \n      \n    \n\n    \n      \n        Also view Stochastic Derivatives (Heston/Bates/CIR) & Lattice Hedging \n      \n    \n  \n\n\n\n\n  \n    \n      \n        05 · Career Journey\n        Fast-Track Progression & Research.\n      \n      Click any role below to expand detailed deliverables and impact metrics.\n    \n\n    \n      \n      \n        \n        \n          \n            Associate I - Analytics & Business Intelligence\n            \n              Accordion · Hyderabad, India\n              Promoted in 1 Yr · Top 10%\n            \n          \n          Jul 2025 - Aug 2026\n        \n        Led commercial pricing, customer retention, SKU launch planning, and enterprise BI governance engagements.\n        \n          $1M/mo Return Cut\n          20% Re-engaged\n          50% Faster Pricing\n          3× BI Speed\n          250+ Users\n        \n        \n          Hide impact details \n        \n        \n          \n            Retention Analytics: Flagged 12+ month inactive buyers via purchase-frequency analysis, supporting campaigns that re-engaged 20% of dormant accounts.\n            Launch & Cannibalization: Built demand analytics across 50+ new SKUs, estimating 12% cannibalization risk and lifting inventory planning by 20%.\n            Returns & SKU Rationalization: Audited 100K+ returned and discounted orders, driving discontinuations tied to a $1M monthly reduction in returns.\n            Pricing Sensitivity: Engineered a dynamic model across 1,000+ SKUs to evaluate regional YoY price changes, cutting turnaround time by 50%.\n            BI Performance & Governance: Built Power BI composite models (3× faster refresh/load) with RLS & OLS across 4+ tiers for 250+ enterprise users.\n          \n        \n      \n\n      \n      \n        \n        \n          \n            Data Analyst II\n            Accordion · Hyderabad, India\n          \n          May 2024 - Jun 2025\n        \n        Owned working-capital analytics, automated Snowflake/Airflow pipelines, and macroeconomic revenue forecasting.\n        \n          +30% CEI\n          80% Less Manual Effort\n          +10pp Forecast Accuracy\n        \n        \n          View impact details \n        \n        \n          \n            Working Capital (DSO, CEI): Integrated Salesforce CRM and financial data into an AR dashboard prioritizing overdue accounts, raising CEI by 30%.\n            Data Pipeline Automation: Built automated SQL, Snowflake, and Airflow pipelines integrating NetSuite, reducing recurring manual analysis effort by 80%.\n            Macro Forecasting: Incorporated US Labor Data, CPI, and GDP with historical business drivers to improve revenue projection accuracy by 10 percentage points.\n          \n        \n      \n\n      \n      \n        \n        \n          \n            Quant Research Consultant\n            WorldQuant Brain · Remote\n          \n          Dec 2023 - Jun 2024\n        \n        Built statistical alpha expressions and competed globally in the WorldQuant World Alpha Challenge.\n        \n          Top 1% Global\n          Top 300 / 33,000\n          10+ Alphas\n        \n        \n          View impact details \n        \n        \n          \n            Developed 10+ quantitative alphas applying statistical analysis, signal research, and systematic backtesting.\n            Achieved a Top 1% global ranking (Top 300) among 33,000 participants in the WorldQuant World Alpha Challenge.\n          \n        \n      \n\n      \n      \n        \n        \n          \n            Business Analyst Intern\n            Finlatics · Remote\n          \n          Jun 2023 - Aug 2023\n        \n        Completed applied business analysis and executive dashboarding projects using Microsoft Excel and structured analytics workflows.\n      \n    \n  \n\n\n\n\n  \n    \n      \n        06 · Technical Stack\n        Tools Engineered for Impact.\n      \n      Six focused capability groups across analytics, engineering, BI, AI automation, and quantitative modeling.\n    \n\n    \n      \n        \n          \n          Product & Business Analytics\n        \n        \n          Product Analytics\n          KPI Monitoring\n          Retention & Cohorts\n          Forecasting\n          Root-Cause Analysis\n          Anomaly Analysis\n          BRD / FRD / UAT\n          Stakeholder Mgmt\n          Agile / JIRA\n        \n      \n\n      \n        \n          \n          SQL & Programming\n        \n        \n          SQL (CTEs, Window Fns)\n          Python\n          Pandas & NumPy\n          Scikit-learn\n          Matplotlib / Seaborn\n          QuantLib\n          C++\n          DAX\n          Power Query M\n        \n      \n\n      \n        \n          \n          Data Visualization & BI\n        \n        \n          Power BI\n          RLS / OLS Governance\n          Semantic Models\n          DirectQuery\n          Tableau\n          Looker\n          Excel (VBA / Macros)\n          DAX Studio\n          QlikView\n        \n      \n\n      \n        \n          \n          Data Engineering\n        \n        \n          Snowflake\n          MS SQL Server\n          Microsoft Fabric\n          Airflow\n          ETL / ELT Pipelines\n          Data Modeling\n          NetSuite\n          SAP\n        \n      \n\n      \n        \n          \n          AI & Automation\n        \n        \n          Generative AI\n          RAG\n          MCP\n          Prompt Engineering\n          Power Automate\n          Google Antigravity\n          Workflow Automation\n        \n      \n\n      \n        \n          \n          Quantitative Finance\n        \n        \n          Stochastic Calculus\n          Derivative Pricing\n          Monte Carlo\n          Heston & Merton\n          Binomial / Trinomial Trees\n          Credit Risk\n          Alpha Generation\n          ARMA / GARCH\n        \n      \n    \n  \n\n\n\n\n  \n    \n      \n        07 · Credentials & Honors\n        Foundations & Verified Milestones.\n      \n    \n\n    \n      \n        \n          Education · Undergraduate\n          IIT Bhubaneswar\n          B.Tech, Mechanical Engineering · CGPA 8.21/10.0Probability & Statistics, Operations Research, Financial Management, Quality Control.\n        \n        \n          2020 - 2024\n          Verify Degree \n        \n      \n\n      \n        \n          Certification · Quant\n          WorldQuant University\n          Foundation of Financial Engineering (91%) · Machine Learning for Finance · Derivatives Pricing & Stochastic Modeling.\n        \n        \n          2025 - 2026\n          Credly Badge \n        \n      \n\n      \n        \n          Algorithmic Problem Solving\n          LeetCode Knight\n          1900+ contest rating with 500+ algorithmic problems solved across dynamic programming, graphs, and data structures.\n        \n        \n          2024 - Present\n          View Profile \n        \n      \n\n      \n        \n          National Exam\n          JEE Advanced\n          All India Rank 9887 (Top 1%) among engineering aspirants nationwide.\n        \n        \n          2020\n          Scorecard \n        \n      \n\n      \n        \n          Mathematics Honor\n          RMO State Rank 6\n          Regional Mathematics Olympiad Scholar (HBCSE / NBHM, Dept. of Atomic Energy, Govt. of India).\n        \n        \n          2017\n          6th State Rank\n        \n      \n\n      \n        \n          Market Certifications\n          NISM Series VIII & XVI\n          Equity Derivatives & Commodity Derivatives certifications issued by NISM (Oct 2026).\n        \n        \n          Equity \n          Commodity \n        \n      \n    \n  \n\n\n\n\n  \n    \n      08 · Get in Touch\n      Have an interesting problem? Let's solve it.\n      Available immediately for Product Analytics, Business Analytics, BI, Quantitative/Risk, and AI-assisted Analytics roles - India or Worldwide Remote.\n      \n        \n           roheetraaz@gmail.com\n        \n        \n           Download Resume\n        \n      \n      \n         LinkedIn\n         GitHub\n         +91-9060503337\n         @roheetraaz\n         LeetCode"
   },
   {
-    "objectID": "product/ab-experimentation-funnel.html#analytical-approach",
-    "href": "product/ab-experimentation-funnel.html#analytical-approach",
-    "title": "Customer Retention & Dormant Account Re-engagement",
+    "objectID": "analytics/pricing-elasticity-margin.html",
+    "href": "analytics/pricing-elasticity-margin.html",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "",
+    "text": "1,000+\n    SKUs Modeled\n  \n  \n    50%\n    Decision Turnaround Reduced\n  \n  \n    Gross Margin\n    Protected Across Regions"
+  },
+  {
+    "objectID": "analytics/pricing-elasticity-margin.html#problem-business-context",
+    "href": "analytics/pricing-elasticity-margin.html#problem-business-context",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "Problem & Business Context",
+    "text": "Problem & Business Context\nCommercial teams evaluating year-over-year price changes across diverse regions needed a fast, defensible way to quantify revenue and gross-margin trade-offs before adjusting list prices."
+  },
+  {
+    "objectID": "analytics/pricing-elasticity-margin.html#analytical-approach",
+    "href": "analytics/pricing-elasticity-margin.html#analytical-approach",
+    "title": "Pricing Elasticity & Margin Optimization",
     "section": "Analytical Approach",
-    "text": "Analytical Approach\n\nInactivity & Cohort Segmentation: Define churn/dormancy thresholds from inter-purchase time distributions rather than arbitrary calendar cutoffs.\nOpportunity Sizing: Segment dormant buyers by historical AOV, purchase frequency, and product-line affinity to prioritize outreach.\nExperimentation & Funnel Diagnostics: Measure campaign open/click → first repeat order → 90-day sustained retention alongside guardrail metrics (discount margin dilution, unsubscribe rate)."
+    "text": "Analytical Approach\n\nData Preparation: Consolidated historical SKU-level unit volume, net realized price, COGS, and regional mix.\nPrice Sensitivity Modeling: Built a dynamic sensitivity model across 1,000+ SKUs separating inelastic margin drivers from elastic volume-sensitive lines.\nScenario Simulation: Quantified revenue and margin impact across candidate price corridors for stakeholder review."
   },
   {
-    "objectID": "product/ab-experimentation-funnel.html#planned-outputs",
-    "href": "product/ab-experimentation-funnel.html#planned-outputs",
-    "title": "Customer Retention & Dormant Account Re-engagement",
-    "section": "Planned Outputs",
-    "text": "Planned Outputs\n\nInter-purchase interval curve & retention cohort heatmap.\nFunnel breakdown and A/B lift table comparing control vs. targeted re-engagement waves."
+    "objectID": "analytics/pricing-elasticity-margin.html#tools",
+    "href": "analytics/pricing-elasticity-margin.html#tools",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "Tools",
+    "text": "Tools\nSQL · Python (Pandas) · DAX · Power BI · Excel (VBA)"
   },
   {
-    "objectID": "analytics/working-capital-revenue-leakage.html",
-    "href": "analytics/working-capital-revenue-leakage.html",
-    "title": "Working Capital, Returns Audit & BI Automation",
-    "section": "",
-    "text": "Case Study Stub — Full notebook & visuals coming soon: Add sanitized SQL/Snowflake pipeline snippets, aging waterfalls, and Power BI optimization benchmarks."
-  },
-  {
-    "objectID": "analytics/working-capital-revenue-leakage.html#business-context",
-    "href": "analytics/working-capital-revenue-leakage.html#business-context",
-    "title": "Working Capital, Returns Audit & BI Automation",
-    "section": "Business Context",
-    "text": "Business Context\nSynthesizes four core enterprise analytics workstreams: - Working Capital (DSO, CEI): Integrated Salesforce CRM and financial AR data to prioritize overdue follow-ups and lift CEI by 30%. - Returns & SKU Rationalization: Audited 100K+ returned and discounted orders, supporting targeted SKU discontinuations and a $1M monthly reduction in returns. - BI Scale & Governance: Composite Power BI models (3x faster refresh/load) with RLS & OLS across 4+ tiers for 250+ enterprise users. - Automation & Forecasting: Automated SQL/Snowflake/Airflow/NetSuite pipelines (80% less manual effort) and macro-driven forecasting (US Labor Data, CPI, GDP; +10pp accuracy)."
-  },
-  {
-    "objectID": "analytics/working-capital-revenue-leakage.html#planned-outputs",
-    "href": "analytics/working-capital-revenue-leakage.html#planned-outputs",
-    "title": "Working Capital, Returns Audit & BI Automation",
-    "section": "Planned Outputs",
-    "text": "Planned Outputs\n\nAR aging waterfall and CEI progression chart.\nPareto chart of return-driven loss by product category & pipeline architecture diagram."
+    "objectID": "analytics/pricing-elasticity-margin.html#measured-impact",
+    "href": "analytics/pricing-elasticity-margin.html#measured-impact",
+    "title": "Pricing Elasticity & Margin Optimization",
+    "section": "Measured Impact",
+    "text": "Measured Impact\nReduced strategic pricing decision turnaround time by 50% while safeguarding gross margins across regions.\n\nNotebook Coming Soon: Sanitized elasticity regression notebook and regional price-corridor chart coming soon."
   },
   {
     "objectID": "analytics/index.html",
@@ -140,88 +147,109 @@
     "text": "Pricing Elasticity & Margin Optimization\n\n\n\nPricing Analytics\n\nElasticity\n\nSQL\n\nPython\n\nPower BI\n\n\n\nDynamic price sensitivity modeling across 1,000+ SKUs quantifying YoY revenue & gross margin trade-offs and cutting decision turnaround by 50%.\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\n\n\n\nWorking Capital, Returns Audit & BI Automation\n\n\n\nWorking Capital\n\nDSO & CEI\n\nSnowflake\n\nAirflow\n\nPower BI\n\nForecasting\n\n\n\nSalesforce CRM + AR KPIs (+30% CEI), 100K+ return-order audit ($1M/mo reduction), macro forecasting (+10pp), and automated Snowflake/Airflow pipelines (80% effort cut).\n\n\n\nMar 1, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "analytics/pricing-elasticity-margin.html",
-    "href": "analytics/pricing-elasticity-margin.html",
-    "title": "Pricing Elasticity & Margin Optimization",
+    "objectID": "analytics/working-capital-revenue-leakage.html",
+    "href": "analytics/working-capital-revenue-leakage.html",
+    "title": "Working Capital, Returns Audit & BI Automation",
     "section": "",
-    "text": "Case Study Stub — Full notebook & visuals coming soon: Add sanitized elasticity regression code, regional scenarios, and margin waterfall visuals."
+    "text": "$1M / mo\n    Return-Loss Reduction\n  \n  \n    +30% CEI\n    Collection Effectiveness Lift\n  \n  \n    3× / 80%\n    Faster BI / Less Manual Work\n  \n  \n    +10pp\n    Forecast Accuracy Lift"
   },
   {
-    "objectID": "analytics/pricing-elasticity-margin.html#business-context",
-    "href": "analytics/pricing-elasticity-margin.html#business-context",
-    "title": "Pricing Elasticity & Margin Optimization",
-    "section": "Business Context",
-    "text": "Business Context\nModeled on a dynamic price sensitivity framework covering 1,000+ SKUs to evaluate year-over-year price changes across regions—accelerating strategic pricing decisions by 50% while safeguarding gross margins."
+    "objectID": "analytics/working-capital-revenue-leakage.html#problem-business-context",
+    "href": "analytics/working-capital-revenue-leakage.html#problem-business-context",
+    "title": "Working Capital, Returns Audit & BI Automation",
+    "section": "Problem & Business Context",
+    "text": "Problem & Business Context\nLeadership faced four intertwined bottlenecks: high return-driven operational losses, slow overdue AR follow-up, fragmented ERP/CRM reporting requiring manual effort, and forecast variance across shifting macro conditions."
   },
   {
-    "objectID": "analytics/pricing-elasticity-margin.html#analytical-approach",
-    "href": "analytics/pricing-elasticity-margin.html#analytical-approach",
-    "title": "Pricing Elasticity & Margin Optimization",
+    "objectID": "analytics/working-capital-revenue-leakage.html#approach-execution",
+    "href": "analytics/working-capital-revenue-leakage.html#approach-execution",
+    "title": "Working Capital, Returns Audit & BI Automation",
+    "section": "Approach & Execution",
+    "text": "Approach & Execution\n\nReturns & SKU Rationalization: Audited 100K+ returned and discounted orders to pinpoint high-return categories and inform targeted SKU discontinuations.\nWorking Capital Analytics: Integrated Salesforce CRM and financial data into an Accounts Receivable dashboard tracking DSO and CEI.\nBI Scale & Governance: Built Power BI composite models (Import Aggregations, DirectQuery, semantic models) with RLS & OLS across 4+ tiers for 250+ enterprise users.\nPipeline Automation & Macro Forecasting: Automated SQL/Snowflake pipelines integrating NetSuite via Airflow, and built revenue forecasts incorporating US Labor Data, CPI, and GDP."
+  },
+  {
+    "objectID": "analytics/working-capital-revenue-leakage.html#tools",
+    "href": "analytics/working-capital-revenue-leakage.html#tools",
+    "title": "Working Capital, Returns Audit & BI Automation",
+    "section": "Tools",
+    "text": "Tools\nSnowflake · Airflow · SQL · NetSuite · Salesforce CRM · Power BI (RLS/OLS, DirectQuery)"
+  },
+  {
+    "objectID": "analytics/working-capital-revenue-leakage.html#measured-impact",
+    "href": "analytics/working-capital-revenue-leakage.html#measured-impact",
+    "title": "Working Capital, Returns Audit & BI Automation",
+    "section": "Measured Impact",
+    "text": "Measured Impact\n\n$1M/month reduction in returns\n+30% Collection Effectiveness Index (CEI)\n3× faster dashboard refresh/load across 250+ users\n80% reduction in recurring manual analysis effort\n+10 percentage points improvement in revenue projection accuracy\n\n\nNotebook Coming Soon: Sanitized SQL pipeline architecture, aging waterfall, and BI composite-model benchmark visuals coming soon."
+  },
+  {
+    "objectID": "product/ab-experimentation-funnel.html",
+    "href": "product/ab-experimentation-funnel.html",
+    "title": "Customer Retention & Dormant Account Re-engagement",
+    "section": "",
+    "text": "20%\n    Dormant Accounts Re-engaged\n  \n  \n    12+ mo\n    Inactivity Window Modeled\n  \n  \n    Cohort-Led\n    Targeted Win-Back Prioritization"
+  },
+  {
+    "objectID": "product/ab-experimentation-funnel.html#problem-business-context",
+    "href": "product/ab-experimentation-funnel.html#problem-business-context",
+    "title": "Customer Retention & Dormant Account Re-engagement",
+    "section": "Problem & Business Context",
+    "text": "Problem & Business Context\nRetaining existing buyers costs far less than net-new acquisition. Active accounts were quietly drifting past their natural reorder window without structured dormancy triggers or win-back segmentation."
+  },
+  {
+    "objectID": "product/ab-experimentation-funnel.html#analytical-approach",
+    "href": "product/ab-experimentation-funnel.html#analytical-approach",
+    "title": "Customer Retention & Dormant Account Re-engagement",
     "section": "Analytical Approach",
-    "text": "Analytical Approach\n\nData Preparation: Aggregate historical SKU-level unit sales, net realized price, COGS, and promotional flags by region and channel.\nElasticity Estimation: Fit log-log / hierarchical price elasticity models controlling for seasonality and category mix.\nScenario Simulation: Quantify expected revenue, unit volume, and gross margin dollar impact across candidate price corridors."
+    "text": "Analytical Approach\n\nInactivity & Cohort Segmentation: Defined dormancy thresholds from historical transaction and purchase-frequency distributions (12+ months inactive) rather than arbitrary calendar cutoffs.\nOpportunity Sizing: Ranked dormant accounts by historical value, purchase cadence, and category affinity to focus outreach where recovery probability was highest.\nExperimentation & Guardrails: Tracked win-back conversion -&gt; first repeat order -&gt; sustained retention alongside discount/margin guardrails."
   },
   {
-    "objectID": "analytics/pricing-elasticity-margin.html#planned-outputs",
-    "href": "analytics/pricing-elasticity-margin.html#planned-outputs",
-    "title": "Pricing Elasticity & Margin Optimization",
-    "section": "Planned Outputs",
-    "text": "Planned Outputs\n\nRegional elasticity heatmap & SKU quadrant segmentation (inelastic margin enhancers vs. elastic volume drivers).\nExecutive sensitivity table comparing baseline vs. recommended price adjustments."
+    "objectID": "product/ab-experimentation-funnel.html#tools",
+    "href": "product/ab-experimentation-funnel.html#tools",
+    "title": "Customer Retention & Dormant Account Re-engagement",
+    "section": "Tools",
+    "text": "Tools\nSQL · Python (Pandas) · Cohort Analysis · Retention Analytics · Power BI"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Rohit Raj",
+    "objectID": "product/ab-experimentation-funnel.html#measured-impact",
+    "href": "product/ab-experimentation-funnel.html#measured-impact",
+    "title": "Customer Retention & Dormant Account Re-engagement",
+    "section": "Measured Impact",
+    "text": "Measured Impact\nSupported targeted retention campaigns that re-engaged 20% of dormant accounts.\n\nNotebook Coming Soon: Sanitized inter-purchase interval curve, cohort retention heatmap, and A/B readout will be added here as an executable .ipynb notebook."
+  },
+  {
+    "objectID": "product/karla-jewels-ai-launch.html",
+    "href": "product/karla-jewels-ai-launch.html",
+    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
     "section": "",
-    "text": "Product Analytics, Business Analytics & Quantitative Finance\n  \n    IIT Bhubaneswar graduate specializing in product & customer analytics (retention, launch cannibalization, KPI design, enterprise BI governance), business & commercial analytics (pricing elasticity, working capital, automated Snowflake/Airflow pipelines, macro forecasting), and quantitative finance (WorldQuant Brain Top 1%, stochastic modeling, derivatives pricing, and systematic backtesting).\n  \n  \n    \n       Resume (Analytics)\n    \n    \n       Resume (Quant)\n    \n    \n       Email\n    \n    \n       WhatsApp\n    \n    \n       LinkedIn\n    \n    \n       GitHub\n    \n    \n       Instagram\n    \n    \n       LeetCode"
+    "text": "5 Days\n    Concept to Live Storefront\n  \n  \n    70 SKUs\n    Inventory Organized\n  \n  \n    End-to-End\n    Store, Brand & Video Assets"
   },
   {
-    "objectID": "index.html#focus-areas",
-    "href": "index.html#focus-areas",
-    "title": "Rohit Raj",
-    "section": "Focus Areas",
-    "text": "Focus Areas\n\n  \n    \n      01 · Primary Focus\n      Product Analytics\n      Retention & cohort analysis, new-SKU launch & cannibalization risk (50+ SKUs), KPI metric trees, experimentation, and self-serve BI adoption (250+ enterprise users).\n    \n    Explore Product Analytics →\n  \n\n  \n    \n      02 · Core Strength\n      Business Analytics\n      Price elasticity across 1,000+ SKUs, working capital diagnostics (DSO/CEI), return-rate audits, macro forecasting (CPI, GDP, US Labor), and SQL/Snowflake/Airflow pipelines.\n    \n    Explore Business Analytics →\n  \n\n  \n    \n      03 · Research & Markets\n      Quantitative Finance\n      HMM volatility regime rotation, Heston/Bates/Merton stochastic pricing, CIR interest-rate simulation, lattice delta hedging, and systematic alpha generation.\n    \n    Explore Quant Projects →"
+    "objectID": "product/karla-jewels-ai-launch.html#problem-context",
+    "href": "product/karla-jewels-ai-launch.html#problem-context",
+    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
+    "section": "Problem & Context",
+    "text": "Problem & Context\nLaunching a D2C jewellery e-commerce store normally requires weeks across storefront engineering, catalog structuring, visual content production, and QA. The goal was to validate and launch Karla Jewels end-to-end in just 5 days."
   },
   {
-    "objectID": "index.html#professional-experience",
-    "href": "index.html#professional-experience",
-    "title": "Rohit Raj",
-    "section": "Professional Experience",
-    "text": "Professional Experience\n\n  \n    Accordion\n    May 2024 – Aug 2026\n  \n  \n    Associate I – Analytics & Business Intelligence (Promoted from Data Analyst II · Top 10% of cohort)\n    Hyderabad, India\n  \n  \n    Retention & Customer Analytics: Analyzed customer transaction and purchase-frequency patterns to identify buyers inactive for 12+ months, supporting targeted retention campaigns that re-engaged 20% of dormant accounts.\n    Launch Planning & Cannibalization: Developed demand and launch-planning analytics across 50+ new SKUs, evaluating projected 12% cannibalization risk and improving inventory planning by 20%.\n    Returns & SKU Rationalization: Analyzed 100K+ returned and discounted orders to identify high-return product categories and support targeted SKU discontinuations, contributing to a $1M monthly reduction in returns.\n    Pricing & Margin Optimization: Built a price sensitivity model covering 1,000+ SKUs to quantify the revenue impact of YoY price changes across regions, reducing decision turnaround time by 50% while safeguarding gross margins.\n    Working Capital & CRM Analytics: Integrated Salesforce CRM and financial data into an Accounts Receivable dashboard tracking working capital KPIs (DSO, CEI), improving overdue follow-up prioritization and increasing Collection Effectiveness Index by 30%.\n    BI Performance & Governance: Built and optimized Power BI composite models using Import Aggregations, DirectQuery, and semantic models, improving dashboard refresh performance and load time by 3x; implemented RLS & OLS across 4+ organizational tiers, protecting 15+ sensitive metrics for 250+ enterprise users.\n    Automated Data Pipelines: Built automated SQL and Snowflake data pipelines, integrating NetSuite data and orchestrating workflows using Airflow to support recurring reporting and reduce manual analysis effort by 80%.\n    Financial & Macro Forecasting: Performed financial analysis and forecasting using historical trends, business drivers, and macroeconomic indicators (US Labor Data, CPI, GDP), improving revenue projection accuracy by 10 percentage points.\n  \n\n\n\n  \n    WorldQuant Brain\n    Dec 2023 – Jun 2024\n  \n  \n    Quant Research Consultant\n    Remote\n  \n  \n    Developed 10+ alphas, leveraging statistical analysis and quantitative research techniques.\n    Achieved a Top 1% global ranking (Top 300) among 33,000 participants in the WorldQuant World Alpha Challenge."
+    "objectID": "product/karla-jewels-ai-launch.html#approach-key-deliverables",
+    "href": "product/karla-jewels-ai-launch.html#approach-key-deliverables",
+    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
+    "section": "Approach & Key Deliverables",
+    "text": "Approach & Key Deliverables\n\nDesigned and developed a complete Shopify e-commerce website live at karlajewels.com.\nAdded, categorized, and organized 70 inventory products with structured presentation.\nCreated brand promotional videos using AI-powered creative tools.\nOperated across website development, product presentation, brand identity, and digital marketing assets.\nConducted manual reviews and cross-validation of AI-generated outputs to ensure accuracy, brand consistency, and launch quality."
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Rohit Raj",
-    "section": "Education",
-    "text": "Education\n\n  \n    Indian Institute of Technology (IIT), Bhubaneswar\n    Sep 2020 – May 2024\n  \n  \n    \n      Bachelor of Technology in Mechanical Engineering  \n      \n        Verify Degree \n      \n    \n    CGPA: 8.21 / 10.0\n  \n  \n    Coursework: Probability & Statistics, Operations Research, Financial Management, Quality Control"
+    "objectID": "product/karla-jewels-ai-launch.html#technology-tools",
+    "href": "product/karla-jewels-ai-launch.html#technology-tools",
+    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
+    "section": "Technology & Tools",
+    "text": "Technology & Tools\nShopify · Google Antigravity · Generative AI · AI Video Generation · Prompt Engineering"
   },
   {
-    "objectID": "index.html#certifications-achievements",
-    "href": "index.html#certifications-achievements",
-    "title": "Rohit Raj",
-    "section": "Certifications & Achievements",
-    "text": "Certifications & Achievements\n\n  \n    \n      Fast-Track Promotion (Analyst II → Associate I)\n      Accordion · Within 1 Year (Top 10% of cohort) · 2025\n    \n  \n\n  \n    \n      Foundation of Financial Engineering\n      WorldQuant University · Apr 2025 – Aug 2025\n      Credit Risk, Interest Rates, Portfolio Returns, Financial Econometrics (ARMA, GARCH, Cointegration)\n    \n    \n      Credly \n    \n  \n\n  \n    \n      Derivatives Pricing & Stochastic Modeling\n      WorldQuant University\n      Stochastic Calculus, Black-Scholes, Binomial Trees, Greeks, Heston, Jump-Diffusion, Interest Rates\n    \n  \n\n  \n    \n      NISM Series VIII – Equity Derivatives\n      National Institute of Securities Markets · Oct 2026\n    \n    \n      Certificate \n    \n  \n\n  \n    \n      NISM Series – Commodity Derivatives\n      National Institute of Securities Markets · Oct 2026\n    \n    \n      Certificate \n    \n  \n\n  \n    \n      LeetCode Knight\n      1900+ Rating · 500+ Problems Solved · 2024 – Present\n    \n    \n      Profile \n    \n  \n\n  \n    \n      Joint Entrance Examination (JEE) Advanced\n      AIR 9887 (Top 1%) · 2020\n    \n    \n      Scorecard \n    \n  \n\n  \n    \n      Regional Mathematics Olympiad (RMO)\n      6th State Rank · 2017"
-  },
-  {
-    "objectID": "index.html#technical-skills",
-    "href": "index.html#technical-skills",
-    "title": "Rohit Raj",
-    "section": "Technical Skills",
-    "text": "Technical Skills\n\n  \n    Business & Product Analysis\n    \n      Stakeholder Communication\n      Requirement Gathering\n      BRD\n      FRD\n      UAT\n      Flow Diagrams\n      Agile\n      JIRA\n    \n  \n\n  \n    Data Quality & Analytics\n    \n      Data Validation\n      Data Reconciliation\n      Data Profiling\n      Root-Cause Analysis (RCA)\n      Anomaly Analysis\n      KPI Monitoring\n      Statistical Analysis\n      Forecasting\n    \n  \n\n  \n    Data Visualization & BI\n    \n      Power BI (RLS, OLS, Semantic Models, Power BI Service, DirectQuery)\n      Power Query\n      DAX Studio\n      Excel (Advanced Macros/VBA)\n      Tableau\n      Looker\n      Paginated Reports\n      NetSuite\n      SAP\n      QlikView\n    \n  \n\n  \n    Programming & Data Processing\n    \n      SQL (CTEs, Window Functions)\n      Python (Pandas, NumPy, Matplotlib, Seaborn, QuantLib)\n      C++\n      DAX\n      Power Query M\n    \n  \n\n  \n    Data Engineering\n    \n      Snowflake\n      MS SQL Server\n      Microsoft Fabric\n      ETL / ELT\n      Data Pipelines\n      Airflow\n      Data Integration\n      Data Modeling\n    \n  \n\n  \n    AI & Automation\n    \n      Generative AI\n      RAG\n      MCP\n      Power Automate\n      AI-assisted Analytics\n      Workflow Automation\n    \n  \n\n  \n    Quantitative Finance & Relevant Coursework\n    \n      Stochastic Calculus\n      Derivative Pricing\n      Monte Carlo Simulations\n      Heston Model\n      Merton Jump-Diffusion\n      Binomial / Trinomial Trees\n      Credit Risk Analysis\n      Systematic Trading\n      Alpha Generation\n      Portfolio Returns\n      Financial Econometrics (ARMA, GARCH, Cointegration)"
-  },
-  {
-    "objectID": "index.html#connect-socials",
-    "href": "index.html#connect-socials",
-    "title": "Rohit Raj",
-    "section": "Connect & Socials",
-    "text": "Connect & Socials\n\n  \n    \n    \n      Email\n      roheetraaz@gmail.com\n    \n  \n\n  \n    \n    \n      WhatsApp\n      +91-9060503337\n    \n  \n\n  \n    \n    \n      Instagram\n      @roheetraaz\n    \n  \n\n  \n    \n    \n      LinkedIn\n      in/roheetraaz\n    \n  \n\n  \n    \n    \n      GitHub\n      @roheetraaz\n    \n  \n\n  \n    \n    \n      LeetCode\n      Knight · 1900+ Rating"
-  },
-  {
-    "objectID": "product/index.html",
-    "href": "product/index.html",
-    "title": "Product Analytics",
-    "section": "",
-    "text": "Customer Retention & Dormant Account Re-engagement\n\n\n\nProduct Analytics\n\nRetention\n\nCohort Analysis\n\nSQL\n\nPython\n\n\n\nPurchase-frequency & cohort analysis identifying 12+ month inactive buyers to power targeted retention campaigns (20% dormant re-engagement).\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\nNew-SKU Launch Planning, Cannibalization & Metric Tree\n\n\n\nProduct Strategy\n\nMetric Trees\n\nLaunch Analytics\n\nCannibalization\n\nForecasting\n\n\n\nDemand & launch-planning analytics across 50+ new SKUs evaluating 12% cannibalization risk, North Star driver trees, and 20% inventory planning lift.\n\n\n\nApr 1, 2026\n\n\n\n\n\n\nNo matching items"
+    "objectID": "product/karla-jewels-ai-launch.html#key-takeaway",
+    "href": "product/karla-jewels-ai-launch.html#key-takeaway",
+    "title": "AI-Powered E-commerce Brand Launch | Karla Jewels",
+    "section": "Key Takeaway",
+    "text": "Key Takeaway\nAI-assisted execution - paired with hands-on product judgment and rigorous human QA - compresses an end-to-end e-commerce launch from concept to a live storefront into 5 days."
   },
   {
     "objectID": "quant/index.html",
