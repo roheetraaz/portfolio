@@ -544,15 +544,23 @@ Sep 1, 2026
     });
   });
 
-  // 7. Close mobile navbar drawer after clicking an in-page anchor
-  document.querySelectorAll('.navbar-nav a[href*="#"]').forEach(link => {
-    link.addEventListener('click', () => {
-      const collapse = document.getElementById('navbarCollapse');
-      if (collapse && collapse.classList.contains('show')) {
-        const toggler = document.querySelector('.navbar-toggler');
-        if (toggler) toggler.click();
-      }
-    });
+  // 7. Close mobile navbar drawer after clicking a link or tapping outside
+  const closeMobileDrawer = () => {
+    const collapse = document.getElementById('navbarCollapse');
+    if (collapse && collapse.classList.contains('show')) {
+      const toggler = document.querySelector('.navbar-toggler');
+      if (toggler) toggler.click();
+    }
+  };
+  document.querySelectorAll('.navbar-nav a.nav-link').forEach(link => {
+    link.addEventListener('click', () => closeMobileDrawer());
+  });
+  document.addEventListener('click', (e) => {
+    const collapse = document.getElementById('navbarCollapse');
+    const headerEl = document.getElementById('quarto-header');
+    if (collapse && collapse.classList.contains('show') && headerEl && !headerEl.contains(e.target)) {
+      closeMobileDrawer();
+    }
   });
 
   // 8. Active nav highlighting for homepage sections
